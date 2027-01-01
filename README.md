@@ -1,6 +1,8 @@
-# NEXORA — AI-Powered Business Intelligence SaaS Platform
+# NEXORA v2.0 — Global Real-Time Company & AI Business Intelligence SaaS Platform
 
-> Upload business CSVs or launch the **Nexora Electronics** demo workspace, run an automated **7-stage analytics pipeline**, inspect KPIs across **Consumer, Competitor, Predictive, Marketing, and Financial Intelligence**, ask grounded questions in the **BI Chat Assistant**, and download a real **PDF & CSV executive report** — **zero paid LLM API required**.
+> Two tightly integrated intelligence suites inside one modular FastAPI + React/TypeScript SaaS platform:
+> 1. **Internal BI Suite** — Upload business CSVs or load **Nexora Electronics** (18 months of consistent synthetic data), run an automated 7-stage pipeline across Consumer, Competitor, Predictive, Marketing, Financial & Decision AI, chat with your data, and export real ReportLab PDFs & 8 sanitized CSVs.
+> 2. **Global Real-Time Company Intelligence** — Discover real public & private companies worldwide via **GLEIF LEI Registry**, **SEC EDGAR (10-K/10-Q/8-K filings & real XBRL financials)**, **Wikidata**, and resilient **GDELT News**; resolve entities by authoritative IDs only; stream live events over **Server-Sent Events (SSE)** with a 1-second clock & auto-reconnect; monitor Watchlists, Alert Rules & Provider Health; and strictly separate **Real Data** from **Simulated Demo Events**.
 
 ---
 
