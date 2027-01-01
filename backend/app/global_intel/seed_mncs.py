@@ -5,7 +5,9 @@ is pulled directly from SEC EDGAR / GLEIF / Wikidata and stored with is_simulate
 """
 from __future__ import annotations
 
+import json
 import logging
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -348,3 +350,46 @@ def seed_global_mncs(enrich_sec_facts: bool = True, max_sec: int | None = None) 
         "new_events": events_created,
         "errors": errors,
     }
+
+
+SNAPSHOT_PATH = Path(__file__).resolve().parent / "real_mnc_snapshot.json"
+_SNAPSHOT_TABLES = (
+    "companies",
+    "company_identifiers",
+    "company_aliases",
+    "filing_records",
+    "financial_observations",
+    "corporate_events",
+    "company_data_records",
+)
+
+
+def load_snapshot_if_empty() -> dict[str, int]:
+    """Loads the verified real public MNC snapshot into SQLite on cold starts (e.g., Vercel /tmp).
+
+    Preserves exact official source providers, source URLs, and retrieval timestamps.
+    """
+    if not SNAPSHOT_PATH.exists():
+        return {}
+    with get_conn() as conn:
+        existing = conn.execute("SELECT COUNT(*) AS c FROM companies WHERE is_simulated = 0").fetchone()["c"]
+        if existing > 0:
+            return {}
+        data = json.loads(SNAPSHOT_PATH.read_text(encoding="utf-8"))
+        loaded: dict[str, int] = {}
+        conn.execute("PRAGMA foreign_keys = OFF;")
+        try:
+            for table in _SNAPSHOT_TABLES:
+                rows = data.get(table) or []
+                if not rows:
+                    continue
+                cols = list(rows[0].keys())
+                placeholders = ",".join("?" for _ in cols)
+                col_sql = ",".join(cols)
+                sql = f"INSERT OR IGNORE INTO {table} ({col_sql}) VALUES ({placeholders})"
+                conn.executemany(sql, [[r.get(c) for c in cols] for r in rows])
+                loaded[table] = len(rows)
+        finally:
+            conn.execute("PRAGMA foreign_keys = ON;")
+    logger.info("Loaded verified real MNC snapshot on startup: %s", loaded)
+    return loaded
