@@ -122,13 +122,16 @@ export const WorkspaceProvider: React.FC<{ children: React.ReactNode }> = ({ chi
       const res = await api.post(`/api/businesses/load-demo-workspace?run_analysis=${runAnalysisFlag}`);
       const biz: Business = res.data.business;
       localStorage.setItem('nexora_active_biz', String(biz.id));
-      await refreshBusinesses();
+      // Immediately populate React state so 1-click Demo Login never flashes an empty dashboard
+      setBusinesses((prev) => (prev.some((b) => b.id === biz.id) ? prev : [biz, ...prev]));
+      setActiveBusiness(biz);
       if (res.data.analysis) {
         setLatestRun(res.data.analysis);
         notify('Nexora Electronics demo loaded & full analysis completed!');
       } else {
         notify('Nexora Electronics demo datasets loaded.');
       }
+      refreshBusinesses().catch(() => {});
     } finally {
       setRunning(false);
     }
