@@ -9,3 +9,7 @@ services:
         generateValue: true
       - key: CORS_ORIGINS
         value: https://your-nexora-frontend.vercel.app
+      - key: NEXORA_DATA_DIR
+        value: /tmp/nexora_data
+      - key: SEC_EDGAR_USER_AGENT
+        value: NEXORA-Global-Intel/2.0 (contact@nexora.ai)
