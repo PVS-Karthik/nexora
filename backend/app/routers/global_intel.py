@@ -29,7 +29,7 @@ from ..global_intel.providers import (
     search_wikidata,
     test_provider_connection,
 )
-from ..global_intel.seed_mncs import seed_global_mncs
+from ..global_intel.seed_mncs import load_snapshot_if_empty, seed_global_mncs
 
 router = APIRouter(prefix="/api/global", tags=["global-intelligence"])
 
@@ -166,6 +166,7 @@ def list_companies(
     limit: int = Query(default=150, ge=1, le=250),
     _user: dict = Depends(get_current_user),
 ):
+    load_snapshot_if_empty()
     with get_conn() as conn:
         sql = "SELECT * FROM companies WHERE 1=1"
         params: list[Any] = []
@@ -221,6 +222,7 @@ def list_companies(
 # ---------------- 2. COMPANY PROFILE & ON-DEMAND REFRESH ----------------
 @router.get("/companies/{company_id}")
 def get_company_profile(company_id: int, _user: dict = Depends(get_current_user)):
+    load_snapshot_if_empty()
     with get_conn() as conn:
         comp_row = conn.execute("SELECT * FROM companies WHERE id = ?", (company_id,)).fetchone()
         if not comp_row:
@@ -418,6 +420,7 @@ def get_activity(
     limit: int = Query(default=50, ge=1, le=200),
     _user: dict = Depends(get_current_user),
 ):
+    load_snapshot_if_empty()
     with get_conn() as conn:
         sql = """
             SELECT e.*, c.canonical_name AS company_name, c.country_code, c.industry
