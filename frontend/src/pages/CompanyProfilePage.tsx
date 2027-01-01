@@ -115,10 +115,10 @@ export const CompanyProfilePage: React.FC = () => {
         <div className="card p-5">
           <h3 className="mb-3 text-sm font-semibold text-slate-900">Grounded SWOT Snapshot</h3>
           <div className="grid grid-cols-1 gap-3 text-xs sm:grid-cols-2">
-            <div className="rounded-lg bg-emerald-50 p-3"><strong className="text-emerald-900">Strengths</strong>{intelligence.swot.strengths.map((s: string, i: number) => <div key={i} className="mt-1">• {s}</div>)}</div>
-            <div className="rounded-lg bg-amber-50 p-3"><strong className="text-amber-900">Weaknesses / Gaps</strong>{intelligence.swot.weaknesses.map((s: string, i: number) => <div key={i} className="mt-1">• {s}</div>)}</div>
-            <div className="rounded-lg bg-blue-50 p-3"><strong className="text-blue-900">Opportunities</strong>{intelligence.swot.opportunities.map((s: string, i: number) => <div key={i} className="mt-1">• {s}</div>)}</div>
-            <div className="rounded-lg bg-rose-50 p-3"><strong className="text-rose-900">Threats</strong>{intelligence.swot.threats.map((s: string, i: number) => <div key={i} className="mt-1">• {s}</div>)}</div>
+            <div className="rounded-lg bg-emerald-50 p-3"><strong className="text-emerald-900">Strengths</strong>{intelligence.swot.strengths.length ? intelligence.swot.strengths.map((s: string, i: number) => <div key={i} className="mt-1">• {s}</div>) : <div className="mt-1 text-slate-500">No strengths indexed yet.</div>}</div>
+            <div className="rounded-lg bg-amber-50 p-3"><strong className="text-amber-900">Weaknesses / Gaps</strong>{intelligence.swot.weaknesses.length ? intelligence.swot.weaknesses.map((s: string, i: number) => <div key={i} className="mt-1">• {s}</div>) : <div className="mt-1 text-slate-500">No major gaps flagged from indexed records.</div>}</div>
+            <div className="rounded-lg bg-blue-50 p-3"><strong className="text-blue-900">Opportunities</strong>{intelligence.swot.opportunities.length ? intelligence.swot.opportunities.map((s: string, i: number) => <div key={i} className="mt-1">• {s}</div>) : <div className="mt-1 text-slate-500">No opportunities indexed yet.</div>}</div>
+            <div className="rounded-lg bg-rose-50 p-3"><strong className="text-rose-900">Threats</strong>{intelligence.swot.threats.length ? intelligence.swot.threats.map((s: string, i: number) => <div key={i} className="mt-1">• {s}</div>) : <div className="mt-1 text-slate-500">No elevated threats detected.</div>}</div>
           </div>
         </div>
       </div>

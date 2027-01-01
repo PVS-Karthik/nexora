@@ -339,42 +339,57 @@ def fetch_sec_filings_and_facts(cik: str, company_id: int | None = None) -> dict
         try:
             facts_res = _polite_get("sec_edgar", f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik_pad}.json", timeout=14.0)
             us_gaap = (facts_res.json().get("facts") or {}).get("us-gaap") or {}
+            from datetime import date as _date
+
             metric_candidates = {
-                "Revenue": ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"],
-                "Net Income": ["NetIncomeLoss"],
-                "Total Assets": ["Assets"],
-                "Cash & Equivalents": ["CashAndCashEquivalentsAtCarryingValue"],
+                "Revenue": (["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "SalesRevenueNet"], True),
+                "Net Income": (["NetIncomeLoss"], True),
+                "Total Assets": (["Assets"], False),
+                "Cash & Equivalents": (["CashAndCashEquivalentsAtCarryingValue"], False),
             }
-            for label, tags in metric_candidates.items():
+            for label, (tags, is_flow) in metric_candidates.items():
+                by_fy: dict[str, dict[str, Any]] = {}
                 for tag in tags:
                     units_usd = (us_gaap.get(tag) or {}).get("units", {}).get("USD") or []
-                    annual = [u for u in units_usd if u.get("form") == "10-K" and u.get("fp") == "FY" and u.get("val") is not None]
-                    if not annual:
-                        continue
-                    # Keep most recent 5 distinct fiscal years
-                    seen_years = set()
-                    annual.sort(key=lambda x: x.get("end", ""), reverse=True)
-                    for obs in annual:
-                        fy = obs.get("end", "")[:4]
-                        if not fy or fy in seen_years:
+                    for u in units_usd:
+                        if u.get("form") != "10-K" or u.get("fp") != "FY" or u.get("val") is None:
                             continue
-                        seen_years.add(fy)
-                        financials.append(
-                            {
-                                "metric_name": label,
-                                "metric_value": float(obs["val"]),
-                                "currency": "USD",
-                                "unit": "USD",
-                                "reporting_period": f"FY{fy}",
-                                "period_end": obs.get("end"),
-                                "form_type": "10-K",
-                                "source_provider": "sec_edgar",
-                                "source_url": f"https://www.sec.gov/edgar/browse/?CIK={cik_pad}",
-                            }
-                        )
-                        if len(seen_years) >= 5:
-                            break
-                    break
+                        end_s = u.get("end") or ""
+                        if len(end_s) < 10:
+                            continue
+                        if is_flow:
+                            # Skip quarterly comparative rows embedded in 10-K filings (must span ~1 fiscal year)
+                            frame = str(u.get("frame") or "")
+                            if any(q in frame for q in ("Q1", "Q2", "Q3", "Q4")):
+                                continue
+                            start_s = u.get("start") or ""
+                            if len(start_s) >= 10:
+                                try:
+                                    days = (_date.fromisoformat(end_s[:10]) - _date.fromisoformat(start_s[:10])).days
+                                except ValueError:
+                                    continue
+                                if not (330 <= days <= 400):
+                                    continue
+                        fy = end_s[:4]
+                        filed_s = u.get("filed") or ""
+                        prev = by_fy.get(fy)
+                        if prev is None or (end_s, filed_s) > (prev.get("end", ""), prev.get("filed", "")):
+                            by_fy[fy] = u
+                for fy in sorted(by_fy.keys(), reverse=True)[:6]:
+                    obs = by_fy[fy]
+                    financials.append(
+                        {
+                            "metric_name": label,
+                            "metric_value": float(obs["val"]),
+                            "currency": "USD",
+                            "unit": "USD",
+                            "reporting_period": f"FY{fy}",
+                            "period_end": obs.get("end"),
+                            "form_type": "10-K",
+                            "source_provider": "sec_edgar",
+                            "source_url": f"https://www.sec.gov/edgar/browse/?CIK={cik_pad}",
+                        }
+                    )
         except Exception:
             pass
 

@@ -122,6 +122,25 @@ def global_search(
             idents = [dict(i) for i in conn.execute("SELECT id_type, id_value, source_provider FROM company_identifiers WHERE company_id = ?", (r["id"],)).fetchall()]
             out.append({**r, "identifiers": idents, "freshness": compute_freshness_label(r["updated_at"])})
 
+    ql = q.strip().lower()
+
+    def _rank_company(item: dict[str, Any]) -> tuple:
+        name = (item.get("canonical_name") or "").lower()
+        idents = item.get("identifiers") or []
+        exact_ticker = any(i["id_type"] == "TICKER" and i["id_value"].lower() == ql for i in idents)
+        exact_name = name == ql or name.startswith(ql + " ") or name.startswith(ql + ",")
+        is_etf_or_trust = any(w in name for w in (" etf", "trust", "fund", "yield shares"))
+        is_public = item.get("entity_type") == "public"
+        return (
+            0 if exact_ticker else 1,
+            0 if (exact_name and not is_etf_or_trust) else 1,
+            0 if is_public else 1,
+            0 if not is_etf_or_trust else 1,
+            len(name),
+        )
+
+    out.sort(key=_rank_company)
+
     return {
         "query": q,
         "providers_used": providers_used,
@@ -228,6 +247,8 @@ def refresh_company(company_id: int, _user: dict = Depends(get_current_user)):
     new_events = 0
     news_warning = None
 
+    pending_events: list[dict[str, Any]] = []
+
     if cik_row:
         sec_data = fetch_sec_filings_and_facts(cik_row["id_value"], company_id=company_id)
         prof = sec_data.get("profile") or {}
@@ -257,24 +278,22 @@ def refresh_company(company_id: int, _user: dict = Depends(get_current_user)):
                 )
                 if cur.rowcount > 0:
                     new_filings += 1
-                    # Create corporate event for major filings (10-K, 10-Q, 8-K)
+                    # Queue corporate event for major filings (10-K, 10-Q, 8-K) to ingest outside this transaction
                     if fl["form_type"] in ("10-K", "10-Q", "8-K"):
-                        ev = ingest_corporate_event(
-                            company_id=company_id,
-                            dedup_key=f"sec-{fl['accession_no']}",
-                            event_category="Filing",
-                            importance="High" if fl["form_type"] == "10-K" else "Medium",
-                            title=f"SEC Form {fl['form_type']} filed",
-                            description=f"{comp_name} filed {fl['form_type']} ({fl['description']}).",
-                            source_provider="sec_edgar",
-                            source_url=fl["document_url"],
-                            event_date=fl["report_date"] or fl["filing_date"],
-                            published_at=fl["filing_date"],
-                            verification_status="officially_disclosed",
-                            is_simulated=False,
-                        )
-                        if ev:
-                            new_events += 1
+                        pending_events.append({
+                            "company_id": company_id,
+                            "dedup_key": f"sec-{fl['accession_no']}",
+                            "event_category": "Filing",
+                            "importance": "High" if fl["form_type"] == "10-K" else "Medium",
+                            "title": f"SEC Form {fl['form_type']} filed",
+                            "description": f"{comp_name} filed {fl['form_type']} ({fl['description']}).",
+                            "source_provider": "sec_edgar",
+                            "source_url": fl["document_url"],
+                            "event_date": fl["report_date"] or fl["filing_date"],
+                            "published_at": fl["filing_date"],
+                            "verification_status": "officially_disclosed",
+                            "is_simulated": False,
+                        })
 
             for obs in sec_data.get("financials") or []:
                 cur = conn.execute(
@@ -311,21 +330,25 @@ def refresh_company(company_id: int, _user: dict = Depends(get_current_user)):
             if cur.rowcount > 0:
                 new_news += 1
                 if a["relevance_score"] >= 0.8:
-                    ev = ingest_corporate_event(
-                        company_id=company_id,
-                        dedup_key=f"news-{a['dedup_hash']}",
-                        event_category=a["category"],
-                        importance="Medium",
-                        title=a["title"],
-                        description=f"Source: {a['source_name']} (sentiment: {a['sentiment']}).",
-                        source_provider="gdelt",
-                        source_url=a["url"],
-                        published_at=a["published_at"],
-                        verification_status="news_mention",
-                        is_simulated=False,
-                    )
-                    if ev:
-                        new_events += 1
+                    pending_events.append({
+                        "company_id": company_id,
+                        "dedup_key": f"news-{a['dedup_hash']}",
+                        "event_category": a["category"],
+                        "importance": "Medium",
+                        "title": a["title"],
+                        "description": f"Source: {a['source_name']} (sentiment: {a['sentiment']}).",
+                        "source_provider": "gdelt",
+                        "source_url": a["url"],
+                        "published_at": a["published_at"],
+                        "verification_status": "news_mention",
+                        "is_simulated": False,
+                    })
+
+    # Ingest queued events outside DB write transactions to avoid SQLite self-locking
+    for ev_kwargs in pending_events:
+        ev = ingest_corporate_event(**ev_kwargs)
+        if ev:
+            new_events += 1
 
     return {
         "company_id": company_id,
