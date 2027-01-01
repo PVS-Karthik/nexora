@@ -198,7 +198,12 @@ def execute_analysis_pipeline(
     mark(2)
 
     # Stage 4: Competitor + Marketing + Financial + Overview
-    competitor = analyze_competitors(frames.get("competitors"), frames.get("products"), manual_comps)
+    our_ratings = {
+        p["product_name"]: float(p["avg_rating"])
+        for p in (consumer.get("by_product") or [])
+        if p.get("avg_rating") is not None
+    }
+    competitor = analyze_competitors(frames.get("competitors"), frames.get("products"), manual_comps, our_ratings)
     marketing = analyze_marketing(frames.get("marketing"))
     financial = analyze_financial(sales_filtered, frames.get("expenses"), frames.get("marketing"), frames.get("products"))
     overview = _compute_overview(sales_filtered, financial, consumer)
@@ -237,7 +242,8 @@ def execute_analysis_pipeline(
     results["alerts"] = alerts
     mark(5)
 
-    # Stage 7: Persist run + recommendations
+    # Stage 7: Persist run + recommendations (mark all stages done before final save)
+    stages[-1]["status"] = "done"
     completed_at = datetime.now(timezone.utc).isoformat()
     summary = {
         "total_revenue": overview.get("total_revenue", 0),

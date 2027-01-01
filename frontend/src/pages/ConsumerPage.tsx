@@ -50,7 +50,7 @@ export const ConsumerPage: React.FC = () => {
           <div className="h-60">
             <ResponsiveContainer width="100%" height="100%">
               <PieChart>
-                <Pie data={c.distribution} dataKey="count" nameKey="sentiment" innerRadius={48} outerRadius={82}>
+                <Pie isAnimationActive={false} data={c.distribution} dataKey="count" nameKey="sentiment" innerRadius={48} outerRadius={82}>
                   {c.distribution.map((d: any) => (
                     <Cell key={d.sentiment} fill={SENT_COLORS[d.sentiment as keyof typeof SENT_COLORS]} />
                   ))}
@@ -79,9 +79,9 @@ export const ConsumerPage: React.FC = () => {
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="Positive" stackId="a" fill="#10b981" />
-                <Bar dataKey="Neutral" stackId="a" fill="#94a3b8" />
-                <Bar dataKey="Negative" stackId="a" fill="#e11d48" />
+                <Bar isAnimationActive={false} dataKey="Positive" stackId="a" fill="#10b981" />
+                <Bar isAnimationActive={false} dataKey="Neutral" stackId="a" fill="#94a3b8" />
+                <Bar isAnimationActive={false} dataKey="Negative" stackId="a" fill="#e11d48" />
               </BarChart>
             </ResponsiveContainer>
           </div>

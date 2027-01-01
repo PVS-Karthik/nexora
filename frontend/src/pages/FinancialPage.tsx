@@ -80,9 +80,9 @@ export const FinancialPage: React.FC = () => {
                 <YAxis tickFormatter={(v) => formatCompact(v)} tick={{ fontSize: 11 }} width={70} />
                 <Tooltip formatter={(v: number) => formatCurrency(v)} />
                 <Legend />
-                <Line type="monotone" dataKey="revenue" name="Revenue" stroke="#0f172a" strokeWidth={2} />
-                <Line type="monotone" dataKey="gross_profit" name="Gross Profit" stroke="#2563eb" strokeWidth={2} />
-                <Line type="monotone" dataKey="net_profit" name="Net Profit" stroke="#10b981" strokeWidth={2} />
+                <Line isAnimationActive={false} type="monotone" dataKey="revenue" name="Revenue" stroke="#0f172a" strokeWidth={2} />
+                <Line isAnimationActive={false} type="monotone" dataKey="gross_profit" name="Gross Profit" stroke="#2563eb" strokeWidth={2} />
+                <Line isAnimationActive={false} type="monotone" dataKey="net_profit" name="Net Profit" stroke="#10b981" strokeWidth={2} />
               </LineChart>
             </ResponsiveContainer>
           </div>
@@ -97,7 +97,7 @@ export const FinancialPage: React.FC = () => {
                 <XAxis type="number" tickFormatter={(v) => formatCompact(v)} tick={{ fontSize: 10 }} />
                 <YAxis type="category" dataKey="category" width={115} tick={{ fontSize: 10 }} />
                 <Tooltip formatter={(v: number) => formatCurrency(v)} />
-                <Bar dataKey="amount" fill="#0f172a" radius={[0, 4, 4, 0]} />
+                <Bar isAnimationActive={false} dataKey="amount" fill="#0f172a" radius={[0, 4, 4, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>

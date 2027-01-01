@@ -10,6 +10,7 @@ def analyze_competitors(
     competitors_df: pd.DataFrame | None,
     products_df: pd.DataFrame | None,
     manual_rows: list[dict[str, Any]] | None = None,
+    our_product_ratings: dict[str, float] | None = None,
 ) -> dict[str, Any]:
     frames = []
     if competitors_df is not None and not competitors_df.empty:
@@ -85,14 +86,19 @@ def analyze_competitors(
             }
         )
     if not our_products_clean.empty:
+        rating_lookup = our_product_ratings or {}
         for _, row in our_products_clean.iterrows():
+            pname = str(row["product_name"])
+            r_val = rating_lookup.get(pname)
+            if r_val is None:
+                continue
             positioning.append(
                 {
-                    "name": str(row["product_name"]),
+                    "name": pname,
                     "brand": "Nexora",
                     "category": str(row["category"]),
                     "price": float(row["unit_price"]),
-                    "rating": 4.3,  # clearly labeled reference point when review data not merged
+                    "rating": float(r_val),
                     "is_ours": True,
                 }
             )

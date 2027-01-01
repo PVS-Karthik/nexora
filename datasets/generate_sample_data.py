@@ -96,13 +96,13 @@ COMPETITORS = [
 ]
 
 CHANNELS = [
-    ("Search Ads", "Google Search", 280000, 1.0, 4.1),
-    ("Social Ads", "Meta / Instagram", 210000, 0.85, 2.5),
-    ("YouTube Video", "YouTube", 145000, 0.72, 1.9),
-    ("Email CRM", "Email Newsletter", 48000, 1.65, 6.8),
-    ("Marketplace", "Affiliate / Partner", 115000, 1.15, 3.7),
+    ("Search Ads", "Google Search", 92000, 1.0, 4.1),
+    ("Social Ads", "Meta / Instagram", 68000, 0.85, 2.5),
+    ("YouTube Video", "YouTube", 48000, 0.72, 1.9),
+    ("Email CRM", "Email Newsletter", 18000, 1.65, 6.8),
+    ("Marketplace", "Affiliate / Partner", 42000, 1.15, 3.7),
     # Deliberate underperforming channel for Decision Intelligence to flag!
-    ("Display Banner", "Programmatic Display", 125000, 0.28, 0.55),
+    ("Display Banner", "Programmatic Display", 58000, 0.28, 0.55),
 ]
 
 
@@ -307,11 +307,11 @@ def main() -> None:
     # 7. Business Operating Expenses CSV (18 months)
     exp_rows = []
     exp_categories = [
-        ("Salaries & Payroll", 1350000),
-        ("Warehousing & Logistics", 340000),
-        ("Software & Cloud", 165000),
-        ("Customer Support Ops", 210000),
-        ("Office & Utilities", 125000),
+        ("Salaries & Payroll", 420000),
+        ("Warehousing & Logistics", 125000),
+        ("Software & Cloud", 68000),
+        ("Customer Support Ops", 74000),
+        ("Office & Utilities", 52000),
     ]
     eid = 1
     for idx, (yr, mo) in enumerate(month_starts):

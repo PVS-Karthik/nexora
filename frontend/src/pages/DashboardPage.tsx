@@ -192,7 +192,7 @@ export const DashboardPage: React.FC = () => {
                     <XAxis dataKey="month" tick={{ fontSize: 11 }} />
                     <YAxis tickFormatter={(v) => formatCompact(v)} tick={{ fontSize: 11 }} width={68} />
                     <Tooltip formatter={(v: number) => formatCurrency(v)} />
-                    <Area type="monotone" dataKey="revenue" stroke="#2563eb" fill="#dbeafe" strokeWidth={2} />
+                    <Area isAnimationActive={false} type="monotone" dataKey="revenue" stroke="#2563eb" fill="#dbeafe" strokeWidth={2} />
                   </AreaChart>
                 </ResponsiveContainer>
               </div>
@@ -203,7 +203,7 @@ export const DashboardPage: React.FC = () => {
               <div className="h-56">
                 <ResponsiveContainer width="100%" height="100%">
                   <PieChart>
-                    <Pie data={overview.top_categories || []} dataKey="revenue" nameKey="category" innerRadius={48} outerRadius={80} paddingAngle={2}>
+                    <Pie isAnimationActive={false} data={overview.top_categories || []} dataKey="revenue" nameKey="category" innerRadius={48} outerRadius={80} paddingAngle={2}>
                       {(overview.top_categories || []).map((_: unknown, i: number) => (
                         <Cell key={i} fill={PIE_COLORS[i % PIE_COLORS.length]} />
                       ))}
@@ -237,7 +237,7 @@ export const DashboardPage: React.FC = () => {
                     <XAxis type="number" tickFormatter={(v) => formatCompact(v)} tick={{ fontSize: 11 }} />
                     <YAxis type="category" dataKey="product_name" width={140} tick={{ fontSize: 10 }} />
                     <Tooltip formatter={(v: number) => formatCurrency(v)} />
-                    <Bar dataKey="revenue" fill="#0f172a" radius={[0, 6, 6, 0]} />
+                    <Bar isAnimationActive={false} dataKey="revenue" fill="#0f172a" radius={[0, 6, 6, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </div>

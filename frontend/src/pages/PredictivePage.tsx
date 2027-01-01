@@ -50,7 +50,7 @@ export const PredictivePage: React.FC = () => {
             <select className="input-field w-36" value={horizon} onChange={(e) => setHorizon(Number(e.target.value))}>
               {[1, 2, 3, 6, 9, 12].map((m) => <option key={m} value={m}>{m} month{m > 1 ? 's' : ''}</option>)}
             </select>
-            <button type="button" className="btn-primary" disabled={running} onClick={() => runAnalysis({ forecast_horizon_months: horizon })}>
+            <button type="button" className="btn-primary whitespace-nowrap" disabled={running} onClick={() => runAnalysis({ forecast_horizon_months: horizon })}>
               Update Forecast
             </button>
           </div>
@@ -82,9 +82,9 @@ export const PredictivePage: React.FC = () => {
               <YAxis tickFormatter={(v) => formatCompact(v)} tick={{ fontSize: 11 }} width={70} />
               <Tooltip formatter={(v: any) => Array.isArray(v) ? `${formatCurrency(v[0])} – ${formatCurrency(v[1])}` : formatCurrency(v)} />
               <Legend />
-              <Area type="monotone" dataKey="range" name="80% Uncertainty Band" stroke="none" fill="#bfdbfe" fillOpacity={0.6} />
-              <Line type="monotone" dataKey="actual" name="Actual Revenue" stroke="#0f172a" strokeWidth={2.5} dot={{ r: 3 }} />
-              <Line type="monotone" dataKey="forecast" name="Forecast" stroke="#2563eb" strokeDasharray="5 5" strokeWidth={2.5} dot={{ r: 4 }} />
+              <Area isAnimationActive={false} type="monotone" dataKey="range" name="80% Uncertainty Band" stroke="none" fill="#bfdbfe" fillOpacity={0.6} />
+              <Line isAnimationActive={false} type="monotone" dataKey="actual" name="Actual Revenue" stroke="#0f172a" strokeWidth={2.5} dot={{ r: 3 }} connectNulls={false} />
+              <Line isAnimationActive={false} type="monotone" dataKey="forecast" name="Forecast" stroke="#2563eb" strokeDasharray="5 5" strokeWidth={2.5} dot={{ r: 4 }} connectNulls={false} />
             </ComposedChart>
           </ResponsiveContainer>
         </div>
@@ -101,7 +101,7 @@ export const PredictivePage: React.FC = () => {
                   <XAxis dataKey="month" tick={{ fontSize: 11 }} />
                   <YAxis tick={{ fontSize: 11 }} />
                   <Tooltip />
-                  <Bar dataKey="index" fill="#0d9488" radius={[4, 4, 0, 0]} />
+                  <Bar isAnimationActive={false} dataKey="index" fill="#0d9488" radius={[4, 4, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>

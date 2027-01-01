@@ -71,8 +71,8 @@ export const MarketingPage: React.FC = () => {
                 <YAxis tickFormatter={(v) => formatCompact(v)} tick={{ fontSize: 11 }} />
                 <Tooltip formatter={(v: number) => formatCurrency(v)} />
                 <Legend />
-                <Bar dataKey="spend" name="Spend" fill="#64748b" radius={[4, 4, 0, 0]} />
-                {m.has_revenue_attribution && <Bar dataKey="attributed_revenue" name="Attributed Revenue" fill="#2563eb" radius={[4, 4, 0, 0]} />}
+                <Bar isAnimationActive={false} dataKey="spend" name="Spend" fill="#64748b" radius={[4, 4, 0, 0]} />
+                {m.has_revenue_attribution && <Bar isAnimationActive={false} dataKey="attributed_revenue" name="Attributed Revenue" fill="#2563eb" radius={[4, 4, 0, 0]} />}
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -89,8 +89,8 @@ export const MarketingPage: React.FC = () => {
                 <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
-                <Line yAxisId="left" type="monotone" dataKey="spend" name="Spend (INR)" stroke="#0f172a" strokeWidth={2} />
-                <Line yAxisId="right" type="monotone" dataKey="conversions" name="Conversions" stroke="#0d9488" strokeWidth={2} />
+                <Line isAnimationActive={false} yAxisId="left" type="monotone" dataKey="spend" name="Spend (INR)" stroke="#0f172a" strokeWidth={2} />
+                <Line isAnimationActive={false} yAxisId="right" type="monotone" dataKey="conversions" name="Conversions" stroke="#0d9488" strokeWidth={2} />
               </LineChart>
             </ResponsiveContainer>
           </div>

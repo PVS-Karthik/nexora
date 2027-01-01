@@ -79,8 +79,8 @@ export const CompetitorPage: React.FC = () => {
                 <YAxis tickFormatter={(v) => `₹${Math.round(v / 1000)}k`} tick={{ fontSize: 11 }} />
                 <Tooltip formatter={(v: number) => formatCurrency(v)} />
                 <Legend />
-                <Bar dataKey="our_avg_price" name="Nexora Avg" fill="#2563eb" radius={[4, 4, 0, 0]} />
-                <Bar dataKey="competitor_avg_price" name="Competitor Avg" fill="#64748b" radius={[4, 4, 0, 0]} />
+                <Bar isAnimationActive={false} dataKey="our_avg_price" name="Nexora Avg" fill="#2563eb" radius={[4, 4, 0, 0]} />
+                <Bar isAnimationActive={false} dataKey="competitor_avg_price" name="Competitor Avg" fill="#64748b" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -93,12 +93,12 @@ export const CompetitorPage: React.FC = () => {
               <ScatterChart>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                 <XAxis type="number" dataKey="price" name="Price" tickFormatter={(v) => `₹${Math.round(v / 1000)}k`} tick={{ fontSize: 11 }} />
-                <YAxis type="number" dataKey="rating" name="Rating" domain={[3.5, 5]} tick={{ fontSize: 11 }} />
+                <YAxis type="number" dataKey="rating" name="Rating" domain={[2, 5]} tick={{ fontSize: 11 }} />
                 <ZAxis range={[70, 70]} />
                 <Tooltip cursor={{ strokeDasharray: '3 3' }} formatter={(v: number, name: string) => name === 'Price' ? formatCurrency(v) : v} />
                 <Legend />
-                <Scatter name="Nexora" data={(comp.positioning || []).filter((p: any) => p.is_ours)} fill="#2563eb" />
-                <Scatter name="Competitors" data={(comp.positioning || []).filter((p: any) => !p.is_ours)} fill="#e11d48" />
+                <Scatter isAnimationActive={false} name="Nexora" data={(comp.positioning || []).filter((p: any) => p.is_ours)} fill="#2563eb" />
+                <Scatter isAnimationActive={false} name="Competitors" data={(comp.positioning || []).filter((p: any) => !p.is_ours)} fill="#e11d48" />
               </ScatterChart>
             </ResponsiveContainer>
           </div>
@@ -126,7 +126,8 @@ export const CompetitorPage: React.FC = () => {
               {['Smartphones', 'Laptops', 'Audio', 'Wearables', 'Accessories'].map((c) => <option key={c}>{c}</option>)}
             </select>
             <input className="input-field" type="number" required placeholder="Unit Price (INR)" value={form.unit_price} onChange={(e) => setForm({ ...form, unit_price: e.target.value })} />
-            <input className="input-field sm:col-span-2" placeholder="Key Features" value={form.key_features} onChange={(e) => setForm({ ...form, key_features: e.target.value })} />
+            <input className="input-field" type="number" step="0.1" min="1" max="5" placeholder="Rating (1–5)" value={form.rating} onChange={(e) => setForm({ ...form, rating: e.target.value })} />
+            <input className="input-field" placeholder="Key Features" value={form.key_features} onChange={(e) => setForm({ ...form, key_features: e.target.value })} />
             <button type="submit" disabled={saving} className="btn-primary sm:col-span-2">{saving ? 'Saving...' : 'Add & Re-analyze'}</button>
           </form>
         </div>
