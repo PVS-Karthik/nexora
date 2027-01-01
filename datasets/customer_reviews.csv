@@ -1,0 +1,681 @@
+review_id,review_date,customer_id,product_id,product_name,category,rating,review_text
+REV-0046,2025-07-01,CUST-0039,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Fast delivery and Nexora Nova Lite 5G battery easily lasts all day. Very happy with this purchase.
+REV-0074,2025-07-01,CUST-0285,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0652,2025-07-01,CUST-0034,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Fast delivery and Nexora Slim 13 Student battery easily lasts all day. Very happy with this purchase.
+REV-0035,2025-07-03,CUST-0032,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Fast delivery and Nexora GaN 65W Charger battery easily lasts all day. Very happy with this purchase.
+REV-0606,2025-07-03,CUST-0187,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0669,2025-07-03,CUST-0221,NX-LAP-03,Nexora Forge G15,Laptops,1,Delivery took longer than promised for Nexora Forge G15 and packaging had minor dents.
+REV-0097,2025-07-04,CUST-0128,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0172,2025-07-04,CUST-0292,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0295,2025-07-05,CUST-0123,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0411,2025-07-05,CUST-0293,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0632,2025-07-05,CUST-0035,NX-WRB-02,Nexora FitBand Go,Wearables,4,Excellent build quality and smooth performance on Nexora FitBand Go. Totally worth the price.
+REV-0608,2025-07-07,CUST-0111,NX-AUD-02,Nexora Studio Over-Ear,Audio,3,"Delivery was on time. Nexora Studio Over-Ear performs as described, waiting to see long-term durability."
+REV-0420,2025-07-08,CUST-0155,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0600,2025-07-08,CUST-0244,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0091,2025-07-09,CUST-0170,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Great value for money! The design and display on Nexora Nova Lite 5G exceeded expectations.
+REV-0367,2025-07-09,CUST-0107,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0060,2025-07-10,CUST-0228,NX-WRB-02,Nexora FitBand Go,Wearables,4,Love the crisp sound and sleek finish on Nexora FitBand Go. Would recommend to friends.
+REV-0115,2025-07-10,CUST-0147,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Great value for money! The design and display on Nexora Book Pro 14 exceeded expectations.
+REV-0070,2025-07-11,CUST-0168,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,Nexora Echo ANC Buds is decent for the price. Does the job well though packaging could be better.
+REV-0435,2025-07-12,CUST-0007,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0554,2025-07-12,CUST-0169,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Fast delivery and Nexora Slim 13 Student battery easily lasts all day. Very happy with this purchase.
+REV-0145,2025-07-13,CUST-0164,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Excellent build quality and smooth performance on Nexora GaN 65W Charger. Totally worth the price.
+REV-0464,2025-07-13,CUST-0002,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0581,2025-07-13,CUST-0160,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Love the crisp sound and sleek finish on Nexora Book Pro 14. Would recommend to friends.
+REV-0627,2025-07-13,CUST-0121,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,"Average experience with Nexora Echo ANC Buds. Good features overall, nothing extraordinary."
+REV-0565,2025-07-14,CUST-0027,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Fast delivery and Nexora Nova Lite 5G battery easily lasts all day. Very happy with this purchase.
+REV-0369,2025-07-15,CUST-0049,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0446,2025-07-16,CUST-0294,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0518,2025-07-16,CUST-0286,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Edge Air Phone. Totally worth the price.
+REV-0530,2025-07-17,CUST-0125,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Delivery was on time. Nexora Slim 13 Student performs as described, waiting to see long-term durability."
+REV-0630,2025-07-17,CUST-0068,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Excellent build quality and smooth performance on Nexora Echo ANC Buds. Totally worth the price.
+REV-0212,2025-07-18,CUST-0299,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,"Delivery was on time. Nexora Edge Air Phone performs as described, waiting to see long-term durability."
+REV-0245,2025-07-19,CUST-0097,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0259,2025-07-19,CUST-0147,NX-LAP-03,Nexora Forge G15,Laptops,3,"Average experience with Nexora Forge G15. Good features overall, nothing extraordinary."
+REV-0427,2025-07-19,CUST-0261,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,"Average experience with Nexora Edge Air Phone. Good features overall, nothing extraordinary."
+REV-0582,2025-07-19,CUST-0128,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0498,2025-07-20,CUST-0058,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0514,2025-07-20,CUST-0235,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0061,2025-07-24,CUST-0228,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Love the crisp sound and sleek finish on Nexora Watch Core 2. Would recommend to friends.
+REV-0223,2025-07-25,CUST-0262,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0371,2025-07-26,CUST-0037,NX-AUD-03,Nexora Bass Mini Pod,Audio,3,Nexora Bass Mini Pod is decent for the price. Does the job well though packaging could be better.
+REV-0202,2025-07-27,CUST-0237,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0410,2025-07-27,CUST-0318,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Fast delivery and Nexora GaN 65W Charger battery easily lasts all day. Very happy with this purchase.
+REV-0190,2025-07-29,CUST-0301,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Fast delivery and Nexora Studio Over-Ear battery easily lasts all day. Very happy with this purchase.
+REV-0308,2025-07-29,CUST-0283,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0124,2025-07-30,CUST-0019,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0615,2025-07-30,CUST-0074,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0092,2025-07-31,CUST-0133,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0247,2025-07-31,CUST-0229,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0200,2025-08-01,CUST-0006,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0198,2025-08-02,CUST-0305,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0260,2025-08-02,CUST-0032,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Excellent build quality and smooth performance on Nexora Nova Lite 5G. Totally worth the price.
+REV-0511,2025-08-02,CUST-0266,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0474,2025-08-04,CUST-0031,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Fast delivery and Nexora Watch Core 2 battery easily lasts all day. Very happy with this purchase.
+REV-0558,2025-08-04,CUST-0190,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,Nexora Edge Air Phone is decent for the price. Does the job well though packaging could be better.
+REV-0662,2025-08-04,CUST-0204,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0084,2025-08-05,CUST-0016,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0177,2025-08-05,CUST-0104,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0185,2025-08-05,CUST-0183,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Great value for money! The design and display on Nexora Nova Lite 5G exceeded expectations.
+REV-0391,2025-08-05,CUST-0300,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0664,2025-08-05,CUST-0172,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0316,2025-08-08,CUST-0197,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Love the crisp sound and sleek finish on Nexora Watch Core 2. Would recommend to friends.
+REV-0534,2025-08-09,CUST-0196,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0184,2025-08-10,CUST-0135,NX-PHN-03,Nexora Edge Air Phone,Smartphones,4,Fast delivery and Nexora Edge Air Phone battery easily lasts all day. Very happy with this purchase.
+REV-0240,2025-08-11,CUST-0026,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Love the crisp sound and sleek finish on Nexora Book Pro 14. Would recommend to friends.
+REV-0569,2025-08-11,CUST-0098,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Great value for money! The design and display on Nexora Studio Over-Ear exceeded expectations.
+REV-0075,2025-08-12,CUST-0169,NX-WRB-02,Nexora FitBand Go,Wearables,4,Love the crisp sound and sleek finish on Nexora FitBand Go. Would recommend to friends.
+REV-0204,2025-08-12,CUST-0261,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0011,2025-08-13,CUST-0078,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Love the crisp sound and sleek finish on Nexora Book Pro 14. Would recommend to friends.
+REV-0593,2025-08-13,CUST-0306,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0619,2025-08-14,CUST-0069,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0611,2025-08-15,CUST-0067,NX-LAP-03,Nexora Forge G15,Laptops,3,"Delivery was on time. Nexora Forge G15 performs as described, waiting to see long-term durability."
+REV-0301,2025-08-16,CUST-0054,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0336,2025-08-16,CUST-0307,NX-WRB-02,Nexora FitBand Go,Wearables,5,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0484,2025-08-17,CUST-0199,NX-WRB-02,Nexora FitBand Go,Wearables,5,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0597,2025-08-18,CUST-0176,NX-LAP-03,Nexora Forge G15,Laptops,5,Fast delivery and Nexora Forge G15 battery easily lasts all day. Very happy with this purchase.
+REV-0609,2025-08-19,CUST-0170,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,Nexora Echo ANC Buds is decent for the price. Does the job well though packaging could be better.
+REV-0298,2025-08-20,CUST-0042,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0544,2025-08-20,CUST-0268,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Nexora Edge Air Phone gets very warm while charging and the charger stopped working after two months.
+REV-0196,2025-08-21,CUST-0244,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0302,2025-08-22,CUST-0260,NX-LAP-03,Nexora Forge G15,Laptops,5,Great value for money! The design and display on Nexora Forge G15 exceeded expectations.
+REV-0437,2025-08-23,CUST-0298,NX-LAP-03,Nexora Forge G15,Laptops,5,Excellent build quality and smooth performance on Nexora Forge G15. Totally worth the price.
+REV-0296,2025-08-24,CUST-0030,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0104,2025-08-26,CUST-0173,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,2,"Had a minor warranty claim delay with Nexora Nova Lite 5G, though the product itself works."
+REV-0307,2025-08-27,CUST-0117,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0353,2025-08-28,CUST-0172,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Battery drains fast on Nexora Edge Air Phone and heating issue makes gaming uncomfortable. Needs a fix.
+REV-0149,2025-08-30,CUST-0272,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0222,2025-08-30,CUST-0005,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0394,2025-08-30,CUST-0059,NX-LAP-03,Nexora Forge G15,Laptops,4,Great value for money! The design and display on Nexora Forge G15 exceeded expectations.
+REV-0201,2025-08-31,CUST-0050,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0232,2025-09-01,CUST-0011,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0378,2025-09-01,CUST-0081,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Delivery was on time. Nexora Slim 13 Student performs as described, waiting to see long-term durability."
+REV-0040,2025-09-02,CUST-0031,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0634,2025-09-02,CUST-0192,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0049,2025-09-03,CUST-0271,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Excellent build quality and smooth performance on Nexora GaN 65W Charger. Totally worth the price.
+REV-0116,2025-09-03,CUST-0161,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0500,2025-09-04,CUST-0316,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,"Delivery was on time. Nexora Edge Air Phone performs as described, waiting to see long-term durability."
+REV-0178,2025-09-05,CUST-0260,NX-AUD-03,Nexora Bass Mini Pod,Audio,3,"Delivery was on time. Nexora Bass Mini Pod performs as described, waiting to see long-term durability."
+REV-0186,2025-09-06,CUST-0011,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0230,2025-09-06,CUST-0086,NX-PHN-03,Nexora Edge Air Phone,Smartphones,4,Fast delivery and Nexora Edge Air Phone battery easily lasts all day. Very happy with this purchase.
+REV-0393,2025-09-07,CUST-0021,NX-LAP-03,Nexora Forge G15,Laptops,5,Great value for money! The design and display on Nexora Forge G15 exceeded expectations.
+REV-0114,2025-09-08,CUST-0181,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0163,2025-09-09,CUST-0212,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0490,2025-09-10,CUST-0206,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0568,2025-09-11,CUST-0303,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Fast delivery and Nexora GaN 65W Charger battery easily lasts all day. Very happy with this purchase.
+REV-0654,2025-09-11,CUST-0310,NX-WRB-02,Nexora FitBand Go,Wearables,5,Love the crisp sound and sleek finish on Nexora FitBand Go. Would recommend to friends.
+REV-0577,2025-09-14,CUST-0286,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0603,2025-09-14,CUST-0317,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0680,2025-09-15,CUST-0054,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0188,2025-09-16,CUST-0031,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Great value for money! The design and display on Nexora Book Pro 14 exceeded expectations.
+REV-0661,2025-09-16,CUST-0213,NX-LAP-01,Nexora Book Pro 14,Laptops,3,"Delivery was on time. Nexora Book Pro 14 performs as described, waiting to see long-term durability."
+REV-0019,2025-09-17,CUST-0191,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0333,2025-09-17,CUST-0230,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0359,2025-09-17,CUST-0301,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0215,2025-09-19,CUST-0239,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0578,2025-09-19,CUST-0049,NX-LAP-03,Nexora Forge G15,Laptops,4,Great value for money! The design and display on Nexora Forge G15 exceeded expectations.
+REV-0595,2025-09-19,CUST-0048,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0140,2025-09-20,CUST-0141,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0638,2025-09-20,CUST-0269,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Customer support helped quickly and Nexora Nova Lite 5G works flawlessly for daily office work.
+REV-0372,2025-09-21,CUST-0205,NX-LAP-01,Nexora Book Pro 14,Laptops,3,"Average experience with Nexora Book Pro 14. Good features overall, nothing extraordinary."
+REV-0492,2025-09-21,CUST-0291,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0139,2025-09-22,CUST-0296,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Customer support helped quickly and Nexora Nova Lite 5G works flawlessly for daily office work.
+REV-0522,2025-09-22,CUST-0092,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0239,2025-09-23,CUST-0281,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0018,2025-09-24,CUST-0091,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,Nexora Nova Lite 5G is decent for the price. Does the job well though packaging could be better.
+REV-0439,2025-09-25,CUST-0295,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0225,2025-09-26,CUST-0224,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,Nexora Edge Air Phone is decent for the price. Does the job well though packaging could be better.
+REV-0559,2025-09-26,CUST-0243,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0120,2025-09-28,CUST-0246,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Fast delivery and Nexora Studio Over-Ear battery easily lasts all day. Very happy with this purchase.
+REV-0381,2025-09-28,CUST-0082,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Software lag and overheating on Nexora Edge Air Phone. Support turnaround was slow for replacement.
+REV-0270,2025-09-29,CUST-0171,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Fast delivery and Nexora Nova Lite 5G battery easily lasts all day. Very happy with this purchase.
+REV-0400,2025-10-01,CUST-0083,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,Nexora Slim 13 Student is decent for the price. Does the job well though packaging could be better.
+REV-0219,2025-10-02,CUST-0088,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0243,2025-10-03,CUST-0310,NX-LAP-03,Nexora Forge G15,Laptops,5,Great value for money! The design and display on Nexora Forge G15 exceeded expectations.
+REV-0594,2025-10-03,CUST-0277,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0418,2025-10-04,CUST-0257,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Battery drains fast on Nexora Edge Air Phone and heating issue makes gaming uncomfortable. Needs a fix.
+REV-0450,2025-10-04,CUST-0223,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Excellent build quality and smooth performance on Nexora Slim 13 Student. Totally worth the price.
+REV-0081,2025-10-08,CUST-0286,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0406,2025-10-09,CUST-0301,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0300,2025-10-10,CUST-0302,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0052,2025-10-11,CUST-0137,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Fast delivery and Nexora Bass Mini Pod battery easily lasts all day. Very happy with this purchase.
+REV-0644,2025-10-11,CUST-0289,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0286,2025-10-12,CUST-0314,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0339,2025-10-13,CUST-0014,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0362,2025-10-14,CUST-0055,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Great value for money! The design and display on Nexora Studio Over-Ear exceeded expectations.
+REV-0673,2025-10-15,CUST-0268,NX-LAP-01,Nexora Book Pro 14,Laptops,3,"Delivery was on time. Nexora Book Pro 14 performs as described, waiting to see long-term durability."
+REV-0137,2025-10-16,CUST-0043,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Excellent build quality and smooth performance on Nexora Bass Mini Pod. Totally worth the price.
+REV-0415,2025-10-16,CUST-0154,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0312,2025-10-17,CUST-0004,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Excellent build quality and smooth performance on Nexora Bass Mini Pod. Totally worth the price.
+REV-0068,2025-10-18,CUST-0195,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Excellent build quality and smooth performance on Nexora Bass Mini Pod. Totally worth the price.
+REV-0224,2025-10-21,CUST-0293,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0475,2025-10-21,CUST-0006,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0131,2025-10-22,CUST-0304,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0218,2025-10-22,CUST-0164,NX-WRB-01,Nexora Watch Core 2,Wearables,3,"Delivery was on time. Nexora Watch Core 2 performs as described, waiting to see long-term durability."
+REV-0448,2025-10-22,CUST-0106,NX-LAP-01,Nexora Book Pro 14,Laptops,3,Nexora Book Pro 14 is decent for the price. Does the job well though packaging could be better.
+REV-0031,2025-10-23,CUST-0047,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Fast delivery and Nexora GaN 65W Charger battery easily lasts all day. Very happy with this purchase.
+REV-0504,2025-10-23,CUST-0213,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0182,2025-10-24,CUST-0179,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0323,2025-10-24,CUST-0318,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Fast delivery and Nexora GaN 65W Charger battery easily lasts all day. Very happy with this purchase.
+REV-0365,2025-10-25,CUST-0148,NX-LAP-03,Nexora Forge G15,Laptops,5,Love the crisp sound and sleek finish on Nexora Forge G15. Would recommend to friends.
+REV-0449,2025-10-26,CUST-0007,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0509,2025-10-26,CUST-0244,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0158,2025-10-27,CUST-0052,NX-LAP-03,Nexora Forge G15,Laptops,5,Love the crisp sound and sleek finish on Nexora Forge G15. Would recommend to friends.
+REV-0330,2025-10-30,CUST-0142,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,3,"Average experience with Nexora Pulse X1 Phone. Good features overall, nothing extraordinary."
+REV-0176,2025-10-31,CUST-0055,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0519,2025-10-31,CUST-0234,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0598,2025-10-31,CUST-0058,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0304,2025-11-01,CUST-0040,NX-WRB-02,Nexora FitBand Go,Wearables,5,Fast delivery and Nexora FitBand Go battery easily lasts all day. Very happy with this purchase.
+REV-0613,2025-11-01,CUST-0006,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Cheap plastic hinge and weak Bluetooth connection on Nexora Bass Mini Pod.
+REV-0623,2025-11-01,CUST-0281,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0146,2025-11-02,CUST-0063,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Excellent build quality and smooth performance on Nexora GaN 65W Charger. Totally worth the price.
+REV-0085,2025-11-03,CUST-0025,NX-LAP-03,Nexora Forge G15,Laptops,4,Great value for money! The design and display on Nexora Forge G15 exceeded expectations.
+REV-0150,2025-11-03,CUST-0022,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Fast delivery and Nexora Bass Mini Pod battery easily lasts all day. Very happy with this purchase.
+REV-0340,2025-11-03,CUST-0186,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0175,2025-11-04,CUST-0233,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0626,2025-11-04,CUST-0253,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Software lag and overheating on Nexora Edge Air Phone. Support turnaround was slow for replacement.
+REV-0111,2025-11-05,CUST-0272,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Excellent build quality and smooth performance on Nexora Book Pro 14. Totally worth the price.
+REV-0166,2025-11-05,CUST-0020,NX-LAP-03,Nexora Forge G15,Laptops,5,Excellent build quality and smooth performance on Nexora Forge G15. Totally worth the price.
+REV-0383,2025-11-06,CUST-0221,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0274,2025-11-07,CUST-0235,NX-WRB-02,Nexora FitBand Go,Wearables,5,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0417,2025-11-07,CUST-0192,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Fast delivery and Nexora Watch Core 2 battery easily lasts all day. Very happy with this purchase.
+REV-0263,2025-11-08,CUST-0291,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0380,2025-11-08,CUST-0237,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0538,2025-11-09,CUST-0006,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0679,2025-11-11,CUST-0052,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0086,2025-11-12,CUST-0308,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0472,2025-11-12,CUST-0199,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0552,2025-11-13,CUST-0017,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Great value for money! The design and display on Nexora Studio Over-Ear exceeded expectations.
+REV-0023,2025-11-14,CUST-0001,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0009,2025-11-15,CUST-0015,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Nexora Edge Air Phone gets very warm while charging and the charger stopped working after two months.
+REV-0148,2025-11-15,CUST-0162,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0159,2025-11-15,CUST-0261,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,3,"Average experience with Nexora Pulse X1 Phone. Good features overall, nothing extraordinary."
+REV-0216,2025-11-15,CUST-0139,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,3,"Delivery was on time. Nexora Pulse X1 Phone performs as described, waiting to see long-term durability."
+REV-0402,2025-11-15,CUST-0029,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0199,2025-11-16,CUST-0036,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0481,2025-11-16,CUST-0094,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0665,2025-11-16,CUST-0148,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0651,2025-11-17,CUST-0123,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0462,2025-11-18,CUST-0215,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0602,2025-11-18,CUST-0101,NX-WRB-02,Nexora FitBand Go,Wearables,4,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0621,2025-11-18,CUST-0023,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Love the crisp sound and sleek finish on Nexora Watch Core 2. Would recommend to friends.
+REV-0350,2025-11-19,CUST-0184,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0257,2025-11-20,CUST-0283,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Excellent build quality and smooth performance on Nexora Nova Lite 5G. Totally worth the price.
+REV-0107,2025-11-22,CUST-0153,NX-LAP-03,Nexora Forge G15,Laptops,5,Great value for money! The design and display on Nexora Forge G15 exceeded expectations.
+REV-0205,2025-11-23,CUST-0096,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Great value for money! The design and display on Nexora Studio Over-Ear exceeded expectations.
+REV-0508,2025-11-23,CUST-0262,NX-WRB-02,Nexora FitBand Go,Wearables,5,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0189,2025-11-25,CUST-0074,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,"Delivery was on time. Nexora Nova Lite 5G performs as described, waiting to see long-term durability."
+REV-0287,2025-11-28,CUST-0238,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Customer support helped quickly and Nexora Nova Lite 5G works flawlessly for daily office work.
+REV-0360,2025-11-28,CUST-0093,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Fast delivery and Nexora Slim 13 Student battery easily lasts all day. Very happy with this purchase.
+REV-0548,2025-11-28,CUST-0316,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0142,2025-11-29,CUST-0287,NX-LAP-03,Nexora Forge G15,Laptops,2,"Had a minor warranty claim delay with Nexora Forge G15, though the product itself works."
+REV-0346,2025-11-29,CUST-0231,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0056,2025-12-02,CUST-0201,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0660,2025-12-02,CUST-0066,NX-WRB-02,Nexora FitBand Go,Wearables,5,Fast delivery and Nexora FitBand Go battery easily lasts all day. Very happy with this purchase.
+REV-0533,2025-12-03,CUST-0102,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,Nexora Echo ANC Buds is decent for the price. Does the job well though packaging could be better.
+REV-0283,2025-12-04,CUST-0057,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Customer support helped quickly and Nexora Bass Mini Pod works flawlessly for daily office work.
+REV-0337,2025-12-05,CUST-0152,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0493,2025-12-05,CUST-0215,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Fast delivery and Nexora Nova Lite 5G battery easily lasts all day. Very happy with this purchase.
+REV-0309,2025-12-06,CUST-0067,NX-AUD-02,Nexora Studio Over-Ear,Audio,3,"Delivery was on time. Nexora Studio Over-Ear performs as described, waiting to see long-term durability."
+REV-0540,2025-12-06,CUST-0302,NX-WRB-01,Nexora Watch Core 2,Wearables,3,"Delivery was on time. Nexora Watch Core 2 performs as described, waiting to see long-term durability."
+REV-0546,2025-12-06,CUST-0065,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Excellent build quality and smooth performance on Nexora Nova Lite 5G. Totally worth the price.
+REV-0331,2025-12-07,CUST-0252,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0524,2025-12-07,CUST-0115,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Fast delivery and Nexora Nova Lite 5G battery easily lasts all day. Very happy with this purchase.
+REV-0322,2025-12-08,CUST-0145,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Delivery was on time. Nexora Slim 13 Student performs as described, waiting to see long-term durability."
+REV-0496,2025-12-09,CUST-0016,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0616,2025-12-09,CUST-0103,NX-LAP-03,Nexora Forge G15,Laptops,3,"Average experience with Nexora Forge G15. Good features overall, nothing extraordinary."
+REV-0430,2025-12-10,CUST-0089,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Excellent build quality and smooth performance on Nexora Bass Mini Pod. Totally worth the price.
+REV-0599,2025-12-10,CUST-0076,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0279,2025-12-11,CUST-0297,NX-WRB-02,Nexora FitBand Go,Wearables,5,Excellent build quality and smooth performance on Nexora FitBand Go. Totally worth the price.
+REV-0404,2025-12-11,CUST-0034,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Average experience with Nexora Slim 13 Student. Good features overall, nothing extraordinary."
+REV-0512,2025-12-11,CUST-0206,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0650,2025-12-11,CUST-0115,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Fast delivery and Nexora Watch Core 2 battery easily lasts all day. Very happy with this purchase.
+REV-0292,2025-12-12,CUST-0190,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Great value for money! The design and display on Nexora Nova Lite 5G exceeded expectations.
+REV-0039,2025-12-13,CUST-0214,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0059,2025-12-14,CUST-0176,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0397,2025-12-14,CUST-0151,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0523,2025-12-14,CUST-0192,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0071,2025-12-15,CUST-0205,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0364,2025-12-16,CUST-0030,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0614,2025-12-16,CUST-0031,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,Nexora Nova Lite 5G is decent for the price. Does the job well though packaging could be better.
+REV-0305,2025-12-17,CUST-0062,NX-LAP-03,Nexora Forge G15,Laptops,4,Love the crisp sound and sleek finish on Nexora Forge G15. Would recommend to friends.
+REV-0141,2025-12-18,CUST-0054,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0207,2025-12-19,CUST-0281,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0668,2025-12-19,CUST-0220,NX-AUD-03,Nexora Bass Mini Pod,Audio,3,Nexora Bass Mini Pod is decent for the price. Does the job well though packaging could be better.
+REV-0428,2025-12-20,CUST-0186,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,Nexora Edge Air Phone is decent for the price. Does the job well though packaging could be better.
+REV-0432,2025-12-20,CUST-0154,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0459,2025-12-20,CUST-0113,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Great value for money! The design and display on Nexora Studio Over-Ear exceeded expectations.
+REV-0197,2025-12-21,CUST-0029,NX-ACC-01,Nexora GaN 65W Charger,Accessories,3,Nexora GaN 65W Charger is decent for the price. Does the job well though packaging could be better.
+REV-0273,2025-12-21,CUST-0084,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Cheap plastic hinge and weak Bluetooth connection on Nexora Bass Mini Pod.
+REV-0314,2025-12-21,CUST-0132,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0388,2025-12-21,CUST-0023,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0094,2025-12-22,CUST-0050,NX-LAP-03,Nexora Forge G15,Laptops,2,"Had a minor warranty claim delay with Nexora Forge G15, though the product itself works."
+REV-0422,2025-12-22,CUST-0302,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Great value for money! The design and display on Nexora Book Pro 14 exceeded expectations.
+REV-0389,2025-12-23,CUST-0305,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0345,2025-12-24,CUST-0171,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Love the crisp sound and sleek finish on Nexora Watch Core 2. Would recommend to friends.
+REV-0513,2025-12-26,CUST-0152,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0192,2025-12-29,CUST-0192,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Great value for money! The design and display on Nexora Edge Air Phone exceeded expectations.
+REV-0268,2025-12-29,CUST-0074,NX-WRB-02,Nexora FitBand Go,Wearables,1,Delivery took longer than promised for Nexora FitBand Go and packaging had minor dents.
+REV-0440,2025-12-29,CUST-0069,NX-AUD-03,Nexora Bass Mini Pod,Audio,4,Excellent build quality and smooth performance on Nexora Bass Mini Pod. Totally worth the price.
+REV-0452,2025-12-30,CUST-0238,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0583,2025-12-30,CUST-0042,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Nexora Edge Air Phone gets very warm while charging and the charger stopped working after two months.
+REV-0028,2025-12-31,CUST-0039,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Edge Air Phone. Totally worth the price.
+REV-0567,2025-12-31,CUST-0024,NX-WRB-02,Nexora FitBand Go,Wearables,5,Love the crisp sound and sleek finish on Nexora FitBand Go. Would recommend to friends.
+REV-0014,2026-01-01,CUST-0022,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0027,2026-01-01,CUST-0058,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0368,2026-01-01,CUST-0212,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,3,"Delivery was on time. Nexora Pulse X1 Phone performs as described, waiting to see long-term durability."
+REV-0211,2026-01-02,CUST-0110,NX-LAP-03,Nexora Forge G15,Laptops,1,Delivery took longer than promised for Nexora Forge G15 and packaging had minor dents.
+REV-0005,2026-01-03,CUST-0204,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Fast delivery and Nexora Watch Core 2 battery easily lasts all day. Very happy with this purchase.
+REV-0160,2026-01-03,CUST-0234,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0431,2026-01-04,CUST-0181,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Cheap plastic hinge and weak Bluetooth connection on Nexora Bass Mini Pod.
+REV-0515,2026-01-05,CUST-0240,NX-LAP-03,Nexora Forge G15,Laptops,3,Nexora Forge G15 is decent for the price. Does the job well though packaging could be better.
+REV-0521,2026-01-05,CUST-0130,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0193,2026-01-06,CUST-0149,NX-PHN-03,Nexora Edge Air Phone,Smartphones,4,Fast delivery and Nexora Edge Air Phone battery easily lasts all day. Very happy with this purchase.
+REV-0183,2026-01-07,CUST-0280,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0293,2026-01-07,CUST-0127,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,Nexora Nova Lite 5G is decent for the price. Does the job well though packaging could be better.
+REV-0343,2026-01-07,CUST-0227,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0642,2026-01-07,CUST-0125,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,3,"Delivery was on time. Nexora Pulse X1 Phone performs as described, waiting to see long-term durability."
+REV-0618,2026-01-08,CUST-0201,NX-WRB-02,Nexora FitBand Go,Wearables,4,Love the crisp sound and sleek finish on Nexora FitBand Go. Would recommend to friends.
+REV-0649,2026-01-08,CUST-0133,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0457,2026-01-10,CUST-0089,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Fast delivery and Nexora Watch Core 2 battery easily lasts all day. Very happy with this purchase.
+REV-0501,2026-01-11,CUST-0002,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0357,2026-01-13,CUST-0165,NX-LAP-03,Nexora Forge G15,Laptops,5,Customer support helped quickly and Nexora Forge G15 works flawlessly for daily office work.
+REV-0491,2026-01-13,CUST-0298,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0195,2026-01-14,CUST-0157,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0564,2026-01-15,CUST-0247,NX-WRB-02,Nexora FitBand Go,Wearables,5,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0520,2026-01-16,CUST-0136,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0321,2026-01-19,CUST-0187,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Love the crisp sound and sleek finish on Nexora Book Pro 14. Would recommend to friends.
+REV-0403,2026-01-19,CUST-0039,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0463,2026-01-19,CUST-0265,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0033,2026-01-20,CUST-0057,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0374,2026-01-20,CUST-0107,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Fast delivery and Nexora Watch Core 2 battery easily lasts all day. Very happy with this purchase.
+REV-0109,2026-01-21,CUST-0134,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Fast delivery and Nexora Studio Over-Ear battery easily lasts all day. Very happy with this purchase.
+REV-0590,2026-01-21,CUST-0029,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Software lag and overheating on Nexora Edge Air Phone. Support turnaround was slow for replacement.
+REV-0112,2026-01-22,CUST-0123,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0226,2026-01-23,CUST-0202,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0080,2026-01-25,CUST-0009,NX-LAP-03,Nexora Forge G15,Laptops,2,Price feels slightly high for Nexora Forge G15 compared to similar options on the market.
+REV-0016,2026-01-26,CUST-0055,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Excellent build quality and smooth performance on Nexora Book Pro 14. Totally worth the price.
+REV-0042,2026-01-28,CUST-0257,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0361,2026-01-28,CUST-0093,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Fast delivery and Nexora Studio Over-Ear battery easily lasts all day. Very happy with this purchase.
+REV-0589,2026-01-28,CUST-0105,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0349,2026-01-30,CUST-0281,NX-LAP-03,Nexora Forge G15,Laptops,1,Price feels slightly high for Nexora Forge G15 compared to similar options on the market.
+REV-0454,2026-01-30,CUST-0129,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Excellent build quality and smooth performance on Nexora GaN 65W Charger. Totally worth the price.
+REV-0122,2026-01-31,CUST-0203,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Great value for money! The design and display on Nexora Book Pro 14 exceeded expectations.
+REV-0154,2026-01-31,CUST-0181,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Excellent build quality and smooth performance on Nexora Book Pro 14. Totally worth the price.
+REV-0479,2026-02-02,CUST-0014,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0624,2026-02-02,CUST-0146,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0151,2026-02-03,CUST-0237,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0470,2026-02-03,CUST-0235,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Excellent build quality and smooth performance on Nexora Slim 13 Student. Totally worth the price.
+REV-0153,2026-02-08,CUST-0179,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0550,2026-02-08,CUST-0154,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0458,2026-02-10,CUST-0228,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Excellent build quality and smooth performance on Nexora Slim 13 Student. Totally worth the price.
+REV-0467,2026-02-11,CUST-0245,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0143,2026-02-12,CUST-0192,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Great value for money! The design and display on Nexora Book Pro 14 exceeded expectations.
+REV-0658,2026-02-12,CUST-0064,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0377,2026-02-13,CUST-0289,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Great value for money! The design and display on Nexora Bass Mini Pod exceeded expectations.
+REV-0441,2026-02-13,CUST-0196,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,"Delivery was on time. Nexora Nova Lite 5G performs as described, waiting to see long-term durability."
+REV-0469,2026-02-13,CUST-0234,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0678,2026-02-13,CUST-0303,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,"Average experience with Nexora Edge Air Phone. Good features overall, nothing extraordinary."
+REV-0048,2026-02-15,CUST-0179,NX-ACC-01,Nexora GaN 65W Charger,Accessories,3,"Average experience with Nexora GaN 65W Charger. Good features overall, nothing extraordinary."
+REV-0572,2026-02-16,CUST-0162,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0047,2026-02-17,CUST-0312,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Love the crisp sound and sleek finish on Nexora Book Pro 14. Would recommend to friends.
+REV-0549,2026-02-18,CUST-0018,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0407,2026-02-20,CUST-0052,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0170,2026-02-21,CUST-0304,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0341,2026-02-21,CUST-0247,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0399,2026-02-22,CUST-0063,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0012,2026-02-24,CUST-0224,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0329,2026-02-24,CUST-0159,NX-LAP-03,Nexora Forge G15,Laptops,5,Great value for money! The design and display on Nexora Forge G15 exceeded expectations.
+REV-0366,2026-02-24,CUST-0017,NX-AUD-03,Nexora Bass Mini Pod,Audio,3,Nexora Bass Mini Pod is decent for the price. Does the job well though packaging could be better.
+REV-0180,2026-02-25,CUST-0110,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0334,2026-02-25,CUST-0304,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,"Delivery was on time. Nexora Edge Air Phone performs as described, waiting to see long-term durability."
+REV-0038,2026-02-26,CUST-0282,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Cheap plastic hinge and weak Bluetooth connection on Nexora Bass Mini Pod.
+REV-0237,2026-02-26,CUST-0072,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Software lag and overheating on Nexora Edge Air Phone. Support turnaround was slow for replacement.
+REV-0497,2026-02-26,CUST-0045,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0640,2026-02-26,CUST-0100,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,2,Price feels slightly high for Nexora Nova Lite 5G compared to similar options on the market.
+REV-0076,2026-02-28,CUST-0317,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Cheap plastic hinge and weak Bluetooth connection on Nexora Bass Mini Pod.
+REV-0174,2026-02-28,CUST-0169,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Fast delivery and Nexora Nova Lite 5G battery easily lasts all day. Very happy with this purchase.
+REV-0610,2026-02-28,CUST-0022,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Excellent build quality and smooth performance on Nexora Echo ANC Buds. Totally worth the price.
+REV-0648,2026-03-03,CUST-0084,NX-LAP-03,Nexora Forge G15,Laptops,2,Price feels slightly high for Nexora Forge G15 compared to similar options on the market.
+REV-0242,2026-03-08,CUST-0229,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Excellent build quality and smooth performance on Nexora GaN 65W Charger. Totally worth the price.
+REV-0434,2026-03-09,CUST-0141,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Fast delivery and Nexora Edge Air Phone battery easily lasts all day. Very happy with this purchase.
+REV-0503,2026-03-09,CUST-0028,NX-WRB-02,Nexora FitBand Go,Wearables,4,Excellent build quality and smooth performance on Nexora FitBand Go. Totally worth the price.
+REV-0635,2026-03-09,CUST-0303,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Great value for money! The design and display on Nexora Book Pro 14 exceeded expectations.
+REV-0659,2026-03-09,CUST-0110,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0100,2026-03-10,CUST-0317,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Great value for money! The design and display on Nexora GaN 65W Charger exceeded expectations.
+REV-0392,2026-03-11,CUST-0106,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0478,2026-03-11,CUST-0228,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0541,2026-03-11,CUST-0111,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0147,2026-03-12,CUST-0273,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0526,2026-03-13,CUST-0313,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0248,2026-03-14,CUST-0146,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0181,2026-03-15,CUST-0049,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0433,2026-03-15,CUST-0093,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Fast delivery and Nexora Watch Core 2 battery easily lasts all day. Very happy with this purchase.
+REV-0235,2026-03-16,CUST-0061,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0563,2026-03-21,CUST-0062,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0675,2026-03-21,CUST-0307,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,2,Delivery took longer than promised for Nexora Nova Lite 5G and packaging had minor dents.
+REV-0557,2026-03-25,CUST-0287,NX-WRB-01,Nexora Watch Core 2,Wearables,3,"Average experience with Nexora Watch Core 2. Good features overall, nothing extraordinary."
+REV-0135,2026-03-26,CUST-0169,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Average experience with Nexora Slim 13 Student. Good features overall, nothing extraordinary."
+REV-0254,2026-03-26,CUST-0167,NX-AUD-02,Nexora Studio Over-Ear,Audio,3,"Average experience with Nexora Studio Over-Ear. Good features overall, nothing extraordinary."
+REV-0488,2026-03-26,CUST-0288,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0169,2026-03-27,CUST-0133,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0591,2026-03-27,CUST-0011,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Excellent build quality and smooth performance on Nexora Slim 13 Student. Totally worth the price.
+REV-0525,2026-03-30,CUST-0292,NX-AUD-03,Nexora Bass Mini Pod,Audio,3,"Delivery was on time. Nexora Bass Mini Pod performs as described, waiting to see long-term durability."
+REV-0250,2026-03-31,CUST-0009,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0405,2026-04-01,CUST-0048,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Battery drains fast on Nexora Edge Air Phone and heating issue makes gaming uncomfortable. Needs a fix.
+REV-0106,2026-04-02,CUST-0242,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Fast delivery and Nexora Slim 13 Student battery easily lasts all day. Very happy with this purchase.
+REV-0278,2026-04-03,CUST-0320,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Excellent build quality and smooth performance on Nexora Bass Mini Pod. Totally worth the price.
+REV-0073,2026-04-04,CUST-0274,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0187,2026-04-05,CUST-0052,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Great value for money! The design and display on Nexora GaN 65W Charger exceeded expectations.
+REV-0502,2026-04-05,CUST-0119,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Battery drains fast on Nexora Edge Air Phone and heating issue makes gaming uncomfortable. Needs a fix.
+REV-0017,2026-04-06,CUST-0294,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0570,2026-04-08,CUST-0230,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0128,2026-04-10,CUST-0264,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0241,2026-04-10,CUST-0113,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Excellent build quality and smooth performance on Nexora Bass Mini Pod. Totally worth the price.
+REV-0032,2026-04-11,CUST-0295,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0376,2026-04-12,CUST-0228,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Disappointed with Nexora Edge Air Phone: noticeable overheating during video calls and poor battery backup.
+REV-0466,2026-04-12,CUST-0121,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Excellent build quality and smooth performance on Nexora Echo ANC Buds. Totally worth the price.
+REV-0653,2026-04-12,CUST-0151,NX-AUD-03,Nexora Bass Mini Pod,Audio,4,Customer support helped quickly and Nexora Bass Mini Pod works flawlessly for daily office work.
+REV-0206,2026-04-13,CUST-0209,NX-LAP-03,Nexora Forge G15,Laptops,2,Delivery took longer than promised for Nexora Forge G15 and packaging had minor dents.
+REV-0375,2026-04-13,CUST-0193,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0482,2026-04-14,CUST-0042,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0445,2026-04-15,CUST-0112,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0029,2026-04-18,CUST-0084,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0065,2026-04-18,CUST-0208,NX-LAP-03,Nexora Forge G15,Laptops,4,Fast delivery and Nexora Forge G15 battery easily lasts all day. Very happy with this purchase.
+REV-0396,2026-04-18,CUST-0107,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0438,2026-04-18,CUST-0021,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0010,2026-04-19,CUST-0060,NX-PHN-03,Nexora Edge Air Phone,Smartphones,4,Customer support helped quickly and Nexora Edge Air Phone works flawlessly for daily office work.
+REV-0220,2026-04-19,CUST-0311,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Great value for money! The design and display on Nexora GaN 65W Charger exceeded expectations.
+REV-0622,2026-04-19,CUST-0169,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0093,2026-04-22,CUST-0167,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0069,2026-04-23,CUST-0162,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0072,2026-04-23,CUST-0284,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0424,2026-04-23,CUST-0222,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Great value for money! The design and display on Nexora GaN 65W Charger exceeded expectations.
+REV-0647,2026-04-23,CUST-0133,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0328,2026-04-24,CUST-0207,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0562,2026-04-24,CUST-0004,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Great value for money! The design and display on Nexora GaN 65W Charger exceeded expectations.
+REV-0324,2026-04-26,CUST-0258,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0527,2026-04-27,CUST-0125,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,Nexora Edge Air Phone is decent for the price. Does the job well though packaging could be better.
+REV-0082,2026-04-28,CUST-0222,NX-AUD-03,Nexora Bass Mini Pod,Audio,3,Nexora Bass Mini Pod is decent for the price. Does the job well though packaging could be better.
+REV-0629,2026-04-30,CUST-0230,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0299,2026-05-01,CUST-0244,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0473,2026-05-01,CUST-0045,NX-LAP-03,Nexora Forge G15,Laptops,4,Love the crisp sound and sleek finish on Nexora Forge G15. Would recommend to friends.
+REV-0547,2026-05-01,CUST-0026,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0666,2026-05-01,CUST-0028,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Excellent build quality and smooth performance on Nexora GaN 65W Charger. Totally worth the price.
+REV-0320,2026-05-02,CUST-0075,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Excellent build quality and smooth performance on Nexora Echo ANC Buds. Totally worth the price.
+REV-0510,2026-05-02,CUST-0022,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Excellent build quality and smooth performance on Nexora Echo ANC Buds. Totally worth the price.
+REV-0055,2026-05-03,CUST-0180,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Excellent build quality and smooth performance on Nexora GaN 65W Charger. Totally worth the price.
+REV-0133,2026-05-03,CUST-0271,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Software lag and overheating on Nexora Edge Air Phone. Support turnaround was slow for replacement.
+REV-0165,2026-05-03,CUST-0210,NX-WRB-02,Nexora FitBand Go,Wearables,3,Nexora FitBand Go is decent for the price. Does the job well though packaging could be better.
+REV-0390,2026-05-03,CUST-0122,NX-LAP-03,Nexora Forge G15,Laptops,5,Love the crisp sound and sleek finish on Nexora Forge G15. Would recommend to friends.
+REV-0269,2026-05-04,CUST-0197,NX-WRB-02,Nexora FitBand Go,Wearables,3,Nexora FitBand Go is decent for the price. Does the job well though packaging could be better.
+REV-0639,2026-05-04,CUST-0208,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0088,2026-05-05,CUST-0020,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,Nexora Edge Air Phone is decent for the price. Does the job well though packaging could be better.
+REV-0209,2026-05-05,CUST-0151,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0281,2026-05-05,CUST-0075,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Great value for money! The design and display on Nexora Studio Over-Ear exceeded expectations.
+REV-0607,2026-05-05,CUST-0009,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0487,2026-05-06,CUST-0293,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0485,2026-05-08,CUST-0087,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Love the crisp sound and sleek finish on Nexora Book Pro 14. Would recommend to friends.
+REV-0468,2026-05-09,CUST-0251,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0282,2026-05-11,CUST-0028,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0288,2026-05-11,CUST-0116,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Great value for money! The design and display on Nexora Book Pro 14 exceeded expectations.
+REV-0528,2026-05-12,CUST-0022,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0271,2026-05-13,CUST-0252,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Great value for money! The design and display on Nexora GaN 65W Charger exceeded expectations.
+REV-0026,2026-05-15,CUST-0061,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Fast delivery and Nexora GaN 65W Charger battery easily lasts all day. Very happy with this purchase.
+REV-0267,2026-05-16,CUST-0196,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0004,2026-05-17,CUST-0098,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0095,2026-05-17,CUST-0004,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0465,2026-05-17,CUST-0247,NX-WRB-02,Nexora FitBand Go,Wearables,5,Excellent build quality and smooth performance on Nexora FitBand Go. Totally worth the price.
+REV-0090,2026-05-19,CUST-0218,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Nexora Edge Air Phone gets very warm while charging and the charger stopped working after two months.
+REV-0412,2026-05-19,CUST-0071,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Excellent build quality and smooth performance on Nexora Slim 13 Student. Totally worth the price.
+REV-0676,2026-05-19,CUST-0161,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Fast delivery and Nexora Watch Core 2 battery easily lasts all day. Very happy with this purchase.
+REV-0326,2026-05-20,CUST-0118,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0006,2026-05-21,CUST-0213,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0342,2026-05-22,CUST-0158,NX-AUD-02,Nexora Studio Over-Ear,Audio,3,"Delivery was on time. Nexora Studio Over-Ear performs as described, waiting to see long-term durability."
+REV-0414,2026-05-22,CUST-0049,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0007,2026-05-23,CUST-0088,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Fast delivery and Nexora Studio Over-Ear battery easily lasts all day. Very happy with this purchase.
+REV-0429,2026-05-23,CUST-0192,NX-WRB-02,Nexora FitBand Go,Wearables,5,Fast delivery and Nexora FitBand Go battery easily lasts all day. Very happy with this purchase.
+REV-0332,2026-05-24,CUST-0242,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Excellent build quality and smooth performance on Nexora Nova Lite 5G. Totally worth the price.
+REV-0637,2026-05-24,CUST-0240,NX-WRB-02,Nexora FitBand Go,Wearables,5,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0426,2026-05-25,CUST-0224,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Software lag and overheating on Nexora Edge Air Phone. Support turnaround was slow for replacement.
+REV-0037,2026-05-26,CUST-0024,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0419,2026-05-26,CUST-0277,NX-WRB-02,Nexora FitBand Go,Wearables,3,"Delivery was on time. Nexora FitBand Go performs as described, waiting to see long-term durability."
+REV-0551,2026-05-26,CUST-0078,NX-AUD-02,Nexora Studio Over-Ear,Audio,3,"Delivery was on time. Nexora Studio Over-Ear performs as described, waiting to see long-term durability."
+REV-0620,2026-05-26,CUST-0132,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Delivery was on time. Nexora Slim 13 Student performs as described, waiting to see long-term durability."
+REV-0058,2026-05-28,CUST-0230,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Love the crisp sound and sleek finish on Nexora Edge Air Phone. Would recommend to friends.
+REV-0089,2026-05-28,CUST-0177,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Customer support helped quickly and Nexora Nova Lite 5G works flawlessly for daily office work.
+REV-0657,2026-05-28,CUST-0224,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0101,2026-05-29,CUST-0088,NX-AUD-03,Nexora Bass Mini Pod,Audio,4,Fast delivery and Nexora Bass Mini Pod battery easily lasts all day. Very happy with this purchase.
+REV-0266,2026-05-29,CUST-0115,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,"Delivery was on time. Nexora Echo ANC Buds performs as described, waiting to see long-term durability."
+REV-0344,2026-05-29,CUST-0236,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0379,2026-05-29,CUST-0056,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0227,2026-05-30,CUST-0118,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0022,2026-05-31,CUST-0135,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Great value for money! The design and display on Nexora Nova Lite 5G exceeded expectations.
+REV-0117,2026-05-31,CUST-0109,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,"Delivery was on time. Nexora Echo ANC Buds performs as described, waiting to see long-term durability."
+REV-0025,2026-06-01,CUST-0199,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0545,2026-06-01,CUST-0103,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0130,2026-06-02,CUST-0293,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0395,2026-06-02,CUST-0018,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0096,2026-06-07,CUST-0179,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0110,2026-06-07,CUST-0119,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0155,2026-06-07,CUST-0279,NX-WRB-02,Nexora FitBand Go,Wearables,4,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0401,2026-06-07,CUST-0307,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0036,2026-06-10,CUST-0100,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0044,2026-06-10,CUST-0059,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0588,2026-06-12,CUST-0047,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Software lag and overheating on Nexora Edge Air Phone. Support turnaround was slow for replacement.
+REV-0126,2026-06-14,CUST-0084,NX-WRB-02,Nexora FitBand Go,Wearables,5,Love the crisp sound and sleek finish on Nexora FitBand Go. Would recommend to friends.
+REV-0373,2026-06-16,CUST-0006,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,3,"Average experience with Nexora Pulse X1 Phone. Good features overall, nothing extraordinary."
+REV-0656,2026-06-16,CUST-0065,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,Nexora Slim 13 Student is decent for the price. Does the job well though packaging could be better.
+REV-0087,2026-06-17,CUST-0217,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0102,2026-06-20,CUST-0072,NX-WRB-02,Nexora FitBand Go,Wearables,5,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0077,2026-06-21,CUST-0213,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,1,Delivery took longer than promised for Nexora Nova Lite 5G and packaging had minor dents.
+REV-0291,2026-06-21,CUST-0051,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0354,2026-06-21,CUST-0014,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0576,2026-06-21,CUST-0041,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0382,2026-06-22,CUST-0025,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0451,2026-06-23,CUST-0142,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0217,2026-06-25,CUST-0058,NX-LAP-03,Nexora Forge G15,Laptops,5,Excellent build quality and smooth performance on Nexora Forge G15. Totally worth the price.
+REV-0264,2026-06-25,CUST-0046,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Great value for money! The design and display on Nexora Nova Lite 5G exceeded expectations.
+REV-0214,2026-06-27,CUST-0162,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0413,2026-06-28,CUST-0118,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,"Average experience with Nexora Nova Lite 5G. Good features overall, nothing extraordinary."
+REV-0284,2026-06-30,CUST-0084,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Fast delivery and Nexora Slim 13 Student battery easily lasts all day. Very happy with this purchase.
+REV-0318,2026-07-01,CUST-0034,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Fast delivery and Nexora Studio Over-Ear battery easily lasts all day. Very happy with this purchase.
+REV-0423,2026-07-02,CUST-0317,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,1,Price feels slightly high for Nexora Nova Lite 5G compared to similar options on the market.
+REV-0231,2026-07-03,CUST-0169,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0255,2026-07-03,CUST-0099,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0461,2026-07-03,CUST-0151,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Nexora Edge Air Phone gets very warm while charging and the charger stopped working after two months.
+REV-0210,2026-07-05,CUST-0074,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Fast delivery and Nexora Edge Air Phone battery easily lasts all day. Very happy with this purchase.
+REV-0105,2026-07-07,CUST-0158,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0246,2026-07-07,CUST-0105,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Customer support helped quickly and Nexora Nova Lite 5G works flawlessly for daily office work.
+REV-0319,2026-07-09,CUST-0073,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0156,2026-07-11,CUST-0150,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Great value for money! The design and display on Nexora Nova Lite 5G exceeded expectations.
+REV-0313,2026-07-11,CUST-0181,NX-WRB-02,Nexora FitBand Go,Wearables,4,Excellent build quality and smooth performance on Nexora FitBand Go. Totally worth the price.
+REV-0051,2026-07-15,CUST-0298,NX-WRB-02,Nexora FitBand Go,Wearables,4,Love the crisp sound and sleek finish on Nexora FitBand Go. Would recommend to friends.
+REV-0078,2026-07-15,CUST-0007,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Great value for money! The design and display on Nexora Studio Over-Ear exceeded expectations.
+REV-0020,2026-07-17,CUST-0276,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0265,2026-07-19,CUST-0006,NX-AUD-03,Nexora Bass Mini Pod,Audio,3,"Average experience with Nexora Bass Mini Pod. Good features overall, nothing extraordinary."
+REV-0157,2026-07-20,CUST-0123,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0636,2026-07-20,CUST-0136,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0505,2026-07-21,CUST-0139,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0003,2026-07-22,CUST-0260,NX-LAP-03,Nexora Forge G15,Laptops,3,Nexora Forge G15 is decent for the price. Does the job well though packaging could be better.
+REV-0348,2026-07-22,CUST-0106,NX-WRB-02,Nexora FitBand Go,Wearables,4,Fast delivery and Nexora FitBand Go battery easily lasts all day. Very happy with this purchase.
+REV-0161,2026-07-23,CUST-0210,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0596,2026-07-23,CUST-0052,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0507,2026-07-24,CUST-0130,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,2,"Had a minor warranty claim delay with Nexora Nova Lite 5G, though the product itself works."
+REV-0584,2026-07-27,CUST-0202,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0409,2026-07-28,CUST-0053,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,Nexora Slim 13 Student is decent for the price. Does the job well though packaging could be better.
+REV-0553,2026-07-28,CUST-0153,NX-WRB-02,Nexora FitBand Go,Wearables,4,Fast delivery and Nexora FitBand Go battery easily lasts all day. Very happy with this purchase.
+REV-0057,2026-07-29,CUST-0088,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0236,2026-07-29,CUST-0291,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,"Delivery was on time. Nexora Nova Lite 5G performs as described, waiting to see long-term durability."
+REV-0310,2026-07-29,CUST-0129,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Love the crisp sound and sleek finish on Nexora Watch Core 2. Would recommend to friends.
+REV-0517,2026-07-30,CUST-0057,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0079,2026-08-04,CUST-0207,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0191,2026-08-04,CUST-0131,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Fast delivery and Nexora GaN 65W Charger battery easily lasts all day. Very happy with this purchase.
+REV-0253,2026-08-05,CUST-0073,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Edge Air Phone. Totally worth the price.
+REV-0579,2026-08-06,CUST-0188,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0315,2026-08-09,CUST-0096,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0045,2026-08-12,CUST-0233,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Great value for money! The design and display on Nexora Edge Air Phone exceeded expectations.
+REV-0121,2026-08-12,CUST-0302,NX-WRB-01,Nexora Watch Core 2,Wearables,3,"Average experience with Nexora Watch Core 2. Good features overall, nothing extraordinary."
+REV-0370,2026-08-12,CUST-0138,NX-WRB-02,Nexora FitBand Go,Wearables,5,Customer support helped quickly and Nexora FitBand Go works flawlessly for daily office work.
+REV-0586,2026-08-13,CUST-0143,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0276,2026-08-14,CUST-0079,NX-LAP-03,Nexora Forge G15,Laptops,1,Delivery took longer than promised for Nexora Forge G15 and packaging had minor dents.
+REV-0285,2026-08-14,CUST-0142,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0486,2026-08-14,CUST-0013,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Great value for money! The design and display on Nexora Studio Over-Ear exceeded expectations.
+REV-0294,2026-08-16,CUST-0027,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0489,2026-08-16,CUST-0227,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Fast delivery and Nexora Bass Mini Pod battery easily lasts all day. Very happy with this purchase.
+REV-0233,2026-08-17,CUST-0233,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Excellent build quality and smooth performance on Nexora Slim 13 Student. Totally worth the price.
+REV-0671,2026-08-18,CUST-0135,NX-WRB-02,Nexora FitBand Go,Wearables,2,Price feels slightly high for Nexora FitBand Go compared to similar options on the market.
+REV-0480,2026-08-19,CUST-0242,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0670,2026-08-19,CUST-0098,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Great value for money! The design and display on Nexora Book Pro 14 exceeded expectations.
+REV-0625,2026-08-20,CUST-0081,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0535,2026-08-22,CUST-0146,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Cheap plastic hinge and weak Bluetooth connection on Nexora Bass Mini Pod.
+REV-0539,2026-08-22,CUST-0091,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Love the crisp sound and sleek finish on Nexora Watch Core 2. Would recommend to friends.
+REV-0605,2026-08-22,CUST-0093,NX-PHN-03,Nexora Edge Air Phone,Smartphones,4,Love the crisp sound and sleek finish on Nexora Edge Air Phone. Would recommend to friends.
+REV-0013,2026-08-23,CUST-0089,NX-WRB-02,Nexora FitBand Go,Wearables,3,"Delivery was on time. Nexora FitBand Go performs as described, waiting to see long-term durability."
+REV-0560,2026-08-23,CUST-0210,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0229,2026-08-25,CUST-0164,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Excellent build quality and smooth performance on Nexora Bass Mini Pod. Totally worth the price.
+REV-0171,2026-08-26,CUST-0295,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Customer support helped quickly and Nexora Watch Core 2 works flawlessly for daily office work.
+REV-0477,2026-08-26,CUST-0220,NX-LAP-03,Nexora Forge G15,Laptops,4,Fast delivery and Nexora Forge G15 battery easily lasts all day. Very happy with this purchase.
+REV-0280,2026-08-27,CUST-0056,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0677,2026-08-31,CUST-0224,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,Nexora Edge Air Phone is decent for the price. Does the job well though packaging could be better.
+REV-0008,2026-09-02,CUST-0042,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0258,2026-09-02,CUST-0036,NX-WRB-02,Nexora FitBand Go,Wearables,4,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0387,2026-09-02,CUST-0254,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,3,"Average experience with Nexora Pulse X1 Phone. Good features overall, nothing extraordinary."
+REV-0444,2026-09-02,CUST-0029,NX-WRB-02,Nexora FitBand Go,Wearables,5,Fast delivery and Nexora FitBand Go battery easily lasts all day. Very happy with this purchase.
+REV-0054,2026-09-03,CUST-0297,NX-LAP-03,Nexora Forge G15,Laptops,2,"Had a minor warranty claim delay with Nexora Forge G15, though the product itself works."
+REV-0194,2026-09-03,CUST-0052,NX-PHN-03,Nexora Edge Air Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Edge Air Phone. Totally worth the price.
+REV-0290,2026-09-03,CUST-0275,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0442,2026-09-03,CUST-0011,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,3,Nexora Pulse X1 Phone is decent for the price. Does the job well though packaging could be better.
+REV-0516,2026-09-03,CUST-0277,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,4,Excellent build quality and smooth performance on Nexora Nova Lite 5G. Totally worth the price.
+REV-0628,2026-09-04,CUST-0072,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Customer support helped quickly and Nexora Nova Lite 5G works flawlessly for daily office work.
+REV-0272,2026-09-05,CUST-0043,NX-AUD-03,Nexora Bass Mini Pod,Audio,3,"Average experience with Nexora Bass Mini Pod. Good features overall, nothing extraordinary."
+REV-0604,2026-09-05,CUST-0249,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Average experience with Nexora Slim 13 Student. Good features overall, nothing extraordinary."
+REV-0034,2026-09-06,CUST-0210,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0168,2026-09-06,CUST-0069,NX-LAP-01,Nexora Book Pro 14,Laptops,3,"Delivery was on time. Nexora Book Pro 14 performs as described, waiting to see long-term durability."
+REV-0338,2026-09-06,CUST-0237,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Excellent build quality and smooth performance on Nexora Slim 13 Student. Totally worth the price.
+REV-0062,2026-09-07,CUST-0303,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,"Average experience with Nexora Echo ANC Buds. Good features overall, nothing extraordinary."
+REV-0408,2026-09-07,CUST-0141,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Software lag and overheating on Nexora Edge Air Phone. Support turnaround was slow for replacement.
+REV-0447,2026-09-07,CUST-0047,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Fast delivery and Nexora Slim 13 Student battery easily lasts all day. Very happy with this purchase.
+REV-0495,2026-09-07,CUST-0158,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Cheap plastic hinge and weak Bluetooth connection on Nexora Bass Mini Pod.
+REV-0119,2026-09-09,CUST-0245,NX-LAP-03,Nexora Forge G15,Laptops,5,Customer support helped quickly and Nexora Forge G15 works flawlessly for daily office work.
+REV-0136,2026-09-09,CUST-0255,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0325,2026-09-09,CUST-0308,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,Nexora Nova Lite 5G is decent for the price. Does the job well though packaging could be better.
+REV-0261,2026-09-10,CUST-0210,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0398,2026-09-10,CUST-0068,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0113,2026-09-11,CUST-0020,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Nexora Edge Air Phone gets very warm while charging and the charger stopped working after two months.
+REV-0221,2026-09-12,CUST-0264,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0455,2026-09-12,CUST-0036,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Excellent build quality and smooth performance on Nexora Slim 13 Student. Totally worth the price.
+REV-0612,2026-09-13,CUST-0137,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,"Delivery was on time. Nexora Nova Lite 5G performs as described, waiting to see long-term durability."
+REV-0123,2026-09-14,CUST-0135,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,"Average experience with Nexora Echo ANC Buds. Good features overall, nothing extraordinary."
+REV-0571,2026-09-15,CUST-0014,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0543,2026-09-18,CUST-0007,NX-LAP-03,Nexora Forge G15,Laptops,5,Love the crisp sound and sleek finish on Nexora Forge G15. Would recommend to friends.
+REV-0667,2026-09-18,CUST-0243,NX-WRB-02,Nexora FitBand Go,Wearables,3,"Average experience with Nexora FitBand Go. Good features overall, nothing extraordinary."
+REV-0063,2026-09-22,CUST-0294,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0456,2026-09-25,CUST-0011,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0249,2026-09-26,CUST-0076,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0277,2026-09-26,CUST-0210,NX-WRB-01,Nexora Watch Core 2,Wearables,3,"Average experience with Nexora Watch Core 2. Good features overall, nothing extraordinary."
+REV-0179,2026-09-27,CUST-0184,NX-AUD-02,Nexora Studio Over-Ear,Audio,3,Nexora Studio Over-Ear is decent for the price. Does the job well though packaging could be better.
+REV-0663,2026-09-27,CUST-0002,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0306,2026-09-28,CUST-0268,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0436,2026-09-28,CUST-0021,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Great value for money! The design and display on Nexora Edge Air Phone exceeded expectations.
+REV-0053,2026-09-29,CUST-0210,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0587,2026-09-29,CUST-0274,NX-WRB-02,Nexora FitBand Go,Wearables,5,Great value for money! The design and display on Nexora FitBand Go exceeded expectations.
+REV-0297,2026-10-01,CUST-0282,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,3,"Delivery was on time. Nexora Nova Lite 5G performs as described, waiting to see long-term durability."
+REV-0672,2026-10-02,CUST-0137,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Love the crisp sound and sleek finish on Nexora Watch Core 2. Would recommend to friends.
+REV-0228,2026-10-03,CUST-0021,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0347,2026-10-03,CUST-0214,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0356,2026-10-04,CUST-0220,NX-WRB-01,Nexora Watch Core 2,Wearables,3,Nexora Watch Core 2 is decent for the price. Does the job well though packaging could be better.
+REV-0499,2026-10-04,CUST-0014,NX-AUD-01,Nexora Echo ANC Buds,Audio,3,"Delivery was on time. Nexora Echo ANC Buds performs as described, waiting to see long-term durability."
+REV-0203,2026-10-06,CUST-0088,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0471,2026-10-06,CUST-0180,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0386,2026-10-07,CUST-0001,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0384,2026-10-08,CUST-0086,NX-PHN-03,Nexora Edge Air Phone,Smartphones,1,Nexora Edge Air Phone gets very warm while charging and the charger stopped working after two months.
+REV-0208,2026-10-09,CUST-0132,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Fast delivery and Nexora Pulse X1 Phone battery easily lasts all day. Very happy with this purchase.
+REV-0256,2026-10-09,CUST-0009,NX-LAP-03,Nexora Forge G15,Laptops,5,Love the crisp sound and sleek finish on Nexora Forge G15. Would recommend to friends.
+REV-0476,2026-10-09,CUST-0288,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Fast delivery and Nexora GaN 65W Charger battery easily lasts all day. Very happy with this purchase.
+REV-0317,2026-10-10,CUST-0133,NX-LAP-03,Nexora Forge G15,Laptops,5,Customer support helped quickly and Nexora Forge G15 works flawlessly for daily office work.
+REV-0041,2026-10-12,CUST-0224,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Nexora Edge Air Phone gets very warm while charging and the charger stopped working after two months.
+REV-0064,2026-10-12,CUST-0158,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0129,2026-10-12,CUST-0299,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Great value for money! The design and display on Nexora GaN 65W Charger exceeded expectations.
+REV-0238,2026-10-14,CUST-0317,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Great value for money! The design and display on Nexora GaN 65W Charger exceeded expectations.
+REV-0641,2026-10-15,CUST-0203,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Customer support helped quickly and Nexora Slim 13 Student works flawlessly for daily office work.
+REV-0108,2026-10-16,CUST-0061,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0164,2026-10-16,CUST-0166,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0132,2026-10-17,CUST-0276,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Excellent build quality and smooth performance on Nexora GaN 65W Charger. Totally worth the price.
+REV-0134,2026-10-17,CUST-0008,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,2,"Had a minor warranty claim delay with Nexora Nova Lite 5G, though the product itself works."
+REV-0358,2026-10-18,CUST-0256,NX-AUD-03,Nexora Bass Mini Pod,Audio,1,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0494,2026-10-18,CUST-0047,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Excellent build quality and smooth performance on Nexora Book Pro 14. Totally worth the price.
+REV-0002,2026-10-19,CUST-0011,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,Nexora Slim 13 Student is decent for the price. Does the job well though packaging could be better.
+REV-0303,2026-10-21,CUST-0269,NX-WRB-02,Nexora FitBand Go,Wearables,5,Excellent build quality and smooth performance on Nexora FitBand Go. Totally worth the price.
+REV-0617,2026-10-22,CUST-0306,NX-LAP-03,Nexora Forge G15,Laptops,4,Love the crisp sound and sleek finish on Nexora Forge G15. Would recommend to friends.
+REV-0573,2026-10-25,CUST-0212,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0574,2026-10-26,CUST-0018,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,2,Price feels slightly high for Nexora Nova Lite 5G compared to similar options on the market.
+REV-0098,2026-10-27,CUST-0122,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,2,"Had a minor warranty claim delay with Nexora Nova Lite 5G, though the product itself works."
+REV-0213,2026-10-29,CUST-0093,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Fast delivery and Nexora Studio Over-Ear battery easily lasts all day. Very happy with this purchase.
+REV-0355,2026-10-29,CUST-0103,NX-PHN-03,Nexora Edge Air Phone,Smartphones,2,Battery drains fast on Nexora Edge Air Phone and heating issue makes gaming uncomfortable. Needs a fix.
+REV-0643,2026-10-29,CUST-0046,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0327,2026-10-31,CUST-0187,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0453,2026-11-01,CUST-0216,NX-LAP-03,Nexora Forge G15,Laptops,2,Price feels slightly high for Nexora Forge G15 compared to similar options on the market.
+REV-0646,2026-11-03,CUST-0109,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0083,2026-11-04,CUST-0010,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0125,2026-11-04,CUST-0117,NX-LAP-03,Nexora Forge G15,Laptops,5,Fast delivery and Nexora Forge G15 battery easily lasts all day. Very happy with this purchase.
+REV-0561,2026-11-04,CUST-0079,NX-LAP-03,Nexora Forge G15,Laptops,3,"Delivery was on time. Nexora Forge G15 performs as described, waiting to see long-term durability."
+REV-0601,2026-11-04,CUST-0030,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Delivery was on time. Nexora Slim 13 Student performs as described, waiting to see long-term durability."
+REV-0050,2026-11-06,CUST-0253,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Customer support helped quickly and Nexora Echo ANC Buds works flawlessly for daily office work.
+REV-0118,2026-11-07,CUST-0263,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Excellent build quality and smooth performance on Nexora Book Pro 14. Totally worth the price.
+REV-0575,2026-11-07,CUST-0123,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,1,"Had a minor warranty claim delay with Nexora Nova Lite 5G, though the product itself works."
+REV-0655,2026-11-07,CUST-0170,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Great value for money! The design and display on Nexora Pulse X1 Phone exceeded expectations.
+REV-0043,2026-11-08,CUST-0209,NX-LAP-01,Nexora Book Pro 14,Laptops,3,Nexora Book Pro 14 is decent for the price. Does the job well though packaging could be better.
+REV-0311,2026-11-09,CUST-0174,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Customer support helped quickly and Nexora Book Pro 14 works flawlessly for daily office work.
+REV-0416,2026-11-09,CUST-0303,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0536,2026-11-09,CUST-0090,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0556,2026-11-09,CUST-0219,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0674,2026-11-09,CUST-0295,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Love the crisp sound and sleek finish on Nexora GaN 65W Charger. Would recommend to friends.
+REV-0030,2026-11-10,CUST-0262,NX-LAP-02,Nexora Slim 13 Student,Laptops,3,"Delivery was on time. Nexora Slim 13 Student performs as described, waiting to see long-term durability."
+REV-0443,2026-11-10,CUST-0020,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Excellent build quality and smooth performance on Nexora Studio Over-Ear. Totally worth the price.
+REV-0592,2026-11-12,CUST-0022,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0385,2026-11-13,CUST-0136,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0645,2026-11-13,CUST-0124,NX-AUD-01,Nexora Echo ANC Buds,Audio,4,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0363,2026-11-14,CUST-0219,NX-WRB-02,Nexora FitBand Go,Wearables,4,Excellent build quality and smooth performance on Nexora FitBand Go. Totally worth the price.
+REV-0167,2026-11-15,CUST-0110,NX-PHN-03,Nexora Edge Air Phone,Smartphones,5,Customer support helped quickly and Nexora Edge Air Phone works flawlessly for daily office work.
+REV-0580,2026-11-16,CUST-0243,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,5,Love the crisp sound and sleek finish on Nexora Pulse X1 Phone. Would recommend to friends.
+REV-0421,2026-11-17,CUST-0196,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0099,2026-11-19,CUST-0081,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0152,2026-11-21,CUST-0106,NX-ACC-01,Nexora GaN 65W Charger,Accessories,5,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0566,2026-11-21,CUST-0180,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Love the crisp sound and sleek finish on Nexora Nova Lite 5G. Would recommend to friends.
+REV-0633,2026-11-21,CUST-0049,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Love the crisp sound and sleek finish on Nexora Echo ANC Buds. Would recommend to friends.
+REV-0024,2026-11-22,CUST-0227,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0532,2026-11-23,CUST-0128,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0001,2026-11-24,CUST-0261,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Nexora Bass Mini Pod has frequent Bluetooth disconnect issues when walking outdoors.
+REV-0021,2026-11-24,CUST-0206,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Love the crisp sound and sleek finish on Nexora Bass Mini Pod. Would recommend to friends.
+REV-0244,2026-11-26,CUST-0073,NX-LAP-03,Nexora Forge G15,Laptops,3,"Average experience with Nexora Forge G15. Good features overall, nothing extraordinary."
+REV-0460,2026-11-26,CUST-0200,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Excellent build quality and smooth performance on Nexora Book Pro 14. Totally worth the price.
+REV-0529,2026-11-26,CUST-0041,NX-LAP-02,Nexora Slim 13 Student,Laptops,4,Great value for money! The design and display on Nexora Slim 13 Student exceeded expectations.
+REV-0103,2026-11-27,CUST-0168,NX-PHN-02,Nexora Nova Lite 5G,Smartphones,5,Customer support helped quickly and Nexora Nova Lite 5G works flawlessly for daily office work.
+REV-0289,2026-11-27,CUST-0092,NX-AUD-03,Nexora Bass Mini Pod,Audio,2,Left earbud stopped pairing on Nexora Bass Mini Pod within three weeks. Audio cuts out constantly.
+REV-0425,2026-11-28,CUST-0184,NX-WRB-02,Nexora FitBand Go,Wearables,5,Love the crisp sound and sleek finish on Nexora FitBand Go. Would recommend to friends.
+REV-0066,2026-11-29,CUST-0155,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0144,2026-11-29,CUST-0276,NX-ACC-01,Nexora GaN 65W Charger,Accessories,4,Customer support helped quickly and Nexora GaN 65W Charger works flawlessly for daily office work.
+REV-0351,2026-11-29,CUST-0244,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Excellent build quality and smooth performance on Nexora Echo ANC Buds. Totally worth the price.
+REV-0631,2026-11-29,CUST-0187,NX-LAP-03,Nexora Forge G15,Laptops,5,Fast delivery and Nexora Forge G15 battery easily lasts all day. Very happy with this purchase.
+REV-0335,2026-12-01,CUST-0051,NX-AUD-02,Nexora Studio Over-Ear,Audio,5,Customer support helped quickly and Nexora Studio Over-Ear works flawlessly for daily office work.
+REV-0251,2026-12-02,CUST-0078,NX-ACC-01,Nexora GaN 65W Charger,Accessories,3,"Delivery was on time. Nexora GaN 65W Charger performs as described, waiting to see long-term durability."
+REV-0483,2026-12-02,CUST-0221,NX-AUD-03,Nexora Bass Mini Pod,Audio,5,Great value for money! The design and display on Nexora Bass Mini Pod exceeded expectations.
+REV-0173,2026-12-04,CUST-0233,NX-WRB-01,Nexora Watch Core 2,Wearables,4,Great value for money! The design and display on Nexora Watch Core 2 exceeded expectations.
+REV-0275,2026-12-04,CUST-0201,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Customer support helped quickly and Nexora Pulse X1 Phone works flawlessly for daily office work.
+REV-0531,2026-12-05,CUST-0280,NX-LAP-02,Nexora Slim 13 Student,Laptops,5,Love the crisp sound and sleek finish on Nexora Slim 13 Student. Would recommend to friends.
+REV-0252,2026-12-08,CUST-0229,NX-LAP-01,Nexora Book Pro 14,Laptops,4,Excellent build quality and smooth performance on Nexora Book Pro 14. Totally worth the price.
+REV-0015,2026-12-09,CUST-0014,NX-WRB-01,Nexora Watch Core 2,Wearables,5,Excellent build quality and smooth performance on Nexora Watch Core 2. Totally worth the price.
+REV-0585,2026-12-09,CUST-0191,NX-LAP-01,Nexora Book Pro 14,Laptops,3,"Delivery was on time. Nexora Book Pro 14 performs as described, waiting to see long-term durability."
+REV-0542,2026-12-10,CUST-0238,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Fast delivery and Nexora Echo ANC Buds battery easily lasts all day. Very happy with this purchase.
+REV-0234,2026-12-11,CUST-0267,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0352,2026-12-12,CUST-0268,NX-LAP-02,Nexora Slim 13 Student,Laptops,2,Delivery took longer than promised for Nexora Slim 13 Student and packaging had minor dents.
+REV-0067,2026-12-14,CUST-0176,NX-AUD-02,Nexora Studio Over-Ear,Audio,4,Love the crisp sound and sleek finish on Nexora Studio Over-Ear. Would recommend to friends.
+REV-0555,2026-12-14,CUST-0094,NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,4,Excellent build quality and smooth performance on Nexora Pulse X1 Phone. Totally worth the price.
+REV-0162,2026-12-16,CUST-0043,NX-PHN-03,Nexora Edge Air Phone,Smartphones,3,"Average experience with Nexora Edge Air Phone. Good features overall, nothing extraordinary."
+REV-0127,2026-12-17,CUST-0149,NX-AUD-01,Nexora Echo ANC Buds,Audio,5,Great value for money! The design and display on Nexora Echo ANC Buds exceeded expectations.
+REV-0262,2026-12-17,CUST-0074,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Fast delivery and Nexora Book Pro 14 battery easily lasts all day. Very happy with this purchase.
+REV-0537,2026-12-20,CUST-0199,NX-PHN-03,Nexora Edge Air Phone,Smartphones,4,Love the crisp sound and sleek finish on Nexora Edge Air Phone. Would recommend to friends.
+REV-0138,2026-12-23,CUST-0258,NX-LAP-01,Nexora Book Pro 14,Laptops,5,Love the crisp sound and sleek finish on Nexora Book Pro 14. Would recommend to friends.
+REV-0506,2026-12-23,CUST-0297,NX-WRB-02,Nexora FitBand Go,Wearables,3,Nexora FitBand Go is decent for the price. Does the job well though packaging could be better.

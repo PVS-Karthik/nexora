@@ -1,0 +1,11 @@
+competitor_id,competitor_name,product_name,category,unit_price,rating,key_features,positioning_note,data_source
+CMP-01,VoltPeak,VoltPeak Alpha 5G,Smartphones,46999,4.4,"120Hz AMOLED, 5000mAh, 65W Fast Charge, 5G",Strong camera marketing & retail reach,Sample Demonstration Data
+CMP-02,VoltPeak,VoltPeak Lite 5G,Smartphones,21499,4.1,"90Hz LCD, 5000mAh, 33W Charge, 5G",Aggressive festive discounting,Sample Demonstration Data
+CMP-03,SkyTech,SkyTech ProBook 14,Laptops,82999,4.5,"14-inch 2.8K, 16GB RAM, 1TB SSD, Metal Body",Enterprise warranty bundle,Sample Demonstration Data
+CMP-04,SkyTech,SkyTech Note 13,Laptops,45999,4.0,"13.3-inch FHD, 8GB RAM, 512GB SSD",Popular campus tie-ups,Sample Demonstration Data
+CMP-05,SonicWave,SonicWave ANC Pro,Audio,7499,4.3,"42dB ANC, 32h Battery, Multipoint BT 5.3",Premium brand recall,Sample Demonstration Data
+CMP-06,SonicWave,SonicWave Go Pod,Audio,2699,3.9,"24h Battery, IPX4, BT 5.2",Low entry price,Sample Demonstration Data
+CMP-07,PulseGear,PulseGear Watch S,Wearables,9999,4.2,"AMOLED, GPS, SpO2, 7-day Battery",Fitness app community,Sample Demonstration Data
+CMP-08,PulseGear,PulseGear Charge 65,Accessories,2799,4.4,"65W GaN, Dual USB-C, Surge Guard",Broad offline distribution,Sample Demonstration Data
+CMP-09,NovaByte,NovaByte Aero Phone,Smartphones,30499,4.1,"120Hz OLED, 5000mAh, Vapor Cooling",Strong cooling claims vs Edge Air,Sample Demonstration Data
+CMP-10,NovaByte,NovaByte Gamer 15,Laptops,91999,4.3,"RTX 4060, 16GB RAM, 144Hz Display","Undercuts Forge G15 by ₹3,000",Sample Demonstration Data

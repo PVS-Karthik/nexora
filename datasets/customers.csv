@@ -1,0 +1,321 @@
+customer_id,customer_name,email,city,segment,signup_date
+CUST-0001,Shruti Nair,user0001@example.invalid,Bengaluru,Enterprise Buyer,2025-02-06
+CUST-0002,Sneha Iyer,user0002@example.invalid,Hyderabad,Enterprise Buyer,2025-12-11
+CUST-0003,Diya Kapoor,user0003@example.invalid,Bengaluru,Tech Enthusiast,2025-01-10
+CUST-0004,Sneha Sharma,user0004@example.invalid,Visakhapatnam,Tech Enthusiast,2026-03-28
+CUST-0005,Neha Kapoor,user0005@example.invalid,Delhi,Value Seeker,2025-03-12
+CUST-0006,Aarav Patel,user0006@example.invalid,Kolkata,Value Seeker,2024-11-07
+CUST-0007,Karan Das,user0007@example.invalid,Hyderabad,Tech Enthusiast,2024-09-08
+CUST-0008,Kavya Joshi,user0008@example.invalid,Jaipur,Tech Enthusiast,2024-07-15
+CUST-0009,Dev Bhat,user0009@example.invalid,Visakhapatnam,Tech Enthusiast,2025-06-23
+CUST-0010,Diya Menon,user0010@example.invalid,Jaipur,Student,2025-06-06
+CUST-0011,Tanvi Rao,user0011@example.invalid,Hyderabad,Tech Enthusiast,2025-01-20
+CUST-0012,Meera Reddy,user0012@example.invalid,Delhi,Student,2025-06-25
+CUST-0013,Arjun Bhat,user0013@example.invalid,Chennai,Tech Enthusiast,2025-05-30
+CUST-0014,Karan Kulkarni,user0014@example.invalid,Hyderabad,Value Seeker,2024-11-23
+CUST-0015,Rahul Gupta,user0015@example.invalid,Mumbai,Value Seeker,2025-03-04
+CUST-0016,Shruti Gupta,user0016@example.invalid,Chennai,Student,2024-07-28
+CUST-0017,Sneha Verma,user0017@example.invalid,Chennai,Value Seeker,2024-08-07
+CUST-0018,Karan Das,user0018@example.invalid,Delhi,Enterprise Buyer,2025-07-11
+CUST-0019,Shruti Bhat,user0019@example.invalid,Mumbai,Tech Enthusiast,2025-02-08
+CUST-0020,Dev Kulkarni,user0020@example.invalid,Jaipur,Value Seeker,2026-01-19
+CUST-0021,Nikhil Joshi,user0021@example.invalid,Delhi,Student,2024-10-20
+CUST-0022,Aditi Mehta,user0022@example.invalid,Hyderabad,Enterprise Buyer,2024-09-21
+CUST-0023,Rohan Patel,user0023@example.invalid,Kolkata,Value Seeker,2025-06-30
+CUST-0024,Nikhil Bhat,user0024@example.invalid,Visakhapatnam,Tech Enthusiast,2025-12-19
+CUST-0025,Aarav Nair,user0025@example.invalid,Visakhapatnam,Enterprise Buyer,2026-03-19
+CUST-0026,Siddharth Nair,user0026@example.invalid,Pune,Value Seeker,2025-09-08
+CUST-0027,Aarav Kulkarni,user0027@example.invalid,Visakhapatnam,Enterprise Buyer,2025-11-02
+CUST-0028,Ananya Menon,user0028@example.invalid,Visakhapatnam,Value Seeker,2024-11-04
+CUST-0029,Kavya Patel,user0029@example.invalid,Visakhapatnam,Student,2025-11-26
+CUST-0030,Aarav Das,user0030@example.invalid,Ahmedabad,Tech Enthusiast,2025-06-07
+CUST-0031,Meera Gupta,user0031@example.invalid,Bengaluru,Tech Enthusiast,2026-01-02
+CUST-0032,Diya Reddy,user0032@example.invalid,Ahmedabad,Student,2025-11-28
+CUST-0033,Rohan Iyer,user0033@example.invalid,Ahmedabad,Student,2024-11-17
+CUST-0034,Arjun Kapoor,user0034@example.invalid,Delhi,Student,2026-05-08
+CUST-0035,Karan Menon,user0035@example.invalid,Kolkata,Student,2026-03-28
+CUST-0036,Kavya Bhat,user0036@example.invalid,Visakhapatnam,Value Seeker,2025-02-09
+CUST-0037,Sneha Reddy,user0037@example.invalid,Chennai,Tech Enthusiast,2025-12-20
+CUST-0038,Sneha Gupta,user0038@example.invalid,Bengaluru,Tech Enthusiast,2026-03-09
+CUST-0039,Vivaan Gupta,user0039@example.invalid,Hyderabad,Student,2025-05-05
+CUST-0040,Diya Gupta,user0040@example.invalid,Pune,Enterprise Buyer,2025-01-06
+CUST-0041,Rahul Iyer,user0041@example.invalid,Jaipur,Value Seeker,2025-02-04
+CUST-0042,Pooja Kapoor,user0042@example.invalid,Delhi,Tech Enthusiast,2026-04-06
+CUST-0043,Ishita Joshi,user0043@example.invalid,Kolkata,Value Seeker,2024-07-26
+CUST-0044,Vikram Nair,user0044@example.invalid,Bengaluru,Value Seeker,2025-05-14
+CUST-0045,Ananya Gupta,user0045@example.invalid,Delhi,Tech Enthusiast,2025-09-03
+CUST-0046,Rohan Kapoor,user0046@example.invalid,Mumbai,Tech Enthusiast,2025-02-11
+CUST-0047,Diya Bhat,user0047@example.invalid,Visakhapatnam,Tech Enthusiast,2026-03-30
+CUST-0048,Rahul Sharma,user0048@example.invalid,Hyderabad,Student,2025-01-29
+CUST-0049,Priya Kapoor,user0049@example.invalid,Ahmedabad,Value Seeker,2025-07-16
+CUST-0050,Vivaan Patel,user0050@example.invalid,Kolkata,Tech Enthusiast,2025-07-05
+CUST-0051,Arjun Bhat,user0051@example.invalid,Pune,Value Seeker,2025-12-22
+CUST-0052,Vikram Mehta,user0052@example.invalid,Mumbai,Tech Enthusiast,2025-01-09
+CUST-0053,Vivaan Verma,user0053@example.invalid,Chennai,Tech Enthusiast,2026-01-20
+CUST-0054,Pooja Patel,user0054@example.invalid,Bengaluru,Student,2024-08-22
+CUST-0055,Priya Reddy,user0055@example.invalid,Jaipur,Tech Enthusiast,2025-01-27
+CUST-0056,Nikhil Nair,user0056@example.invalid,Jaipur,Tech Enthusiast,2026-01-30
+CUST-0057,Vivaan Reddy,user0057@example.invalid,Kolkata,Enterprise Buyer,2025-12-31
+CUST-0058,Aditi Das,user0058@example.invalid,Pune,Tech Enthusiast,2025-04-18
+CUST-0059,Sneha Kulkarni,user0059@example.invalid,Kolkata,Tech Enthusiast,2026-03-23
+CUST-0060,Meera Bhat,user0060@example.invalid,Chennai,Student,2024-08-14
+CUST-0061,Aarav Bhat,user0061@example.invalid,Jaipur,Student,2024-09-11
+CUST-0062,Diya Rao,user0062@example.invalid,Visakhapatnam,Tech Enthusiast,2025-05-24
+CUST-0063,Diya Gupta,user0063@example.invalid,Chennai,Value Seeker,2025-08-23
+CUST-0064,Rahul Menon,user0064@example.invalid,Jaipur,Student,2026-04-01
+CUST-0065,Aditi Sharma,user0065@example.invalid,Visakhapatnam,Value Seeker,2026-04-11
+CUST-0066,Ananya Iyer,user0066@example.invalid,Pune,Tech Enthusiast,2024-09-18
+CUST-0067,Dev Iyer,user0067@example.invalid,Pune,Value Seeker,2025-01-02
+CUST-0068,Neha Das,user0068@example.invalid,Delhi,Enterprise Buyer,2025-02-26
+CUST-0069,Aditi Mehta,user0069@example.invalid,Pune,Student,2024-07-23
+CUST-0070,Diya Kapoor,user0070@example.invalid,Pune,Tech Enthusiast,2025-05-08
+CUST-0071,Rohan Kulkarni,user0071@example.invalid,Mumbai,Enterprise Buyer,2025-12-17
+CUST-0072,Neha Kapoor,user0072@example.invalid,Visakhapatnam,Tech Enthusiast,2024-08-17
+CUST-0073,Neha Iyer,user0073@example.invalid,Visakhapatnam,Tech Enthusiast,2025-06-14
+CUST-0074,Tanvi Iyer,user0074@example.invalid,Kolkata,Tech Enthusiast,2025-04-12
+CUST-0075,Kavya Verma,user0075@example.invalid,Chennai,Tech Enthusiast,2025-02-11
+CUST-0076,Vikram Nair,user0076@example.invalid,Chennai,Enterprise Buyer,2025-07-22
+CUST-0077,Harsh Iyer,user0077@example.invalid,Delhi,Student,2024-11-29
+CUST-0078,Ishita Sharma,user0078@example.invalid,Mumbai,Enterprise Buyer,2025-05-07
+CUST-0079,Ishita Gupta,user0079@example.invalid,Pune,Tech Enthusiast,2026-05-20
+CUST-0080,Ananya Singh,user0080@example.invalid,Bengaluru,Student,2025-01-14
+CUST-0081,Karan Bhat,user0081@example.invalid,Chennai,Value Seeker,2025-01-20
+CUST-0082,Sneha Sharma,user0082@example.invalid,Delhi,Value Seeker,2025-03-13
+CUST-0083,Diya Kulkarni,user0083@example.invalid,Chennai,Enterprise Buyer,2025-07-15
+CUST-0084,Vikram Das,user0084@example.invalid,Bengaluru,Tech Enthusiast,2025-02-23
+CUST-0085,Priya Kulkarni,user0085@example.invalid,Bengaluru,Tech Enthusiast,2025-08-19
+CUST-0086,Kavya Das,user0086@example.invalid,Kolkata,Value Seeker,2025-11-06
+CUST-0087,Ananya Singh,user0087@example.invalid,Jaipur,Tech Enthusiast,2024-07-16
+CUST-0088,Neha Kapoor,user0088@example.invalid,Bengaluru,Value Seeker,2025-12-04
+CUST-0089,Vikram Rao,user0089@example.invalid,Chennai,Value Seeker,2026-04-12
+CUST-0090,Siddharth Das,user0090@example.invalid,Hyderabad,Enterprise Buyer,2025-04-04
+CUST-0091,Aditi Menon,user0091@example.invalid,Kolkata,Value Seeker,2026-05-15
+CUST-0092,Meera Iyer,user0092@example.invalid,Delhi,Value Seeker,2025-06-24
+CUST-0093,Vikram Patel,user0093@example.invalid,Jaipur,Value Seeker,2025-07-21
+CUST-0094,Rahul Sharma,user0094@example.invalid,Pune,Value Seeker,2025-08-15
+CUST-0095,Tanvi Das,user0095@example.invalid,Ahmedabad,Value Seeker,2026-04-23
+CUST-0096,Karan Mehta,user0096@example.invalid,Mumbai,Enterprise Buyer,2025-03-18
+CUST-0097,Aditi Das,user0097@example.invalid,Hyderabad,Student,2025-01-27
+CUST-0098,Vikram Menon,user0098@example.invalid,Delhi,Student,2024-10-29
+CUST-0099,Aarav Verma,user0099@example.invalid,Delhi,Student,2026-02-16
+CUST-0100,Diya Bhat,user0100@example.invalid,Kolkata,Student,2026-01-11
+CUST-0101,Karan Singh,user0101@example.invalid,Ahmedabad,Value Seeker,2024-10-30
+CUST-0102,Shruti Sharma,user0102@example.invalid,Hyderabad,Enterprise Buyer,2025-01-11
+CUST-0103,Priya Bhat,user0103@example.invalid,Bengaluru,Value Seeker,2024-10-03
+CUST-0104,Varun Iyer,user0104@example.invalid,Ahmedabad,Enterprise Buyer,2025-12-25
+CUST-0105,Harsh Das,user0105@example.invalid,Ahmedabad,Value Seeker,2025-10-30
+CUST-0106,Ishita Bhat,user0106@example.invalid,Mumbai,Enterprise Buyer,2025-09-30
+CUST-0107,Varun Kulkarni,user0107@example.invalid,Delhi,Student,2025-03-11
+CUST-0108,Aditi Mehta,user0108@example.invalid,Delhi,Tech Enthusiast,2024-08-19
+CUST-0109,Neha Menon,user0109@example.invalid,Delhi,Tech Enthusiast,2025-04-24
+CUST-0110,Rahul Reddy,user0110@example.invalid,Mumbai,Tech Enthusiast,2025-06-28
+CUST-0111,Neha Iyer,user0111@example.invalid,Delhi,Tech Enthusiast,2025-07-23
+CUST-0112,Siddharth Bhat,user0112@example.invalid,Kolkata,Tech Enthusiast,2025-08-05
+CUST-0113,Nikhil Sharma,user0113@example.invalid,Jaipur,Value Seeker,2024-06-07
+CUST-0114,Kavya Menon,user0114@example.invalid,Kolkata,Student,2025-08-04
+CUST-0115,Rahul Gupta,user0115@example.invalid,Ahmedabad,Tech Enthusiast,2025-08-21
+CUST-0116,Pooja Sharma,user0116@example.invalid,Kolkata,Value Seeker,2026-04-27
+CUST-0117,Nikhil Patel,user0117@example.invalid,Ahmedabad,Student,2026-02-28
+CUST-0118,Rahul Sharma,user0118@example.invalid,Kolkata,Value Seeker,2026-04-10
+CUST-0119,Aarav Reddy,user0119@example.invalid,Kolkata,Tech Enthusiast,2025-09-16
+CUST-0120,Priya Verma,user0120@example.invalid,Pune,Value Seeker,2025-01-03
+CUST-0121,Varun Das,user0121@example.invalid,Chennai,Enterprise Buyer,2025-06-24
+CUST-0122,Arjun Kapoor,user0122@example.invalid,Pune,Student,2025-09-25
+CUST-0123,Aarav Verma,user0123@example.invalid,Chennai,Tech Enthusiast,2024-08-10
+CUST-0124,Shruti Verma,user0124@example.invalid,Bengaluru,Student,2024-12-22
+CUST-0125,Aarav Iyer,user0125@example.invalid,Delhi,Tech Enthusiast,2026-04-17
+CUST-0126,Ananya Rao,user0126@example.invalid,Ahmedabad,Enterprise Buyer,2025-06-13
+CUST-0127,Priya Nair,user0127@example.invalid,Mumbai,Student,2024-09-19
+CUST-0128,Tanvi Sharma,user0128@example.invalid,Pune,Value Seeker,2025-06-20
+CUST-0129,Nikhil Rao,user0129@example.invalid,Hyderabad,Value Seeker,2026-03-05
+CUST-0130,Sneha Nair,user0130@example.invalid,Pune,Student,2026-02-05
+CUST-0131,Ananya Verma,user0131@example.invalid,Chennai,Value Seeker,2026-04-09
+CUST-0132,Kavya Reddy,user0132@example.invalid,Visakhapatnam,Enterprise Buyer,2024-06-13
+CUST-0133,Ishita Mehta,user0133@example.invalid,Hyderabad,Value Seeker,2025-06-06
+CUST-0134,Shruti Bhat,user0134@example.invalid,Mumbai,Value Seeker,2025-11-17
+CUST-0135,Shruti Kulkarni,user0135@example.invalid,Jaipur,Student,2025-12-04
+CUST-0136,Pooja Bhat,user0136@example.invalid,Kolkata,Student,2026-01-28
+CUST-0137,Arjun Das,user0137@example.invalid,Delhi,Student,2024-08-28
+CUST-0138,Arjun Bhat,user0138@example.invalid,Delhi,Enterprise Buyer,2026-01-05
+CUST-0139,Harsh Singh,user0139@example.invalid,Chennai,Tech Enthusiast,2025-04-29
+CUST-0140,Priya Mehta,user0140@example.invalid,Delhi,Value Seeker,2025-02-20
+CUST-0141,Siddharth Kulkarni,user0141@example.invalid,Jaipur,Enterprise Buyer,2025-03-10
+CUST-0142,Rahul Sharma,user0142@example.invalid,Visakhapatnam,Student,2024-08-27
+CUST-0143,Sneha Kapoor,user0143@example.invalid,Ahmedabad,Value Seeker,2025-02-02
+CUST-0144,Neha Mehta,user0144@example.invalid,Ahmedabad,Value Seeker,2024-06-18
+CUST-0145,Diya Menon,user0145@example.invalid,Delhi,Value Seeker,2025-02-05
+CUST-0146,Meera Joshi,user0146@example.invalid,Ahmedabad,Value Seeker,2025-05-19
+CUST-0147,Ishita Das,user0147@example.invalid,Chennai,Enterprise Buyer,2025-03-05
+CUST-0148,Meera Kulkarni,user0148@example.invalid,Delhi,Tech Enthusiast,2024-12-15
+CUST-0149,Siddharth Nair,user0149@example.invalid,Visakhapatnam,Student,2026-05-08
+CUST-0150,Priya Rao,user0150@example.invalid,Delhi,Enterprise Buyer,2025-03-11
+CUST-0151,Dev Menon,user0151@example.invalid,Hyderabad,Student,2025-03-31
+CUST-0152,Sneha Joshi,user0152@example.invalid,Mumbai,Value Seeker,2025-11-29
+CUST-0153,Rohan Kulkarni,user0153@example.invalid,Bengaluru,Student,2025-12-19
+CUST-0154,Meera Iyer,user0154@example.invalid,Ahmedabad,Tech Enthusiast,2024-06-13
+CUST-0155,Tanvi Menon,user0155@example.invalid,Ahmedabad,Value Seeker,2025-05-15
+CUST-0156,Priya Verma,user0156@example.invalid,Pune,Student,2025-10-03
+CUST-0157,Ananya Reddy,user0157@example.invalid,Kolkata,Value Seeker,2026-01-12
+CUST-0158,Shruti Verma,user0158@example.invalid,Mumbai,Tech Enthusiast,2025-12-29
+CUST-0159,Meera Reddy,user0159@example.invalid,Delhi,Tech Enthusiast,2025-08-01
+CUST-0160,Harsh Gupta,user0160@example.invalid,Visakhapatnam,Value Seeker,2025-08-28
+CUST-0161,Meera Kapoor,user0161@example.invalid,Pune,Value Seeker,2024-08-01
+CUST-0162,Harsh Nair,user0162@example.invalid,Delhi,Enterprise Buyer,2025-02-26
+CUST-0163,Vikram Reddy,user0163@example.invalid,Mumbai,Tech Enthusiast,2025-12-18
+CUST-0164,Diya Patel,user0164@example.invalid,Bengaluru,Value Seeker,2026-05-07
+CUST-0165,Harsh Mehta,user0165@example.invalid,Pune,Tech Enthusiast,2025-03-23
+CUST-0166,Neha Menon,user0166@example.invalid,Ahmedabad,Tech Enthusiast,2025-01-26
+CUST-0167,Arjun Rao,user0167@example.invalid,Kolkata,Tech Enthusiast,2025-01-17
+CUST-0168,Shruti Iyer,user0168@example.invalid,Pune,Student,2024-08-13
+CUST-0169,Vivaan Patel,user0169@example.invalid,Pune,Value Seeker,2026-01-04
+CUST-0170,Meera Bhat,user0170@example.invalid,Hyderabad,Value Seeker,2025-04-08
+CUST-0171,Neha Singh,user0171@example.invalid,Pune,Value Seeker,2025-10-19
+CUST-0172,Varun Reddy,user0172@example.invalid,Jaipur,Tech Enthusiast,2025-08-17
+CUST-0173,Dev Das,user0173@example.invalid,Jaipur,Tech Enthusiast,2024-09-02
+CUST-0174,Sneha Sharma,user0174@example.invalid,Pune,Value Seeker,2024-11-27
+CUST-0175,Pooja Bhat,user0175@example.invalid,Pune,Tech Enthusiast,2026-01-21
+CUST-0176,Ishita Mehta,user0176@example.invalid,Hyderabad,Value Seeker,2025-07-24
+CUST-0177,Siddharth Das,user0177@example.invalid,Hyderabad,Student,2025-05-04
+CUST-0178,Ishita Mehta,user0178@example.invalid,Pune,Enterprise Buyer,2025-07-16
+CUST-0179,Rahul Verma,user0179@example.invalid,Ahmedabad,Tech Enthusiast,2025-02-14
+CUST-0180,Siddharth Nair,user0180@example.invalid,Kolkata,Student,2024-06-02
+CUST-0181,Vikram Bhat,user0181@example.invalid,Kolkata,Tech Enthusiast,2025-11-13
+CUST-0182,Kavya Mehta,user0182@example.invalid,Ahmedabad,Enterprise Buyer,2024-12-26
+CUST-0183,Arjun Iyer,user0183@example.invalid,Pune,Value Seeker,2026-05-17
+CUST-0184,Pooja Nair,user0184@example.invalid,Bengaluru,Student,2026-02-14
+CUST-0185,Sneha Patel,user0185@example.invalid,Pune,Value Seeker,2025-12-18
+CUST-0186,Ishita Reddy,user0186@example.invalid,Delhi,Student,2024-09-25
+CUST-0187,Varun Nair,user0187@example.invalid,Mumbai,Value Seeker,2025-03-26
+CUST-0188,Aditi Kulkarni,user0188@example.invalid,Kolkata,Student,2025-09-27
+CUST-0189,Sneha Bhat,user0189@example.invalid,Visakhapatnam,Tech Enthusiast,2024-12-13
+CUST-0190,Harsh Iyer,user0190@example.invalid,Hyderabad,Tech Enthusiast,2025-07-30
+CUST-0191,Siddharth Kulkarni,user0191@example.invalid,Bengaluru,Value Seeker,2025-04-02
+CUST-0192,Tanvi Mehta,user0192@example.invalid,Mumbai,Value Seeker,2025-10-09
+CUST-0193,Kavya Das,user0193@example.invalid,Visakhapatnam,Enterprise Buyer,2025-06-22
+CUST-0194,Varun Das,user0194@example.invalid,Delhi,Student,2025-01-31
+CUST-0195,Tanvi Singh,user0195@example.invalid,Delhi,Student,2025-07-26
+CUST-0196,Vivaan Das,user0196@example.invalid,Ahmedabad,Enterprise Buyer,2025-06-26
+CUST-0197,Nikhil Iyer,user0197@example.invalid,Ahmedabad,Student,2024-10-08
+CUST-0198,Aditi Das,user0198@example.invalid,Hyderabad,Student,2025-08-25
+CUST-0199,Ananya Bhat,user0199@example.invalid,Bengaluru,Enterprise Buyer,2025-07-25
+CUST-0200,Shruti Iyer,user0200@example.invalid,Hyderabad,Value Seeker,2025-02-27
+CUST-0201,Siddharth Singh,user0201@example.invalid,Hyderabad,Student,2026-04-22
+CUST-0202,Rahul Singh,user0202@example.invalid,Chennai,Enterprise Buyer,2025-10-13
+CUST-0203,Rahul Verma,user0203@example.invalid,Jaipur,Tech Enthusiast,2026-03-09
+CUST-0204,Vikram Menon,user0204@example.invalid,Delhi,Enterprise Buyer,2025-08-19
+CUST-0205,Ananya Nair,user0205@example.invalid,Ahmedabad,Tech Enthusiast,2025-04-03
+CUST-0206,Aarav Verma,user0206@example.invalid,Chennai,Enterprise Buyer,2025-03-28
+CUST-0207,Kavya Joshi,user0207@example.invalid,Kolkata,Tech Enthusiast,2025-11-26
+CUST-0208,Ishita Patel,user0208@example.invalid,Mumbai,Tech Enthusiast,2026-02-15
+CUST-0209,Nikhil Gupta,user0209@example.invalid,Ahmedabad,Student,2024-10-25
+CUST-0210,Sneha Bhat,user0210@example.invalid,Pune,Value Seeker,2026-04-14
+CUST-0211,Aarav Bhat,user0211@example.invalid,Pune,Enterprise Buyer,2024-11-09
+CUST-0212,Diya Bhat,user0212@example.invalid,Chennai,Student,2025-04-03
+CUST-0213,Shruti Kapoor,user0213@example.invalid,Pune,Value Seeker,2025-04-06
+CUST-0214,Karan Singh,user0214@example.invalid,Ahmedabad,Tech Enthusiast,2025-06-26
+CUST-0215,Tanvi Joshi,user0215@example.invalid,Jaipur,Value Seeker,2026-05-18
+CUST-0216,Meera Sharma,user0216@example.invalid,Kolkata,Tech Enthusiast,2026-01-01
+CUST-0217,Vikram Verma,user0217@example.invalid,Jaipur,Enterprise Buyer,2025-03-21
+CUST-0218,Sneha Joshi,user0218@example.invalid,Delhi,Enterprise Buyer,2026-02-26
+CUST-0219,Arjun Iyer,user0219@example.invalid,Hyderabad,Student,2026-03-24
+CUST-0220,Vivaan Menon,user0220@example.invalid,Ahmedabad,Tech Enthusiast,2025-06-09
+CUST-0221,Dev Iyer,user0221@example.invalid,Hyderabad,Student,2025-05-01
+CUST-0222,Dev Kapoor,user0222@example.invalid,Mumbai,Tech Enthusiast,2025-12-05
+CUST-0223,Kavya Kulkarni,user0223@example.invalid,Mumbai,Tech Enthusiast,2025-10-07
+CUST-0224,Meera Das,user0224@example.invalid,Hyderabad,Value Seeker,2024-08-17
+CUST-0225,Rohan Gupta,user0225@example.invalid,Kolkata,Student,2025-12-23
+CUST-0226,Kavya Reddy,user0226@example.invalid,Kolkata,Tech Enthusiast,2025-12-02
+CUST-0227,Ananya Bhat,user0227@example.invalid,Chennai,Enterprise Buyer,2026-04-20
+CUST-0228,Arjun Singh,user0228@example.invalid,Chennai,Tech Enthusiast,2025-01-26
+CUST-0229,Pooja Sharma,user0229@example.invalid,Jaipur,Student,2025-12-27
+CUST-0230,Siddharth Gupta,user0230@example.invalid,Hyderabad,Enterprise Buyer,2025-09-19
+CUST-0231,Neha Menon,user0231@example.invalid,Kolkata,Tech Enthusiast,2024-07-17
+CUST-0232,Vivaan Menon,user0232@example.invalid,Ahmedabad,Tech Enthusiast,2025-01-27
+CUST-0233,Rahul Iyer,user0233@example.invalid,Kolkata,Value Seeker,2026-04-18
+CUST-0234,Dev Kapoor,user0234@example.invalid,Jaipur,Enterprise Buyer,2024-11-06
+CUST-0235,Ishita Nair,user0235@example.invalid,Ahmedabad,Value Seeker,2025-03-14
+CUST-0236,Vivaan Joshi,user0236@example.invalid,Delhi,Value Seeker,2025-01-28
+CUST-0237,Kavya Nair,user0237@example.invalid,Chennai,Value Seeker,2026-03-23
+CUST-0238,Kavya Verma,user0238@example.invalid,Kolkata,Tech Enthusiast,2024-10-04
+CUST-0239,Varun Reddy,user0239@example.invalid,Delhi,Enterprise Buyer,2026-02-02
+CUST-0240,Aarav Verma,user0240@example.invalid,Chennai,Tech Enthusiast,2024-10-07
+CUST-0241,Tanvi Rao,user0241@example.invalid,Hyderabad,Student,2025-12-20
+CUST-0242,Karan Rao,user0242@example.invalid,Delhi,Value Seeker,2024-10-30
+CUST-0243,Harsh Sharma,user0243@example.invalid,Pune,Student,2024-10-27
+CUST-0244,Rohan Kulkarni,user0244@example.invalid,Mumbai,Tech Enthusiast,2024-06-27
+CUST-0245,Rohan Sharma,user0245@example.invalid,Chennai,Enterprise Buyer,2025-01-30
+CUST-0246,Tanvi Das,user0246@example.invalid,Bengaluru,Tech Enthusiast,2024-07-24
+CUST-0247,Rohan Kapoor,user0247@example.invalid,Visakhapatnam,Tech Enthusiast,2024-08-05
+CUST-0248,Pooja Bhat,user0248@example.invalid,Chennai,Value Seeker,2024-09-20
+CUST-0249,Varun Gupta,user0249@example.invalid,Jaipur,Tech Enthusiast,2026-04-06
+CUST-0250,Aditi Menon,user0250@example.invalid,Ahmedabad,Enterprise Buyer,2024-07-02
+CUST-0251,Vivaan Mehta,user0251@example.invalid,Kolkata,Value Seeker,2024-09-19
+CUST-0252,Pooja Bhat,user0252@example.invalid,Hyderabad,Student,2025-04-26
+CUST-0253,Harsh Iyer,user0253@example.invalid,Hyderabad,Tech Enthusiast,2026-03-02
+CUST-0254,Shruti Das,user0254@example.invalid,Kolkata,Student,2025-11-26
+CUST-0255,Meera Bhat,user0255@example.invalid,Visakhapatnam,Value Seeker,2024-09-10
+CUST-0256,Neha Nair,user0256@example.invalid,Visakhapatnam,Enterprise Buyer,2025-01-07
+CUST-0257,Ishita Bhat,user0257@example.invalid,Delhi,Value Seeker,2025-09-08
+CUST-0258,Nikhil Kapoor,user0258@example.invalid,Hyderabad,Value Seeker,2025-04-17
+CUST-0259,Vikram Kulkarni,user0259@example.invalid,Chennai,Student,2026-05-05
+CUST-0260,Pooja Reddy,user0260@example.invalid,Hyderabad,Student,2024-09-04
+CUST-0261,Ishita Nair,user0261@example.invalid,Chennai,Student,2025-12-22
+CUST-0262,Vivaan Das,user0262@example.invalid,Hyderabad,Value Seeker,2026-04-13
+CUST-0263,Ishita Verma,user0263@example.invalid,Pune,Value Seeker,2025-05-27
+CUST-0264,Ananya Rao,user0264@example.invalid,Mumbai,Enterprise Buyer,2025-01-16
+CUST-0265,Ananya Joshi,user0265@example.invalid,Visakhapatnam,Value Seeker,2025-03-13
+CUST-0266,Tanvi Gupta,user0266@example.invalid,Kolkata,Student,2026-02-27
+CUST-0267,Harsh Sharma,user0267@example.invalid,Jaipur,Student,2026-05-12
+CUST-0268,Arjun Sharma,user0268@example.invalid,Mumbai,Tech Enthusiast,2025-04-13
+CUST-0269,Siddharth Joshi,user0269@example.invalid,Bengaluru,Tech Enthusiast,2024-10-25
+CUST-0270,Tanvi Singh,user0270@example.invalid,Hyderabad,Tech Enthusiast,2026-03-11
+CUST-0271,Aarav Reddy,user0271@example.invalid,Visakhapatnam,Tech Enthusiast,2025-08-04
+CUST-0272,Varun Das,user0272@example.invalid,Mumbai,Value Seeker,2025-04-29
+CUST-0273,Tanvi Reddy,user0273@example.invalid,Bengaluru,Tech Enthusiast,2026-02-23
+CUST-0274,Vivaan Reddy,user0274@example.invalid,Pune,Value Seeker,2025-08-09
+CUST-0275,Pooja Bhat,user0275@example.invalid,Kolkata,Tech Enthusiast,2025-11-07
+CUST-0276,Ananya Joshi,user0276@example.invalid,Kolkata,Tech Enthusiast,2026-04-26
+CUST-0277,Vikram Mehta,user0277@example.invalid,Visakhapatnam,Enterprise Buyer,2024-07-17
+CUST-0278,Sneha Singh,user0278@example.invalid,Jaipur,Tech Enthusiast,2024-12-27
+CUST-0279,Meera Rao,user0279@example.invalid,Mumbai,Enterprise Buyer,2025-03-24
+CUST-0280,Siddharth Nair,user0280@example.invalid,Bengaluru,Value Seeker,2025-08-15
+CUST-0281,Priya Iyer,user0281@example.invalid,Kolkata,Value Seeker,2025-01-22
+CUST-0282,Aditi Joshi,user0282@example.invalid,Hyderabad,Value Seeker,2024-07-14
+CUST-0283,Ishita Sharma,user0283@example.invalid,Ahmedabad,Student,2025-04-17
+CUST-0284,Tanvi Kapoor,user0284@example.invalid,Jaipur,Value Seeker,2026-03-18
+CUST-0285,Ishita Menon,user0285@example.invalid,Hyderabad,Value Seeker,2025-04-29
+CUST-0286,Priya Bhat,user0286@example.invalid,Chennai,Tech Enthusiast,2024-09-17
+CUST-0287,Sneha Kapoor,user0287@example.invalid,Jaipur,Value Seeker,2024-08-20
+CUST-0288,Nikhil Menon,user0288@example.invalid,Chennai,Tech Enthusiast,2024-11-20
+CUST-0289,Diya Nair,user0289@example.invalid,Visakhapatnam,Value Seeker,2025-05-24
+CUST-0290,Kavya Iyer,user0290@example.invalid,Delhi,Tech Enthusiast,2025-02-18
+CUST-0291,Karan Patel,user0291@example.invalid,Jaipur,Tech Enthusiast,2026-04-03
+CUST-0292,Diya Patel,user0292@example.invalid,Ahmedabad,Value Seeker,2025-12-30
+CUST-0293,Tanvi Bhat,user0293@example.invalid,Jaipur,Enterprise Buyer,2026-03-02
+CUST-0294,Siddharth Das,user0294@example.invalid,Mumbai,Value Seeker,2025-09-24
+CUST-0295,Varun Menon,user0295@example.invalid,Pune,Value Seeker,2025-05-27
+CUST-0296,Aditi Reddy,user0296@example.invalid,Pune,Value Seeker,2024-07-09
+CUST-0297,Vivaan Joshi,user0297@example.invalid,Pune,Tech Enthusiast,2024-09-01
+CUST-0298,Harsh Singh,user0298@example.invalid,Ahmedabad,Value Seeker,2024-07-13
+CUST-0299,Varun Rao,user0299@example.invalid,Chennai,Value Seeker,2025-10-27
+CUST-0300,Rohan Verma,user0300@example.invalid,Ahmedabad,Tech Enthusiast,2025-05-18
+CUST-0301,Neha Reddy,user0301@example.invalid,Visakhapatnam,Enterprise Buyer,2024-07-11
+CUST-0302,Sneha Bhat,user0302@example.invalid,Ahmedabad,Value Seeker,2026-02-15
+CUST-0303,Priya Joshi,user0303@example.invalid,Chennai,Student,2025-07-02
+CUST-0304,Ishita Das,user0304@example.invalid,Jaipur,Tech Enthusiast,2026-03-09
+CUST-0305,Shruti Das,user0305@example.invalid,Hyderabad,Value Seeker,2025-12-24
+CUST-0306,Vikram Singh,user0306@example.invalid,Pune,Tech Enthusiast,2026-04-04
+CUST-0307,Harsh Iyer,user0307@example.invalid,Chennai,Tech Enthusiast,2026-04-11
+CUST-0308,Rohan Joshi,user0308@example.invalid,Pune,Student,2026-05-17
+CUST-0309,Vikram Singh,user0309@example.invalid,Mumbai,Value Seeker,2024-08-26
+CUST-0310,Meera Singh,user0310@example.invalid,Chennai,Student,2026-04-18
+CUST-0311,Neha Reddy,user0311@example.invalid,Kolkata,Value Seeker,2024-06-19
+CUST-0312,Kavya Menon,user0312@example.invalid,Mumbai,Student,2025-05-16
+CUST-0313,Pooja Rao,user0313@example.invalid,Delhi,Student,2024-11-06
+CUST-0314,Diya Menon,user0314@example.invalid,Hyderabad,Value Seeker,2025-12-05
+CUST-0315,Dev Verma,user0315@example.invalid,Chennai,Student,2026-02-23
+CUST-0316,Rohan Singh,user0316@example.invalid,Mumbai,Tech Enthusiast,2026-05-11
+CUST-0317,Harsh Patel,user0317@example.invalid,Ahmedabad,Tech Enthusiast,2025-06-09
+CUST-0318,Vikram Gupta,user0318@example.invalid,Ahmedabad,Value Seeker,2025-09-03
+CUST-0319,Sneha Gupta,user0319@example.invalid,Pune,Student,2025-09-24
+CUST-0320,Karan Joshi,user0320@example.invalid,Jaipur,Student,2025-09-16

@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_price,unit_cost,stock_qty,launch_year,active
+NX-PHN-01,Nexora Pulse X1 Phone,Smartphones,44999,28500,48,2025,Yes
+NX-PHN-02,Nexora Nova Lite 5G,Smartphones,22999,15200,36,2025,Yes
+NX-PHN-03,Nexora Edge Air Phone,Smartphones,31999,23800,22,2024,Yes
+NX-LAP-01,Nexora Book Pro 14,Laptops,78999,52000,24,2025,Yes
+NX-LAP-02,Nexora Slim 13 Student,Laptops,46999,32500,30,2025,Yes
+NX-LAP-03,Nexora Forge G15,Laptops,94999,71000,14,2025,Yes
+NX-AUD-01,Nexora Echo ANC Buds,Audio,6999,2850,95,2025,Yes
+NX-AUD-02,Nexora Studio Over-Ear,Audio,12999,6400,52,2025,Yes
+NX-AUD-03,Nexora Bass Mini Pod,Audio,2999,1650,70,2024,Yes
+NX-WRB-01,Nexora Watch Core 2,Wearables,9499,4600,64,2025,Yes
+NX-WRB-02,Nexora FitBand Go,Wearables,3499,1850,88,2025,Yes
+NX-ACC-01,Nexora GaN 65W Charger,Accessories,2499,980,140,2025,Yes
