@@ -11,8 +11,9 @@ load_dotenv()
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 PROJECT_ROOT = BASE_DIR.parent
-DATASETS_DIR = PROJECT_ROOT / "datasets"
-DATA_DIR = Path(os.getenv("NEXORA_DATA_DIR", str(BASE_DIR / "data")))
+DATASETS_DIR = (PROJECT_ROOT / "datasets") if (PROJECT_ROOT / "datasets").exists() else (BASE_DIR / "datasets")
+_DEFAULT_DATA_DIR = "/tmp/nexora_data" if os.getenv("VERCEL") else str(BASE_DIR / "data")
+DATA_DIR = Path(os.getenv("NEXORA_DATA_DIR", _DEFAULT_DATA_DIR))
 UPLOAD_DIR = DATA_DIR / "uploads"
 DB_PATH = Path(os.getenv("NEXORA_DB_PATH", str(DATA_DIR / "nexora.sqlite")))
 
