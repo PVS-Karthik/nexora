@@ -1,5 +1,13 @@
 # NEXORA v2.0 — Global Real-Time Company & AI Business Intelligence SaaS Platform
 
+[![Live on Vercel](https://img.shields.io/badge/Vercel-Live%20Full--Stack-000000?logo=vercel)](https://nexora-xi-gray.vercel.app)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Demo-2563eb?logo=github)](https://pvs-karthik.github.io/nexora/)
+[![API Health](https://img.shields.io/badge/FastAPI-v2.0.0-059669?logo=fastapi)](https://nexora-xi-gray.vercel.app/api/health)
+
+**Live Full-Stack (Vercel — Vite + FastAPI):** [`https://nexora-xi-gray.vercel.app`](https://nexora-xi-gray.vercel.app)  
+**Live GitHub Pages Mirror (connected to Vercel API):** [`https://pvs-karthik.github.io/nexora/`](https://pvs-karthik.github.io/nexora/)  
+**API Health Check:** [`https://nexora-xi-gray.vercel.app/api/health`](https://nexora-xi-gray.vercel.app/api/health)
+
 > Two integrated intelligence suites in one modular FastAPI + React/TypeScript SaaS platform:
 > 1. **Global Real-Time Company Intelligence (`REAL PUBLIC DATA`)** — **112 real multinational corporations** across **16 countries** pulled live from **SEC EDGAR** (`1,620` official filings, `1,238` audited annual XBRL observations) and **GLEIF Global LEI Registry** (`193` verified identifiers), plus **Wikidata** enrichment and resilient **GDELT News**; deterministic entity resolution; **Server-Sent Events (SSE)** live stream with 1-second clock & auto-reconnect; Watchlists, Alert Rules & Provider Health; and strict **Real vs. Simulated Demo** separation.
 > 2. **Internal AI BI Suite (`DEMO DATA` / Upload Your CSVs)** — Load **Nexora Electronics** (18 months of consistent synthetic CSVs) or upload custom business datasets, run a real **7-stage automated pipeline** across Consumer, Competitor, Predictive, Marketing, Financial & Decision AI, chat with grounded answers, and export **ReportLab PDFs** & **8 sanitized CSVs**.
