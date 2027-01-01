@@ -16,10 +16,11 @@ export const GlobalDiscoveryPage: React.FC = () => {
   const [coverageNote, setCoverageNote] = useState('');
   const [loading, setLoading] = useState(false);
   const [seeding, setSeeding] = useState(false);
+  const [countryFilter, setCountryFilter] = useState('ALL');
 
   const loadExisting = async () => {
     try {
-      const r = await api.get('/api/global/companies?include_simulated=false&limit=60');
+      const r = await api.get('/api/global/companies?include_simulated=false&limit=200');
       setResults(r.data.companies || []);
     } catch {}
   };
@@ -115,7 +116,7 @@ export const GlobalDiscoveryPage: React.FC = () => {
           </button>
         </form>
         <div className="mt-3 flex flex-wrap gap-2 text-xs">
-          {['Apple', 'Microsoft', 'NVIDIA', 'Alphabet', 'Amazon', 'Tesla', 'Infosys', 'Tata Consultancy', 'Reliance Industries', 'Toyota'].map((chip) => (
+          {['Apple', 'Microsoft', 'NVIDIA', 'Alphabet', 'Amazon', 'Oracle', 'Broadcom', 'Tesla', 'Infosys', 'Tata Consultancy', 'Reliance Industries', 'HDFC', 'Toyota', 'ASML', 'Siemens', 'Samsung'].map((chip) => (
             <button key={chip} type="button" onClick={() => setQuery(chip)} className="rounded-full border border-slate-300 bg-slate-50 px-2.5 py-0.5 text-slate-700 hover:border-blue-500 hover:text-blue-600">
               {chip}
             </button>
@@ -128,8 +129,32 @@ export const GlobalDiscoveryPage: React.FC = () => {
         )}
       </div>
 
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div className="flex flex-wrap items-center gap-1.5">
+          {['ALL', ...Array.from(new Set(results.map((r) => r.country_code).filter(Boolean))).sort()].map((cc) => {
+            const cnt = cc === 'ALL' ? results.length : results.filter((r) => r.country_code === cc).length;
+            const active = countryFilter === cc;
+            return (
+              <button
+                key={cc}
+                type="button"
+                onClick={() => setCountryFilter(cc)}
+                className={`rounded-full border px-2.5 py-1 font-semibold transition ${
+                  active ? 'border-slate-900 bg-slate-900 text-white' : 'border-slate-300 bg-white text-slate-700 hover:border-blue-500'
+                }`}
+              >
+                {cc === 'ALL' ? 'All Countries' : cc} ({cnt})
+              </button>
+            );
+          })}
+        </div>
+        <span className="font-medium text-slate-500">
+          Showing {countryFilter === 'ALL' ? results.length : results.filter((r) => r.country_code === countryFilter).length} real companies
+        </span>
+      </div>
+
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-        {results.map((c) => (
+        {(countryFilter === 'ALL' ? results : results.filter((c) => c.country_code === countryFilter)).map((c) => (
           <div key={c.id} className="card flex flex-col gap-2.5 p-5">
             <div className="flex items-start justify-between gap-2">
               <div className="flex items-center gap-2">

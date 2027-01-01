@@ -153,8 +153,8 @@ def global_search(
 
 @router.post("/seed-mncs")
 def trigger_seed_mncs(_user: dict = Depends(get_current_user)):
-    """Fetches real major global MNCs (US, India, Europe, Asia) from live SEC EDGAR, GLEIF & Wikidata APIs."""
-    return seed_global_mncs(enrich_sec_facts=True, max_sec=25)
+    """Fetches real major global MNCs (US, India, Europe, Asia, Americas) from live SEC EDGAR & GLEIF APIs."""
+    return seed_global_mncs(enrich_sec_facts=True, max_sec=None)
 
 
 @router.get("/companies")
@@ -163,7 +163,7 @@ def list_companies(
     country: str | None = None,
     entity_type: str | None = None,
     include_simulated: bool = False,
-    limit: int = Query(default=60, ge=1, le=150),
+    limit: int = Query(default=150, ge=1, le=250),
     _user: dict = Depends(get_current_user),
 ):
     with get_conn() as conn:

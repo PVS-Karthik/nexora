@@ -8,20 +8,22 @@ from __future__ import annotations
 import logging
 from typing import Any
 
+import httpx
+
 from ..db import get_conn
 from .entity_resolution import resolve_or_create_company
 from .events import ingest_corporate_event
 from .providers import (
+    USER_AGENT,
     fetch_sec_filings_and_facts,
-    search_gleif,
     search_sec_edgar,
-    search_wikidata,
 )
 
 logger = logging.getLogger("nexora.seed_mncs")
 
-# Major global public companies with official US SEC EDGAR tickers (incl. ADRs across US/IN/JP/EU/TW/UK)
+# Major global public companies with official US SEC EDGAR listings (incl. ADRs across US/IN/JP/EU/TW/UK/CN/BR)
 SEC_MNCS: list[tuple[str, str, str]] = [
+    # US Tech, Cloud, AI & Semiconductors
     ("AAPL", "US", "United States"),
     ("MSFT", "US", "United States"),
     ("NVDA", "US", "United States"),
@@ -29,63 +31,187 @@ SEC_MNCS: list[tuple[str, str, str]] = [
     ("AMZN", "US", "United States"),
     ("META", "US", "United States"),
     ("TSLA", "US", "United States"),
-    ("JPM", "US", "United States"),
-    ("WMT", "US", "United States"),
-    ("V", "US", "United States"),
-    ("LLY", "US", "United States"),
+    ("ORCL", "US", "United States"),
+    ("IBM", "US", "United States"),
+    ("AVGO", "US", "United States"),
+    ("INTC", "US", "United States"),
+    ("AMD", "US", "United States"),
+    ("QCOM", "US", "United States"),
+    ("CRM", "US", "United States"),
+    ("ADBE", "US", "United States"),
+    ("CSCO", "US", "United States"),
+    ("TXN", "US", "United States"),
+    ("NOW", "US", "United States"),
+    ("UBER", "US", "United States"),
     ("NFLX", "US", "United States"),
+    ("PANW", "US", "United States"),
+    ("PLTR", "US", "United States"),
+    ("PYPL", "US", "United States"),
+    ("INTU", "US", "United States"),
+    # US Finance, Energy, Healthcare, Retail, Consumer & Industrials
+    ("BRK-B", "US", "United States"),
+    ("JPM", "US", "United States"),
+    ("BAC", "US", "United States"),
+    ("GS", "US", "United States"),
+    ("MS", "US", "United States"),
+    ("V", "US", "United States"),
+    ("MA", "US", "United States"),
+    ("WMT", "US", "United States"),
+    ("COST", "US", "United States"),
+    ("HD", "US", "United States"),
+    ("MCD", "US", "United States"),
+    ("NKE", "US", "United States"),
+    ("DIS", "US", "United States"),
+    ("PG", "US", "United States"),
     ("KO", "US", "United States"),
+    ("PEP", "US", "United States"),
+    ("JNJ", "US", "United States"),
+    ("UNH", "US", "United States"),
+    ("LLY", "US", "United States"),
+    ("PFE", "US", "United States"),
+    ("XOM", "US", "United States"),
+    ("CVX", "US", "United States"),
+    ("BA", "US", "United States"),
+    ("GE", "US", "United States"),
+    ("CAT", "US", "United States"),
+    ("F", "US", "United States"),
+    ("GM", "US", "United States"),
+    # India (SEC ADRs)
     ("INFY", "IN", "India"),
     ("WIT", "IN", "India"),
     ("HDB", "IN", "India"),
     ("IBN", "IN", "India"),
+    ("RDY", "IN", "India"),
+    ("MMYT", "IN", "India"),
+    # Asia-Pacific & Global ADRs
     ("TSM", "TW", "Taiwan"),
     ("SONY", "JP", "Japan"),
     ("TM", "JP", "Japan"),
+    ("HMC", "JP", "Japan"),
+    ("MUFG", "JP", "Japan"),
+    ("BABA", "CN", "China"),
+    ("JD", "CN", "China"),
+    ("PDD", "CN", "China"),
+    # Europe, UK & Americas ADRs
     ("SAP", "DE", "Germany"),
     ("ASML", "NL", "Netherlands"),
     ("ACN", "IE", "Ireland"),
+    ("NVO", "DK", "Denmark"),
+    ("NVS", "CH", "Switzerland"),
+    ("SNY", "FR", "France"),
+    ("SPOT", "SE", "Sweden"),
     ("SHEL", "GB", "United Kingdom"),
     ("UL", "GB", "United Kingdom"),
+    ("AZN", "GB", "United Kingdom"),
+    ("HSBC", "GB", "United Kingdom"),
+    ("BP", "GB", "United Kingdom"),
+    ("GSK", "GB", "United Kingdom"),
+    ("RIO", "GB", "United Kingdom"),
+    ("VALE", "BR", "Brazil"),
+    ("MELI", "UY", "Uruguay"),
 ]
 
-# Non-US global MNCs indexed via exact GLEIF legalName / display label
-GLEIF_MNCS: list[tuple[str, str, str | None]] = [
-    ("Tata Consultancy Services Limited", "IN", None),
-    ("Reliance Industries Limited", "IN", None),
-    ("Siemens Aktiengesellschaft", "DE", None),
-    ("Samsung Electronics Co., Ltd.", "KR", "Samsung Electronics Co., Ltd."),
+# Major non-US MNCs resolved via strict GLEIF exact entity.legalName lookup (never fuzzy garbage)
+# (exact legalName, ISO country, readable country name, optional English display name)
+GLEIF_EXACT_MNCS: list[tuple[str, str, str, str | None]] = [
+    # India Nifty 50 / Major MNCs
+    ("Tata Consultancy Services Limited", "IN", "India", None),
+    ("Reliance Industries Limited", "IN", "India", None),
+    ("State Bank of India", "IN", "India", None),
+    ("Bharti Airtel Limited", "IN", "India", None),
+    ("Larsen & Toubro Limited", "IN", "India", None),
+    ("ITC Limited", "IN", "India", None),
+    ("Bajaj Finance Limited", "IN", "India", None),
+    ("Mahindra & Mahindra Limited", "IN", "India", None),
+    ("Maruti Suzuki India Limited", "IN", "India", None),
+    ("Hindustan Unilever Limited", "IN", "India", None),
+    ("Sun Pharmaceutical Industries Limited", "IN", "India", None),
+    ("HCL Technologies Limited", "IN", "India", None),
+    ("Tech Mahindra Limited", "IN", "India", None),
+    ("Kotak Mahindra Bank Limited", "IN", "India", None),
+    ("Axis Bank Limited", "IN", "India", None),
+    ("Asian Paints Limited", "IN", "India", None),
+    ("JSW Steel Limited", "IN", "India", None),
+    ("Tata Motors Limited", "IN", "India", None),
+    ("Tata Steel Limited", "IN", "India", None),
+    ("Adani Enterprises Limited", "IN", "India", None),
+    # Europe & Asia Flagship MNCs
+    ("Siemens Aktiengesellschaft", "DE", "Germany", None),
+    ("Volkswagen Aktiengesellschaft", "DE", "Germany", None),
+    ("Mercedes-Benz Group AG", "DE", "Germany", None),
+    ("Bayerische Motoren Werke Aktiengesellschaft", "DE", "Germany", "BMW AG"),
+    ("Robert Bosch GmbH", "DE", "Germany", None),
+    ("Nestlé S.A.", "CH", "Switzerland", None),
+    ("LVMH Moët Hennessy - Louis Vuitton, Société Européenne", "FR", "France", "LVMH Moët Hennessy Louis Vuitton"),
+    ("Airbus SE", "NL", "Netherlands", None),
+    ("Hyundai Motor Company", "KR", "South Korea", None),
+    ("Samsung Electronics Co., Ltd.", "KR", "South Korea", "Samsung Electronics Co., Ltd."),
 ]
 
 
-def _prefer_exact_gleif(hits: list[dict[str, Any]], query: str) -> dict[str, Any] | None:
-    if not hits:
+def _lookup_gleif_exact(legal_name: str, country_code: str, country_name: str, display_override: str | None) -> dict[str, Any] | None:
+    """Queries GLEIF strictly by exact legalName (plus Korean alias fallback for Samsung)."""
+    try:
+        with httpx.Client(timeout=10.0, follow_redirects=True, headers={"User-Agent": USER_AGENT, "Accept": "application/json"}) as client:
+            params: dict[str, str] = {"filter[entity.legalName]": legal_name, "filter[entity.legalAddress.country]": country_code, "page[size]": "5"}
+            res = client.get("https://api.gleif.org/api/v1/lei-records", params=params)
+            data = res.json().get("data") or [] if res.status_code == 200 else []
+            if not data and "samsung" in legal_name.lower():
+                res2 = client.get("https://api.gleif.org/api/v1/lei-records", params={"filter[lei]": "9884007ER46L6N7EI764"})
+                data = res2.json().get("data") or [] if res2.status_code == 200 else []
+            if not data:
+                return None
+
+            # Pick the exact legal-name match if multiple rows returned
+            ln_low = legal_name.lower().strip()
+            item = next(
+                (d for d in data if ((d.get("attributes") or {}).get("entity", {}).get("legalName", {}).get("name") or "").lower().strip() == ln_low),
+                data[0],
+            )
+            attrs = item.get("attributes") or {}
+            ent = attrs.get("entity") or {}
+            addr = ent.get("legalAddress") or {}
+            reg = attrs.get("registration") or {}
+            lei = item.get("id") or attrs.get("lei")
+            official_name = (ent.get("legalName") or {}).get("name") or legal_name
+            city = addr.get("city") or ""
+            other_names = [n.get("name") for n in (ent.get("otherNames") or []) if n.get("name")]
+            if display_override and official_name != display_override:
+                other_names.append(official_name)
+                canonical = display_override
+            else:
+                canonical = official_name
+
+            return {
+                "canonical_name": canonical,
+                "legal_name": official_name,
+                "entity_type": "public",
+                "country_code": country_code,
+                "country_name": country_name,
+                "headquarters": f"{city}, {country_name}" if city else country_name,
+                "status": (ent.get("status") or "active").lower(),
+                "status_evidence": f"GLEIF registration status: {(reg.get('status') or '').upper()}",
+                "identifiers": [{"id_type": "LEI", "id_value": lei, "authority": "GLEIF"}],
+                "aliases": list(dict.fromkeys(other_names)),
+                "source_provider": "gleif",
+                "source_url": f"https://search.gleif.org/#/record/{lei}",
+                "verification_status": "officially_disclosed",
+            }
+    except Exception as exc:
+        logger.warning("GLEIF exact lookup failed for %s: %s", legal_name, exc)
         return None
-    ql = query.lower().strip()
-    first_word = ql.split()[0]
-    bad_words = ("trust", "provident", "gratuity", "welfare", "pension", "fund", "etf", "employee")
-    scored = []
-    for h in hits:
-        nm = (h.get("canonical_name") or "").lower()
-        exact = 0 if nm == ql else (1 if nm.startswith(ql) else (2 if first_word in nm else 3))
-        is_bad = 1 if any(w in nm for w in bad_words) else 0
-        scored.append((is_bad, exact, len(nm), h))
-    scored.sort(key=lambda t: (t[0], t[1], t[2]))
-    best = scored[0]
-    if best[0] == 1 or (best[1] == 3 and not any(ch >= "\uac00" for ch in (best[3].get("canonical_name") or ""))):
-        return None
-    return best[3]
 
 
-def seed_global_mncs(enrich_sec_facts: bool = True, max_sec: int = 25) -> dict[str, Any]:
-    """Seeds real global MNCs from SEC EDGAR, GLEIF, and Wikidata without fabricating any records."""
+def seed_global_mncs(enrich_sec_facts: bool = True, max_sec: int | None = None) -> dict[str, Any]:
+    """Seeds real global MNCs from SEC EDGAR and exact GLEIF LEI lookups without fabricating any records."""
     seeded_ids: list[int] = []
     enriched_filings = 0
     enriched_financials = 0
     events_created = 0
     errors: list[str] = []
 
-    for ticker, home_cc, home_country in SEC_MNCS[:max_sec]:
+    sec_list = SEC_MNCS if max_sec is None else SEC_MNCS[:max_sec]
+    for ticker, home_cc, home_country in sec_list:
         try:
             hits = search_sec_edgar(ticker, limit=3)
             exact = next(
@@ -99,7 +225,6 @@ def seed_global_mncs(enrich_sec_facts: bool = True, max_sec: int = 25) -> dict[s
             if not exact:
                 errors.append(f"SEC lookup returned no match for {ticker}")
                 continue
-            # Annotate true home jurisdiction for international ADRs listed on US exchanges
             if home_cc != "US":
                 exact["country_code"] = home_cc
                 exact["country_name"] = home_country
@@ -115,6 +240,9 @@ def seed_global_mncs(enrich_sec_facts: bool = True, max_sec: int = 25) -> dict[s
                     existing_fin = conn.execute("SELECT COUNT(*) AS c FROM financial_observations WHERE company_id = ?", (cid,)).fetchone()["c"]
                     existing_fil = conn.execute("SELECT COUNT(*) AS c FROM filing_records WHERE company_id = ?", (cid,)).fetchone()["c"]
                 if existing_fin >= 8 and existing_fil >= 10:
+                    continue
+                # Skip re-fetching ADRs that already have 20 indexed filings and no US-GAAP facts
+                if home_cc != "US" and existing_fil >= 15:
                     continue
 
                 sec_data = fetch_sec_filings_and_facts(cik, company_id=cid)
@@ -200,29 +328,18 @@ def seed_global_mncs(enrich_sec_facts: bool = True, max_sec: int = 25) -> dict[s
             logger.warning("Failed seeding SEC MNC %s: %s", ticker, exc)
             errors.append(f"{ticker}: {type(exc).__name__}: {exc}")
 
-    # Non-US MNCs via GLEIF / Wikidata
-    for query, cc, display_override in GLEIF_MNCS:
+    # Non-US global MNCs via strict exact GLEIF legalName lookup
+    for legal_name, cc, cname, display_override in GLEIF_EXACT_MNCS:
         try:
-            g_hits = search_gleif(query, country_code=cc, limit=10)
-            best = _prefer_exact_gleif(g_hits, query)
-            if best:
-                if display_override and best.get("canonical_name") != display_override:
-                    best.setdefault("aliases", []).append(best["canonical_name"])
-                    best["canonical_name"] = display_override
-                best["entity_type"] = "public"
-                cid = resolve_or_create_company(best, is_simulated=False)
+            rec = _lookup_gleif_exact(legal_name, cc, cname, display_override)
+            if rec:
+                cid = resolve_or_create_company(rec, is_simulated=False)
                 seeded_ids.append(cid)
             else:
-                w_hits = search_wikidata(query, limit=3)
-                if w_hits:
-                    w = w_hits[0]
-                    w["country_code"] = w.get("country_code") or cc
-                    w["entity_type"] = "public"
-                    cid = resolve_or_create_company(w, is_simulated=False)
-                    seeded_ids.append(cid)
+                errors.append(f"GLEIF exact match not found: {legal_name} ({cc})")
         except Exception as exc:
-            logger.warning("Failed seeding GLEIF MNC %s: %s", query, exc)
-            errors.append(f"{query}: {type(exc).__name__}: {exc}")
+            logger.warning("Failed seeding GLEIF MNC %s: %s", legal_name, exc)
+            errors.append(f"{legal_name}: {type(exc).__name__}: {exc}")
 
     return {
         "companies_seeded": len(set(seeded_ids)),

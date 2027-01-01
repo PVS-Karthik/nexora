@@ -13,7 +13,7 @@ export const CompareCompaniesPage: React.FC = () => {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    api.get('/api/global/companies?include_simulated=false&limit=60').then((r) => setCompanies(r.data.companies || [])).catch(() => {});
+    api.get('/api/global/companies?include_simulated=false&limit=200').then((r) => setCompanies(r.data.companies || [])).catch(() => {});
   }, []);
 
   const toggle = (id: number) => {
