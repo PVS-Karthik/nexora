@@ -29,6 +29,7 @@ from ..global_intel.providers import (
     search_wikidata,
     test_provider_connection,
 )
+from ..global_intel.seed_mncs import seed_global_mncs
 
 router = APIRouter(prefix="/api/global", tags=["global-intelligence"])
 
@@ -150,13 +151,19 @@ def global_search(
     }
 
 
+@router.post("/seed-mncs")
+def trigger_seed_mncs(_user: dict = Depends(get_current_user)):
+    """Fetches real major global MNCs (US, India, Europe, Asia) from live SEC EDGAR, GLEIF & Wikidata APIs."""
+    return seed_global_mncs(enrich_sec_facts=True, max_sec=25)
+
+
 @router.get("/companies")
 def list_companies(
     q: str | None = None,
     country: str | None = None,
     entity_type: str | None = None,
     include_simulated: bool = False,
-    limit: int = Query(default=40, ge=1, le=100),
+    limit: int = Query(default=60, ge=1, le=150),
     _user: dict = Depends(get_current_user),
 ):
     with get_conn() as conn:
@@ -173,14 +180,41 @@ def list_companies(
         if entity_type and entity_type != "all":
             sql += " AND entity_type = ?"
             params.append(entity_type)
-        sql += " ORDER BY updated_at DESC, id DESC LIMIT ?"
+        sql += " ORDER BY is_simulated ASC, updated_at DESC, id DESC LIMIT ?"
         params.append(limit)
         rows = [dict(r) for r in conn.execute(sql, params).fetchall()]
 
         out = []
         for r in rows:
             idents = [dict(i) for i in conn.execute("SELECT id_type, id_value, source_provider FROM company_identifiers WHERE company_id = ?", (r["id"],)).fetchall()]
-            out.append({**r, "identifiers": idents, "freshness": compute_freshness_label(r["updated_at"])})
+            rev_row = conn.execute(
+                """
+                SELECT metric_value, currency, reporting_period
+                FROM financial_observations
+                WHERE company_id = ? AND metric_name = 'Revenue'
+                ORDER BY reporting_period DESC LIMIT 1
+                """,
+                (r["id"],),
+            ).fetchone()
+            fil_count = conn.execute("SELECT COUNT(*) AS c FROM filing_records WHERE company_id = ?", (r["id"],)).fetchone()["c"]
+            out.append({
+                **r,
+                "identifiers": idents,
+                "freshness": compute_freshness_label(r["updated_at"]),
+                "latest_revenue": float(rev_row["metric_value"]) if rev_row else None,
+                "latest_revenue_currency": rev_row["currency"] if rev_row else None,
+                "latest_revenue_period": rev_row["reporting_period"] if rev_row else None,
+                "filings_count": int(fil_count),
+            })
+
+    # Rank real major public MNCs with reported financials first
+    out.sort(key=lambda c: (
+        1 if c.get("is_simulated") else 0,
+        0 if c.get("latest_revenue") else 1,
+        -(c.get("latest_revenue") or 0),
+        0 if c.get("entity_type") == "public" else 1,
+        c.get("canonical_name") or "",
+    ))
     return {"companies": out}
 
 

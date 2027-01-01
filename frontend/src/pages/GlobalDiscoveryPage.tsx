@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Search, Globe2, BookmarkPlus, ExternalLink } from 'lucide-react';
+import { Search, Globe2, BookmarkPlus, ExternalLink, RefreshCw } from 'lucide-react';
 import { api } from '../lib/api';
 import { extractErrorMessage } from '../lib/format';
 import { useWorkspace } from '../context/WorkspaceContext';
@@ -15,10 +15,11 @@ export const GlobalDiscoveryPage: React.FC = () => {
   const [providersUsed, setProvidersUsed] = useState<string[]>([]);
   const [coverageNote, setCoverageNote] = useState('');
   const [loading, setLoading] = useState(false);
+  const [seeding, setSeeding] = useState(false);
 
   const loadExisting = async () => {
     try {
-      const r = await api.get('/api/global/companies?include_simulated=true&limit=30');
+      const r = await api.get('/api/global/companies?include_simulated=false&limit=60');
       setResults(r.data.companies || []);
     } catch {}
   };
@@ -26,6 +27,19 @@ export const GlobalDiscoveryPage: React.FC = () => {
   useEffect(() => {
     loadExisting();
   }, []);
+
+  const handleLoadMncs = async () => {
+    setSeeding(true);
+    try {
+      const r = await api.post('/api/global/seed-mncs', {});
+      notify(`Loaded ${r.data.companies_seeded} real global MNCs (${r.data.new_filings} filings, ${r.data.new_financials} XBRL observations).`);
+      await loadExisting();
+    } catch (err) {
+      notify(extractErrorMessage(err));
+    } finally {
+      setSeeding(false);
+    }
+  };
 
   const handleSearch = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -66,14 +80,20 @@ export const GlobalDiscoveryPage: React.FC = () => {
     <div className="space-y-6">
       <PageHeader
         title="Global Company Discovery"
-        subtitle="Search real public & private entities worldwide across SEC EDGAR (US), GLEIF Global LEI Registry, and Wikidata."
+        subtitle="Real multinational corporations indexed live from SEC EDGAR (US & ADRs), GLEIF Global LEI Registry, and Wikidata."
+        actions={
+          <button type="button" onClick={handleLoadMncs} disabled={seeding} className="btn-secondary whitespace-nowrap">
+            <RefreshCw className={`h-4 w-4 ${seeding ? 'animate-spin' : ''}`} />
+            {seeding ? 'Syncing Top MNCs...' : 'Sync Top Global MNCs'}
+          </button>
+        }
       />
 
       <div className="card p-5">
         <form onSubmit={handleSearch} className="flex flex-wrap items-end gap-3">
           <div className="min-w-[240px] flex-1">
             <label className="mb-1 block text-xs font-semibold text-slate-600">Company Name, Ticker, CIK, or LEI</label>
-            <input className="input-field" required placeholder="e.g., Apple, AAPL, Infosys, Tata, Microsoft, Stripe..." value={query} onChange={(e) => setQuery(e.target.value)} />
+            <input className="input-field" required placeholder="e.g., Apple, Microsoft, NVIDIA, Amazon, Infosys, TCS, Reliance, Tesla..." value={query} onChange={(e) => setQuery(e.target.value)} />
           </div>
           <div className="w-28">
             <label className="mb-1 block text-xs font-semibold text-slate-600">Country (ISO)</label>
@@ -95,7 +115,7 @@ export const GlobalDiscoveryPage: React.FC = () => {
           </button>
         </form>
         <div className="mt-3 flex flex-wrap gap-2 text-xs">
-          {['Apple', 'AAPL', 'Microsoft', 'Infosys', 'Tata Consultancy', 'Tesla'].map((chip) => (
+          {['Apple', 'Microsoft', 'NVIDIA', 'Alphabet', 'Amazon', 'Tesla', 'Infosys', 'Tata Consultancy', 'Reliance Industries', 'Toyota'].map((chip) => (
             <button key={chip} type="button" onClick={() => setQuery(chip)} className="rounded-full border border-slate-300 bg-slate-50 px-2.5 py-0.5 text-slate-700 hover:border-blue-500 hover:text-blue-600">
               {chip}
             </button>
@@ -129,7 +149,14 @@ export const GlobalDiscoveryPage: React.FC = () => {
             <Link to={`/global/companies/${c.id}`} className="text-base font-bold text-slate-900 hover:text-blue-600">
               {c.canonical_name}
             </Link>
-            <p className="line-clamp-2 text-xs text-slate-500">{c.summary || c.headquarters || c.status_evidence || 'No description yet — click Refresh inside profile to enrich.'}</p>
+            <p className="line-clamp-2 text-xs text-slate-500">{c.industry || c.headquarters || c.summary || c.status_evidence || 'Official registry record'}</p>
+
+            {c.latest_revenue ? (
+              <div className="flex items-center justify-between rounded-lg bg-slate-50 px-2.5 py-1.5 text-xs">
+                <span className="text-slate-500">Revenue ({c.latest_revenue_period})</span>
+                <span className="font-bold text-slate-900">${(Number(c.latest_revenue) / 1e9).toFixed(2)}B</span>
+              </div>
+            ) : null}
 
             <div className="flex flex-wrap gap-1.5 text-[10px]">
               {(c.identifiers || []).slice(0, 3).map((i: any, idx: number) => (
@@ -137,6 +164,11 @@ export const GlobalDiscoveryPage: React.FC = () => {
                   {i.id_type}:{i.id_value}
                 </span>
               ))}
+              {c.filings_count > 0 && (
+                <span className="rounded border border-blue-200 bg-blue-50 px-1.5 py-0.5 font-semibold text-blue-700">
+                  {c.filings_count} filings
+                </span>
+              )}
             </div>
 
             <div className="mt-auto flex items-center justify-between gap-2 border-t border-slate-100 pt-3">
@@ -152,7 +184,7 @@ export const GlobalDiscoveryPage: React.FC = () => {
       </div>
       {results.length === 0 && !loading && (
         <div className="card p-10 text-center text-sm text-slate-500">
-          Search a real company above (e.g., <strong>Apple</strong>, <strong>Infosys</strong>, <strong>Microsoft</strong>) to query live official registries.
+          Click <strong>Sync Top Global MNCs</strong> above or search any real company (e.g., <strong>Apple</strong>, <strong>Microsoft</strong>, <strong>Infosys</strong>).
         </div>
       )}
     </div>

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { NavLink, Link, useNavigate } from 'react-router-dom';
+import { NavLink, Link, useNavigate, useLocation } from 'react-router-dom';
 import {
   LayoutDashboard,
   Building2,
@@ -56,6 +56,8 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   const { activeBusiness, running, runAnalysis, loadDemoWorkspace } = useWorkspace();
   const { status, clock, unreadCount } = useLiveStream();
   const navigate = useNavigate();
+  const location = useLocation();
+  const isGlobalRoute = location.pathname.startsWith('/global');
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const handleLogout = () => {
@@ -159,9 +161,11 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-sm font-semibold text-slate-900">
-                  {activeBusiness ? activeBusiness.name : 'Global Workspace'}
+                  {isGlobalRoute ? 'Global MNC Intelligence' : activeBusiness ? activeBusiness.name : 'Global Workspace'}
                 </span>
-                {activeBusiness?.is_demo ? (
+                {isGlobalRoute ? (
+                  <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-emerald-700">Real Public Data</span>
+                ) : activeBusiness?.is_demo ? (
                   <span className="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-700">Demo Data</span>
                 ) : null}
               </div>
