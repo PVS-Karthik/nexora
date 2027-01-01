@@ -19,6 +19,7 @@ export const MarketingPage: React.FC = () => {
   const { latestRun } = useWorkspace();
   const m = latestRun?.results?.marketing;
   const [channelFilter, setChannelFilter] = useState('');
+  const [searchQ, setSearchQ] = useState('');
 
   if (!m?.available) {
     return (
@@ -30,7 +31,11 @@ export const MarketingPage: React.FC = () => {
   }
 
   const ov = m.overview;
-  const filteredTop = (m.top_campaigns || []).filter((c: any) => !channelFilter || c.channel === channelFilter);
+  const matchCamp = (c: any) =>
+    (!channelFilter || c.channel === channelFilter) &&
+    (!searchQ.trim() || c.campaign_name.toLowerCase().includes(searchQ.trim().toLowerCase()));
+  const filteredTop = (m.top_campaigns || []).filter(matchCamp);
+  const filteredBottom = (m.bottom_campaigns || []).filter(matchCamp);
 
   return (
     <div className="space-y-6">
@@ -38,10 +43,13 @@ export const MarketingPage: React.FC = () => {
         title="Marketing Intelligence"
         subtitle={m.has_revenue_attribution ? 'Actual attributed revenue metrics calculated from uploaded/sample campaigns.' : 'Attribution revenue not present — ROAS disabled honestly.'}
         actions={
-          <select className="input-field w-48" value={channelFilter} onChange={(e) => setChannelFilter(e.target.value)}>
-            <option value="">All Channels</option>
-            {(m.by_channel || []).map((c: any) => <option key={c.channel} value={c.channel}>{c.channel}</option>)}
-          </select>
+          <div className="flex flex-wrap gap-2">
+            <input className="input-field w-44" placeholder="Search campaign..." value={searchQ} onChange={(e) => setSearchQ(e.target.value)} />
+            <select className="input-field w-44" value={channelFilter} onChange={(e) => setChannelFilter(e.target.value)}>
+              <option value="">All Channels</option>
+              {(m.by_channel || []).map((c: any) => <option key={c.channel} value={c.channel}>{c.channel}</option>)}
+            </select>
+          </div>
         }
       />
 
@@ -123,29 +131,53 @@ export const MarketingPage: React.FC = () => {
         </div>
       </div>
 
-      {filteredTop.length > 0 && (
-        <div className="card overflow-hidden">
-          <div className="border-b border-slate-200 px-5 py-3 text-sm font-semibold text-slate-900">Top Campaigns {channelFilter ? `(${channelFilter})` : ''}</div>
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm">
-              <thead className="bg-slate-50 text-xs uppercase text-slate-500">
-                <tr><th className="px-4 py-2.5">Campaign</th><th className="px-4 py-2.5">Channel</th><th className="px-4 py-2.5">Spend</th><th className="px-4 py-2.5">Conversions</th><th className="px-4 py-2.5">ROAS</th></tr>
-              </thead>
-              <tbody className="divide-y divide-slate-200">
-                {filteredTop.slice(0, 8).map((c: any) => (
-                  <tr key={c.campaign_name}>
-                    <td className="px-4 py-2.5 font-medium text-slate-900">{c.campaign_name}</td>
-                    <td className="px-4 py-2.5">{c.channel}</td>
-                    <td className="px-4 py-2.5">{formatCurrency(c.spend)}</td>
-                    <td className="px-4 py-2.5">{c.conversions}</td>
-                    <td className="px-4 py-2.5 font-semibold">{c.roas != null ? `${c.roas}x` : 'N/A'}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+      <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+        {filteredTop.length > 0 && (
+          <div className="card overflow-hidden">
+            <div className="border-b border-slate-200 px-5 py-3 text-sm font-semibold text-emerald-800">Top Campaigns {channelFilter ? `(${channelFilter})` : ''}</div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-slate-50 text-xs uppercase text-slate-500">
+                  <tr><th className="px-4 py-2.5">Campaign</th><th className="px-4 py-2.5">Spend</th><th className="px-4 py-2.5">Conv.</th><th className="px-4 py-2.5">ROAS</th></tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200">
+                  {filteredTop.slice(0, 6).map((c: any) => (
+                    <tr key={c.campaign_name}>
+                      <td className="px-4 py-2.5 font-medium text-slate-900">{c.campaign_name}</td>
+                      <td className="px-4 py-2.5">{formatCurrency(c.spend)}</td>
+                      <td className="px-4 py-2.5">{c.conversions}</td>
+                      <td className="px-4 py-2.5 font-semibold text-emerald-700">{c.roas != null ? `${c.roas}x` : 'N/A'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
-        </div>
-      )}
+        )}
+
+        {filteredBottom.length > 0 && (
+          <div className="card overflow-hidden">
+            <div className="border-b border-slate-200 px-5 py-3 text-sm font-semibold text-rose-800">Lowest-ROAS Campaigns (Needs Review)</div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-slate-50 text-xs uppercase text-slate-500">
+                  <tr><th className="px-4 py-2.5">Campaign</th><th className="px-4 py-2.5">Spend</th><th className="px-4 py-2.5">Conv.</th><th className="px-4 py-2.5">ROAS</th></tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200">
+                  {filteredBottom.slice(0, 6).map((c: any) => (
+                    <tr key={c.campaign_name}>
+                      <td className="px-4 py-2.5 font-medium text-slate-900">{c.campaign_name}</td>
+                      <td className="px-4 py-2.5">{formatCurrency(c.spend)}</td>
+                      <td className="px-4 py-2.5">{c.conversions}</td>
+                      <td className="px-4 py-2.5 font-semibold text-rose-700">{c.roas != null ? `${c.roas}x` : 'N/A'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+      </div>
     </div>
   );
 };

@@ -97,9 +97,10 @@ def analyze_competitors(
                 }
             )
 
-    competitor_table = cdf[
-        ["competitor_name", "product_name", "category", "unit_price", "rating", "key_features", "positioning_note", "data_source"]
-    ].to_dict(orient="records")
+    cols = ["competitor_name", "product_name", "category", "unit_price", "rating", "key_features", "positioning_note", "data_source"]
+    if "id" in cdf.columns:
+        cols.append("id")
+    competitor_table = cdf[cols].where(pd.notna(cdf[cols]), None).to_dict(orient="records")
 
     return {
         "available": True,

@@ -40,6 +40,16 @@ def save_report_entry(payload: SaveReportRequest, user: dict = Depends(get_curre
     return {"report": row}
 
 
+@router.delete("/{report_id}")
+def delete_saved_report(report_id: int, user: dict = Depends(get_current_user)):
+    with get_conn() as conn:
+        row = conn.execute("SELECT id FROM saved_reports WHERE id = ? AND user_id = ?", (report_id, user["id"])).fetchone()
+        if not row:
+            raise HTTPException(status_code=404, detail="Saved report not found.")
+        conn.execute("DELETE FROM saved_reports WHERE id = ?", (report_id,))
+    return {"deleted": True}
+
+
 @router.get("/pdf/{run_id}")
 def download_pdf(run_id: int, user: dict = Depends(get_current_user)):
     run = _load_full_run(run_id, user["id"])

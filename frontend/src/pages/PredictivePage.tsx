@@ -128,6 +128,30 @@ export const PredictivePage: React.FC = () => {
           </div>
         </div>
       </div>
+
+      {p.forecast?.length > 0 && (
+        <div className="card overflow-hidden">
+          <div className="border-b border-slate-200 px-5 py-3 text-sm font-semibold text-slate-900">Forecast Schedule (Revenue &amp; Unit Demand)</div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left text-sm">
+              <thead className="bg-slate-50 text-xs uppercase text-slate-500">
+                <tr><th className="px-4 py-3">Month</th><th className="px-4 py-3">Forecast Revenue</th><th className="px-4 py-3">Lower Bound</th><th className="px-4 py-3">Upper Bound</th><th className="px-4 py-3">Forecast Units</th></tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200">
+                {p.forecast.map((fc: any) => (
+                  <tr key={fc.month}>
+                    <td className="px-4 py-3 font-semibold text-slate-900">{fc.month}</td>
+                    <td className="px-4 py-3 font-semibold text-blue-700">{formatCurrency(fc.revenue_forecast)}</td>
+                    <td className="px-4 py-3 text-slate-600">{formatCurrency(fc.lower_bound)}</td>
+                    <td className="px-4 py-3 text-slate-600">{formatCurrency(fc.upper_bound)}</td>
+                    <td className="px-4 py-3">{fc.units_forecast} units</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

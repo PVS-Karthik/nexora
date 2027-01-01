@@ -168,6 +168,15 @@ export const FinancialPage: React.FC = () => {
         )}
       </div>
 
+      {/* Traceable Break-Even Formula Breakdown */}
+      <div className="card grid grid-cols-2 gap-4 p-5 text-xs sm:grid-cols-5">
+        <div><span className="text-slate-500">Avg. Unit Price</span><div className="mt-1 text-base font-bold text-slate-900">{formatCurrency(f.avg_unit_price)}</div></div>
+        <div><span className="text-slate-500">Avg. Unit Cost</span><div className="mt-1 text-base font-bold text-slate-900">{formatCurrency(f.avg_unit_cost)}</div></div>
+        <div><span className="text-slate-500">Contribution / Unit</span><div className="mt-1 text-base font-bold text-emerald-700">{formatCurrency(f.contribution_per_unit)}</div></div>
+        <div><span className="text-slate-500">Total Fixed Costs</span><div className="mt-1 text-base font-bold text-slate-900">{formatCompact(f.total_fixed_costs)}</div></div>
+        <div><span className="text-slate-500">Total Units Sold</span><div className="mt-1 text-base font-bold text-slate-900">{Number(f.total_units || 0).toLocaleString('en-IN')}</div></div>
+      </div>
+
       {/* Product Profitability */}
       <div className="card overflow-hidden">
         <div className="border-b border-slate-200 px-5 py-3 text-sm font-semibold text-slate-900">Product Profitability Matrix</div>

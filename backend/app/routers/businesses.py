@@ -58,6 +58,20 @@ def create_business(payload: BusinessCreateRequest, user: dict = Depends(get_cur
     return {"business": row}
 
 
+@router.put("/{business_id}")
+def update_business(business_id: int, payload: BusinessCreateRequest, user: dict = Depends(get_current_user)):
+    with get_conn() as conn:
+        row = conn.execute("SELECT id FROM businesses WHERE id = ? AND user_id = ?", (business_id, user["id"])).fetchone()
+        if not row:
+            raise HTTPException(status_code=404, detail="Business not found.")
+        conn.execute(
+            "UPDATE businesses SET name = ?, industry = ?, currency = ?, description = ? WHERE id = ?",
+            (payload.name.strip(), payload.industry.strip(), payload.currency.strip().upper(), payload.description.strip(), business_id),
+        )
+        updated = row_to_dict(conn.execute("SELECT * FROM businesses WHERE id = ?", (business_id,)).fetchone())
+    return {"business": updated}
+
+
 @router.delete("/{business_id}")
 def delete_business(business_id: int, user: dict = Depends(get_current_user)):
     with get_conn() as conn:

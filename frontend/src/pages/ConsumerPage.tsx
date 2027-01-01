@@ -140,13 +140,39 @@ export const ConsumerPage: React.FC = () => {
                 <tr key={p.product_name}>
                   <td className="px-4 py-3 font-medium text-slate-900">{p.product_name}</td>
                   <td className="px-4 py-3">{p.total_reviews}</td>
-                  <td className="px-4 py-3 text-emerald-700 font-semibold">{p.positive_pct}%</td>
-                  <td className="px-4 py-3 text-rose-700 font-semibold">{p.negative_pct}%</td>
+                  <td className="px-4 py-3 font-semibold text-emerald-700">{p.positive_pct}%</td>
+                  <td className="px-4 py-3 font-semibold text-rose-700">{p.negative_pct}%</td>
                   <td className="px-4 py-3">{p.avg_rating ?? 'N/A'}</td>
                 </tr>
               ))}
             </tbody>
           </table>
+        </div>
+      </div>
+
+      {/* Real Evidence Review Snippets */}
+      <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+        <div className="card p-5">
+          <h3 className="mb-3 text-sm font-semibold text-rose-800">Sample Negative Feedback (Evidence)</h3>
+          <div className="space-y-2.5 text-xs">
+            {(c.sample_negative || []).map((r: any, i: number) => (
+              <div key={i} className="rounded-lg border border-rose-100 bg-rose-50/70 p-3">
+                {r.product_name && <div className="mb-1 font-semibold text-rose-900">{r.product_name} (score: {r.sentiment_score})</div>}
+                <p className="text-slate-700">“{r.review_text}”</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="card p-5">
+          <h3 className="mb-3 text-sm font-semibold text-emerald-800">Sample Positive Feedback (Evidence)</h3>
+          <div className="space-y-2.5 text-xs">
+            {(c.sample_positive || []).map((r: any, i: number) => (
+              <div key={i} className="rounded-lg border border-emerald-100 bg-emerald-50/70 p-3">
+                {r.product_name && <div className="mb-1 font-semibold text-emerald-900">{r.product_name} (score: {r.sentiment_score})</div>}
+                <p className="text-slate-700">“{r.review_text}”</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>

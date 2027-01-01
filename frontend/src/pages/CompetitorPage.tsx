@@ -20,8 +20,19 @@ import { EmptyState, PageHeader } from '../components/Ui';
 export const CompetitorPage: React.FC = () => {
   const { activeBusiness, latestRun, runAnalysis, notify } = useWorkspace();
   const comp = latestRun?.results?.competitor;
+  const [catFilter, setCatFilter] = useState('');
   const [form, setForm] = useState({ competitor_name: '', product_name: '', category: 'Smartphones', unit_price: '', rating: '4.2', key_features: '', positioning_note: '' });
   const [saving, setSaving] = useState(false);
+
+  const handleDelete = async (id: number) => {
+    try {
+      await api.delete(`/api/competitors/${id}`);
+      notify('Manual competitor removed — re-running analysis...');
+      await runAnalysis();
+    } catch (err) {
+      notify(extractErrorMessage(err));
+    }
+  };
 
   const handleAdd = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -122,20 +133,33 @@ export const CompetitorPage: React.FC = () => {
       </div>
 
       <div className="card overflow-hidden">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-5 py-3">
+          <span className="text-sm font-semibold text-slate-900">Competitor Product &amp; Feature Comparison</span>
+          <select className="input-field w-44 py-1 text-xs" value={catFilter} onChange={(e) => setCatFilter(e.target.value)}>
+            <option value="">All Categories</option>
+            {['Smartphones', 'Laptops', 'Audio', 'Wearables', 'Accessories'].map((c) => <option key={c}>{c}</option>)}
+          </select>
+        </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-50 text-xs uppercase text-slate-500">
-              <tr><th className="px-4 py-3">Brand</th><th className="px-4 py-3">Product</th><th className="px-4 py-3">Category</th><th className="px-4 py-3">Price</th><th className="px-4 py-3">Rating</th><th className="px-4 py-3">Source</th></tr>
+              <tr><th className="px-4 py-3">Brand</th><th className="px-4 py-3">Product</th><th className="px-4 py-3">Category</th><th className="px-4 py-3">Price</th><th className="px-4 py-3">Rating</th><th className="px-4 py-3">Features / Positioning</th><th className="px-4 py-3">Source</th><th className="px-4 py-3">Action</th></tr>
             </thead>
             <tbody className="divide-y divide-slate-200">
-              {(comp.table || []).map((row: any, idx: number) => (
+              {(comp.table || []).filter((r: any) => !catFilter || r.category === catFilter).map((row: any, idx: number) => (
                 <tr key={idx}>
                   <td className="px-4 py-3 font-semibold text-slate-900">{row.competitor_name}</td>
                   <td className="px-4 py-3">{row.product_name}</td>
                   <td className="px-4 py-3">{row.category}</td>
                   <td className="px-4 py-3">{formatCurrency(row.unit_price)}</td>
                   <td className="px-4 py-3">{row.rating}</td>
+                  <td className="max-w-xs px-4 py-3 text-xs text-slate-600">{row.key_features || row.positioning_note || '—'}</td>
                   <td className="px-4 py-3 text-xs text-slate-500">{row.data_source}</td>
+                  <td className="px-4 py-3">
+                    {row.id ? (
+                      <button type="button" className="text-xs font-semibold text-rose-600 hover:underline" onClick={() => handleDelete(row.id)}>Delete</button>
+                    ) : <span className="text-[11px] text-slate-400">CSV</span>}
+                  </td>
                 </tr>
               ))}
             </tbody>

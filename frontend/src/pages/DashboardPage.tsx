@@ -23,9 +23,11 @@ import { EmptyState, KpiCard, PageHeader, PriorityBadge, StageProgress } from '.
 const PIE_COLORS = ['#0f172a', '#2563eb', '#0d9488', '#d97706', '#64748b'];
 
 export const DashboardPage: React.FC = () => {
-  const { activeBusiness, latestRun, running, loadDemoWorkspace, runAnalysis } = useWorkspace();
+  const { activeBusiness, latestRun, running, loadDemoWorkspace, runAnalysis, notify } = useWorkspace();
   const [history, setHistory] = useState<any[]>([]);
+  const [inspectedRun, setInspectedRun] = useState<any | null>(null);
   const [categoryFilter, setCategoryFilter] = useState('');
+  const [productFilter, setProductFilter] = useState('');
   const [segmentFilter, setSegmentFilter] = useState('');
   const [dateFrom, setDateFrom] = useState('');
   const [dateTo, setDateTo] = useState('');
@@ -62,13 +64,30 @@ export const DashboardPage: React.FC = () => {
   const alerts = results.alerts || [];
 
   const handleApplyFilters = () => {
+    setInspectedRun(null);
     runAnalysis({
       category: categoryFilter || undefined,
+      product: productFilter || undefined,
       segment: segmentFilter || undefined,
       date_from: dateFrom || undefined,
       date_to: dateTo || undefined,
     });
   };
+
+  const handleLoadPastRun = async (runId: number) => {
+    try {
+      const r = await api.get(`/api/analysis/status/${runId}`);
+      setInspectedRun(r.data);
+      notify(`Viewing Run #${runId}`);
+    } catch {
+      notify('Could not load historical run.');
+    }
+  };
+
+  const activeRun = inspectedRun || latestRun;
+  const activeResults = activeRun?.results || {};
+  const activeOverview = activeResults.overview || {};
+  const activeAlerts = activeResults.alerts || [];
 
   return (
     <div className="space-y-6">
@@ -115,7 +134,14 @@ export const DashboardPage: React.FC = () => {
                 {(filterOpts.categories || []).map((c: string) => <option key={c} value={c}>{c}</option>)}
               </select>
             </div>
-            <div className="min-w-[150px] flex-1">
+            <div className="min-w-[140px] flex-1">
+              <label className="mb-1 block text-[11px] font-semibold uppercase text-slate-500">Product</label>
+              <select className="input-field" value={productFilter} onChange={(e) => setProductFilter(e.target.value)}>
+                <option value="">All Products</option>
+                {(filterOpts.products || []).map((p: string) => <option key={p} value={p}>{p}</option>)}
+              </select>
+            </div>
+            <div className="min-w-[140px] flex-1">
               <label className="mb-1 block text-[11px] font-semibold uppercase text-slate-500">Segment</label>
               <select className="input-field" value={segmentFilter} onChange={(e) => setSegmentFilter(e.target.value)}>
                 <option value="">All Segments</option>
@@ -136,21 +162,22 @@ export const DashboardPage: React.FC = () => {
           </div>
 
           {/* KPI Grid */}
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-5">
             <KpiCard
               label="Total Revenue"
-              value={formatCompact(overview.total_revenue)}
-              sub={formatCurrency(overview.total_revenue)}
-              badge={overview.sales_growth_mom_pct != null ? `${overview.sales_growth_mom_pct >= 0 ? '+' : ''}${overview.sales_growth_mom_pct}% MoM` : undefined}
-              tone={overview.sales_growth_mom_pct >= 0 ? 'positive' : 'negative'}
+              value={formatCompact(activeOverview.total_revenue)}
+              sub={formatCurrency(activeOverview.total_revenue)}
+              badge={activeOverview.sales_growth_mom_pct != null ? `${activeOverview.sales_growth_mom_pct >= 0 ? '+' : ''}${activeOverview.sales_growth_mom_pct}% MoM` : undefined}
+              tone={activeOverview.sales_growth_mom_pct >= 0 ? 'positive' : 'negative'}
             />
-            <KpiCard label="Total Orders" value={formatNum(overview.total_orders)} sub={`${formatNum(overview.customer_count)} unique customers`} />
-            <KpiCard label="Avg. Order Value" value={formatCurrency(overview.aov)} sub={`Gross Margin: ${formatPct(overview.gross_margin_pct)}`} />
+            <KpiCard label="Total Orders" value={formatNum(activeOverview.total_orders)} sub={`${formatNum(activeOverview.customer_count)} unique customers`} />
+            <KpiCard label="Avg. Order Value" value={formatCurrency(activeOverview.aov)} sub={`Run #${activeRun?.id}`} />
+            <KpiCard label="Gross Profit" value={formatCompact(activeOverview.gross_profit)} sub={`Margin: ${formatPct(activeOverview.gross_margin_pct)}`} tone={activeOverview.gross_margin_pct >= 30 ? 'positive' : 'warning'} />
             <KpiCard
-              label="Customer Satisfaction"
-              value={overview.satisfaction_index != null ? `${overview.satisfaction_index}%` : 'N/A'}
-              sub={overview.avg_rating != null ? `Avg. Rating: ${overview.avg_rating}/5` : 'No reviews uploaded'}
-              tone={overview.satisfaction_index >= 70 ? 'positive' : 'warning'}
+              label="Satisfaction"
+              value={activeOverview.satisfaction_index != null ? `${activeOverview.satisfaction_index}%` : 'N/A'}
+              sub={activeOverview.avg_rating != null ? `Avg: ${activeOverview.avg_rating}/5` : 'No reviews'}
+              tone={activeOverview.satisfaction_index >= 70 ? 'positive' : 'warning'}
             />
           </div>
 
@@ -224,11 +251,11 @@ export const DashboardPage: React.FC = () => {
                 </h3>
                 <Link to="/decisions" className="text-xs font-semibold text-blue-600 hover:underline">View all →</Link>
               </div>
-              {alerts.length === 0 ? (
+              {activeAlerts.length === 0 ? (
                 <p className="text-sm text-slate-500">No critical or high alerts in current analysis.</p>
               ) : (
                 <div className="space-y-3">
-                  {alerts.map((a: any, idx: number) => (
+                  {activeAlerts.map((a: any, idx: number) => (
                     <div key={idx} className="rounded-lg border border-slate-200 bg-slate-50 p-3">
                       <div className="flex items-center justify-between gap-2">
                         <span className="text-sm font-semibold text-slate-900">{a.title}</span>
@@ -240,15 +267,25 @@ export const DashboardPage: React.FC = () => {
                 </div>
               )}
 
-              <h4 className="mb-2 mt-5 text-xs font-semibold uppercase tracking-wide text-slate-500">Recent Analysis Runs</h4>
+              <h4 className="mb-2 mt-5 text-xs font-semibold uppercase tracking-wide text-slate-500">Recent Analysis Runs (click to inspect)</h4>
               <div className="space-y-1.5 text-xs">
-                {history.slice(0, 4).map((h) => (
-                  <div key={h.id} className="flex items-center justify-between rounded-md bg-slate-50 px-3 py-1.5">
-                    <span className="font-medium text-slate-700">Run #{h.id} · {h.summary?.datasets_used ?? 0} datasets</span>
-                    <span className="text-slate-500">{formatCompact(h.summary?.total_revenue)}</span>
-                  </div>
+                {history.slice(0, 5).map((h) => (
+                  <button
+                    key={h.id}
+                    type="button"
+                    onClick={() => handleLoadPastRun(h.id)}
+                    className={`flex w-full items-center justify-between rounded-md px-3 py-1.5 text-left transition ${activeRun?.id === h.id ? 'bg-blue-50 text-blue-700 font-semibold' : 'bg-slate-50 hover:bg-slate-100'}`}
+                  >
+                    <span>Run #{h.id} · {h.summary?.datasets_used ?? 0} datasets</span>
+                    <span>{formatCompact(h.summary?.total_revenue)}</span>
+                  </button>
                 ))}
               </div>
+              {inspectedRun && (
+                <button type="button" className="mt-2 text-xs font-semibold text-blue-600 hover:underline" onClick={() => setInspectedRun(null)}>
+                  ← Return to latest run
+                </button>
+              )}
             </div>
           </div>
         </>
