@@ -2,17 +2,20 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Sparkles, ShieldCheck, BarChart3 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { useWorkspace } from '../context/WorkspaceContext';
 import { api } from '../lib/api';
 import { extractErrorMessage } from '../lib/format';
 
 export const LoginPage: React.FC = () => {
   const { login, demoLogin } = useAuth();
+  const { loadDemoWorkspace } = useWorkspace();
   const navigate = useNavigate();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [info, setInfo] = useState('');
   const [busy, setBusy] = useState(false);
+  const [demoLoading, setDemoLoading] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -31,13 +34,20 @@ export const LoginPage: React.FC = () => {
   const handleDemo = async () => {
     setError('');
     setBusy(true);
+    setDemoLoading(true);
     try {
       await demoLogin();
+      try {
+        await loadDemoWorkspace(true);
+      } catch {
+        // Still proceed into app even if demo analysis takes longer on cold start
+      }
       navigate('/');
     } catch (err) {
       setError(extractErrorMessage(err));
     } finally {
       setBusy(false);
+      setDemoLoading(false);
     }
   };
 
@@ -89,12 +99,12 @@ export const LoginPage: React.FC = () => {
           <h2 className="text-2xl font-bold text-slate-900">Sign in to NEXORA</h2>
           <p className="mt-1 text-sm text-slate-500">Access your analytics workspace or explore the live demo.</p>
 
-          <button type="button" onClick={handleDemo} disabled={busy} className="btn-brand mt-5 w-full py-2.5">
+          <button type="button" onClick={handleDemo} disabled={busy} className="btn-brand mt-5 w-full py-3 text-sm font-semibold shadow-sm">
             <Sparkles className="h-4 w-4" />
-            Try Demo Workspace (Nexora Electronics)
+            {demoLoading ? 'Launching Demo & Running Analysis...' : '1-Click Try Demo Workspace'}
           </button>
           <p className="mt-1.5 text-center text-[11px] text-slate-500">
-            Isolated demo account · No API keys or file uploads required
+            Instant access to <strong>Nexora Electronics</strong> + <strong>112 Global MNCs</strong> · No login or API key needed
           </p>
 
           <div className="my-5 flex items-center gap-3 text-xs text-slate-400">
